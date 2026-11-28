@@ -259,7 +259,7 @@ npm run lint
 - [x] Uso de API interna documentado: `Main.panel._leftBox/_centerBox/_rightBox`.
 - [x] `shell-version` só com a versão testada (`51`).
 - [x] Pacote gerado com `gnome-extensions pack` (sem `dev/`, `node_modules`, scripts).
-- [x] Licença GPL-3.0 e créditos dos logos (`icons/CREDITS.md`).
+- [x] Licença MIT e créditos dos logos (`icons/CREDITS.md`).
 - [ ] Testar numa sessão real com as extensões do dia a dia antes de enviar.
 - [ ] Enviar o `.zip` em <https://extensions.gnome.org/upload/>.
 
@@ -281,10 +281,12 @@ código desses projetos foi copiado.
 
 ## Licença e créditos
 
-AeroTask é software livre, sob a [GNU GPL versão 3 ou posterior](../LICENSE).
+AeroTask é distribuído sob a [licença MIT](../LICENSE).
+
+Autor e mantenedor: **Vinícius de Souza Bispo** ([github.com/bispov19](https://github.com/bispov19)).
+Qualquer cópia, fork ou versão modificada deve manter o aviso de copyright e o
+texto da licença MIT, citando o autor original.
 
 Os logos vêm do [Simple Icons](https://simpleicons.org); origem, licença e
 diretrizes de marca de cada um estão em [icons/CREDITS.md](../icons/CREDITS.md).
 Marcas registradas pertencem aos seus donos.
-
-Autor: Web Developer

@@ -26,6 +26,11 @@ antigas só no dconf isolado. "Luma" que DEVE ficar: Luma Dock (outra extensão 
 Se o Registrar já existir no processo (ex.: uma versão antiga ainda ativa), a extensão
 segue sem a camada B em vez de falhar.
 
+**Licença (2026-11-28, pedido do usuário): MIT**, `Copyright (c) 2026 Vinícius de Souza Bispo`. Todo arquivo de
+código (.js/.css/.sh/.py/.xml) começa com `SPDX-License-Identifier: MIT` + nome do projeto + copyright + "Licensed
+under the MIT License - see LICENSE file" (depois do `#!`/`# shellcheck`). README tem "Créditos / Credits" (autor
+e aviso de manter copyright/licença em cópias e forks); `metadata.json` tem `author`/`author-url`; aba Sobre mostra
+"Licença MIT". Arquivo novo: copiar o mesmo cabeçalho.
 **Publicação (2026-11-17, versão 1.0.0)**: textos de publicação em INGLÊS; autor nos textos de publicação = "Web Developer". `README.md` (inglês) + `docs/README.pt-BR.md` (documentação antiga em pt-BR).
 logo (2026-11-22): `icons/aerotask-mark.svg` (símbolo sem fundo: aba Sobre e README), `icons/aerotask-symbolic.svg`
 (ícone da aba Sobre via `IconTheme.add_search_path`; asa já convertida de traço para contorno — o GTK 4.24
@@ -718,7 +723,7 @@ Você é um desenvolvedor sênior de extensões do GNOME Shell (GJS, ES Modules,
 
 ## 2. Objetivo
 
-Criar do zero a extensão **AeroTask** (UUID `aerotask@bispov19`, schema `org.gnome.shell.extensions.aerotask`, licença GPL-3.0), que transforma o lado esquerdo do painel superior do GNOME em uma **barra de menus global praticamente idêntica à do macOS**, com:
+Criar do zero a extensão **AeroTask** (UUID `aerotask@bispov19`, schema `org.gnome.shell.extensions.aerotask`, licença MIT), que transforma o lado esquerdo do painel superior do GNOME em uma **barra de menus global praticamente idêntica à do macOS**, com:
 
 1. Um **ícone de sistema Linux** no lugar da maçã (logo do Fedora por padrão, configurável).
 2. O **nome do app ativo em negrito**, com o menu do aplicativo.
@@ -912,7 +917,7 @@ aerotask/
 ├── po/
 ├── scripts/                 # build, install, pack, compile-translations
 ├── README.md                # em pt-BR, com limitações explicadas
-└── LICENSE                  # GPL-3.0
+└── LICENSE                  # MIT
 ```
 
 ## 12. Qualidade e compatibilidade

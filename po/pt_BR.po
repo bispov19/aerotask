@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: AeroTask 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/bispov19/aerotask/issues\n"
-"POT-Creation-Date: 2026-11-23 09:54-0300\n"
+"POT-Creation-Date: 2026-11-26 18:19-0300\n"
 "PO-Revision-Date: 2026-11-10 15:56-0300\n"
 "Last-Translator: Vinicius Bispo\n"
 "Language-Team: none\n"
@@ -18,943 +18,943 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: lib/aboutDialog.js:72
+#: lib/aboutDialog.js:75
 msgid "More Info…"
 msgstr "Mais Informações…"
 
-#: lib/aboutDialog.js:78 lib/farol/strings.js:88
+#: lib/aboutDialog.js:81 lib/farol/strings.js:91
 msgid "Close"
 msgstr "Fechar"
 
-#: lib/aboutDialog.js:121 prefs/aboutPage.js:103
+#: lib/aboutDialog.js:124 prefs/aboutPage.js:106
 #, javascript-format
 msgid "Version %s"
 msgstr "Versão %s"
 
-#: lib/aboutDialog.js:124
+#: lib/aboutDialog.js:127
 msgid "Computer"
 msgstr "Computador"
 
-#: lib/aboutDialog.js:125
+#: lib/aboutDialog.js:128
 msgid "Processor"
 msgstr "Processador"
 
-#: lib/aboutDialog.js:126
+#: lib/aboutDialog.js:129
 msgid "Memory"
 msgstr "Memória"
 
-#: lib/aboutDialog.js:127
+#: lib/aboutDialog.js:130
 msgid "Graphics"
 msgstr "Placa de Vídeo"
 
-#: lib/aboutDialog.js:129
+#: lib/aboutDialog.js:132
 msgid "Disk"
 msgstr "Disco"
 
-#: lib/aboutDialog.js:129
+#: lib/aboutDialog.js:132
 #, javascript-format
 msgid "%s (%s available)"
 msgstr "%s (%s disponíveis)"
 
-#: lib/aboutDialog.js:130
+#: lib/aboutDialog.js:133
 msgid "GNOME"
 msgstr "GNOME"
 
-#: lib/aboutDialog.js:131
+#: lib/aboutDialog.js:134
 msgid "Kernel"
 msgstr "Kernel"
 
-#: lib/appMenu.js:27
+#: lib/appMenu.js:30
 msgid "No application"
 msgstr "Nenhum aplicativo"
 
-#: lib/appMenu.js:33 lib/appMenu.js:34 lib/appMenu.js:35
+#: lib/appMenu.js:36 lib/appMenu.js:37 lib/appMenu.js:38
 #, javascript-format
 msgid "About %s"
 msgstr "Sobre o %s"
 
-#: lib/appMenu.js:45 lib/appMenu.js:49 lib/appMenu.js:50
+#: lib/appMenu.js:48 lib/appMenu.js:52 lib/appMenu.js:53
 msgid "Settings…"
 msgstr "Configurações…"
 
-#: lib/appMenu.js:55 lib/appMenu.js:56 lib/appMenu.js:57
+#: lib/appMenu.js:58 lib/appMenu.js:59 lib/appMenu.js:60
 #, javascript-format
 msgid "Quit %s"
 msgstr "Sair do %s"
 
-#: lib/appMenu.js:68
+#: lib/appMenu.js:71
 #, javascript-format
 msgid "Hide %s"
 msgstr "Ocultar %s"
 
-#: lib/appMenu.js:74
+#: lib/appMenu.js:77
 msgid "Hide Others"
 msgstr "Ocultar Outros"
 
-#: lib/appMenu.js:79
+#: lib/appMenu.js:82
 msgid "Show All"
 msgstr "Mostrar Tudo"
 
-#: lib/controlCenter/controlCenter.js:116
+#: lib/controlCenter/controlCenter.js:119
 msgid "Display"
 msgstr "Tela"
 
-#: lib/controlCenter/controlCenter.js:117
+#: lib/controlCenter/controlCenter.js:120
 msgid "Sound"
 msgstr "Som"
 
-#: lib/controlCenter/media.js:190
+#: lib/controlCenter/media.js:193
 msgid "Previous"
 msgstr "Anterior"
 
-#: lib/controlCenter/media.js:192
+#: lib/controlCenter/media.js:195
 msgid "Play or Pause"
 msgstr "Reproduzir ou Pausar"
 
-#: lib/controlCenter/media.js:194
+#: lib/controlCenter/media.js:197
 msgid "Next"
 msgstr "Próxima"
 
-#: lib/fallbackMenus.js:182 prefs.js:814
+#: lib/fallbackMenus.js:185 prefs.js:817
 msgid "File"
 msgstr "Arquivo"
 
-#: lib/fallbackMenus.js:184 prefs.js:815
+#: lib/fallbackMenus.js:187 prefs.js:818
 msgid "Edit"
 msgstr "Editar"
 
-#: lib/fallbackMenus.js:186 prefs.js:816
+#: lib/fallbackMenus.js:189 prefs.js:819
 msgid "View"
 msgstr "Visualizar"
 
-#: lib/fallbackMenus.js:188 prefs.js:817
+#: lib/fallbackMenus.js:191 prefs.js:820
 msgid "Window"
 msgstr "Janela"
 
-#: lib/fallbackMenus.js:197 lib/fallbackMenus.js:203 lib/fallbackMenus.js:209
+#: lib/fallbackMenus.js:200 lib/fallbackMenus.js:206 lib/fallbackMenus.js:212
 msgid "New Window"
 msgstr "Nova Janela"
 
-#: lib/fallbackMenus.js:213
+#: lib/fallbackMenus.js:216
 msgid "New Tab"
 msgstr "Nova Aba"
 
-#: lib/fallbackMenus.js:214
+#: lib/fallbackMenus.js:217
 msgid "Open…"
 msgstr "Abrir…"
 
-#: lib/fallbackMenus.js:216
+#: lib/fallbackMenus.js:219
 msgid "Open Recent"
 msgstr "Abrir Recentes"
 
-#: lib/fallbackMenus.js:223
+#: lib/fallbackMenus.js:226
 msgid "Close Window"
 msgstr "Fechar Janela"
 
-#: lib/fallbackMenus.js:230
+#: lib/fallbackMenus.js:233
 msgid "Close All"
 msgstr "Fechar Todas"
 
-#: lib/fallbackMenus.js:235
+#: lib/fallbackMenus.js:238
 msgid "Save"
 msgstr "Salvar"
 
-#: lib/fallbackMenus.js:236
+#: lib/fallbackMenus.js:239
 msgid "Save As…"
 msgstr "Salvar Como…"
 
-#: lib/fallbackMenus.js:238
+#: lib/fallbackMenus.js:241
 msgid "Print…"
 msgstr "Imprimir…"
 
-#: lib/fallbackMenus.js:246 lib/systemMenu.js:170
+#: lib/fallbackMenus.js:249 lib/systemMenu.js:173
 msgid "No recent documents"
 msgstr "Nenhum documento recente"
 
-#: lib/fallbackMenus.js:261 lib/fallbackMenus.js:264
+#: lib/fallbackMenus.js:264 lib/fallbackMenus.js:267
 msgid "Emoji & Symbols"
 msgstr "Emoji e Símbolos"
 
-#: lib/fallbackMenus.js:272
+#: lib/fallbackMenus.js:275
 msgid "Undo"
 msgstr "Desfazer"
 
-#: lib/fallbackMenus.js:273
+#: lib/fallbackMenus.js:276
 msgid "Redo"
 msgstr "Refazer"
 
-#: lib/fallbackMenus.js:275
+#: lib/fallbackMenus.js:278
 msgid "Cut"
 msgstr "Recortar"
 
-#: lib/fallbackMenus.js:276
+#: lib/fallbackMenus.js:279
 msgid "Copy"
 msgstr "Copiar"
 
-#: lib/fallbackMenus.js:277
+#: lib/fallbackMenus.js:280
 msgid "Paste"
 msgstr "Colar"
 
-#: lib/fallbackMenus.js:278
+#: lib/fallbackMenus.js:281
 msgid "Paste Without Formatting"
 msgstr "Colar sem Formatação"
 
-#: lib/fallbackMenus.js:279
+#: lib/fallbackMenus.js:282
 msgid "Delete"
 msgstr "Apagar"
 
-#: lib/fallbackMenus.js:280
+#: lib/fallbackMenus.js:283
 msgid "Select All"
 msgstr "Selecionar Tudo"
 
-#: lib/fallbackMenus.js:283
+#: lib/fallbackMenus.js:286
 msgid "Find"
 msgstr "Buscar"
 
-#: lib/fallbackMenus.js:287
+#: lib/fallbackMenus.js:290
 msgid "Find…"
 msgstr "Buscar…"
 
-#: lib/fallbackMenus.js:288
+#: lib/fallbackMenus.js:291
 msgid "Find Next"
 msgstr "Buscar Próximo"
 
-#: lib/fallbackMenus.js:289
+#: lib/fallbackMenus.js:292
 msgid "Find Previous"
 msgstr "Buscar Anterior"
 
-#: lib/fallbackMenus.js:290
+#: lib/fallbackMenus.js:293
 msgid "Find and Replace…"
 msgstr "Buscar e Substituir…"
 
-#: lib/fallbackMenus.js:301
+#: lib/fallbackMenus.js:304
 msgid "Exit Full Screen"
 msgstr "Sair da Tela Cheia"
 
-#: lib/fallbackMenus.js:301
+#: lib/fallbackMenus.js:304
 msgid "Enter Full Screen"
 msgstr "Entrar em Tela Cheia"
 
-#: lib/fallbackMenus.js:319
+#: lib/fallbackMenus.js:322
 msgid "Show/Hide Sidebar"
 msgstr "Mostrar/Ocultar Barra Lateral"
 
-#: lib/fallbackMenus.js:321
+#: lib/fallbackMenus.js:324
 msgid "Zoom In"
 msgstr "Ampliar"
 
-#: lib/fallbackMenus.js:322
+#: lib/fallbackMenus.js:325
 msgid "Zoom Out"
 msgstr "Reduzir"
 
-#: lib/fallbackMenus.js:323
+#: lib/fallbackMenus.js:326
 msgid "Actual Size"
 msgstr "Tamanho Real"
 
-#: lib/fallbackMenus.js:339
+#: lib/fallbackMenus.js:342
 #, javascript-format
 msgid "Workspace %d"
 msgstr "Área de Trabalho %d"
 
-#: lib/fallbackMenus.js:355
+#: lib/fallbackMenus.js:358
 msgid "Minimize"
 msgstr "Minimizar"
 
-#: lib/fallbackMenus.js:362
+#: lib/fallbackMenus.js:365
 msgid "Zoom"
 msgstr "Zoom"
 
-#: lib/fallbackMenus.js:369
+#: lib/fallbackMenus.js:372
 msgid "Move Window to Left Side of Screen"
 msgstr "Mover para a Metade Esquerda da Tela"
 
-#: lib/fallbackMenus.js:376
+#: lib/fallbackMenus.js:379
 msgid "Move Window to Right Side of Screen"
 msgstr "Mover para a Metade Direita da Tela"
 
-#: lib/fallbackMenus.js:383
+#: lib/fallbackMenus.js:386
 msgid "Move to Next Display"
 msgstr "Mover para o Próximo Monitor"
 
-#: lib/fallbackMenus.js:390
+#: lib/fallbackMenus.js:393
 msgid "Move to Workspace"
 msgstr "Mover para Área de Trabalho"
 
-#: lib/fallbackMenus.js:396
+#: lib/fallbackMenus.js:399
 msgid "Always on Top"
 msgstr "Sempre no Topo"
 
-#: lib/fallbackMenus.js:404
+#: lib/fallbackMenus.js:407
 msgid "Bring All to Front"
 msgstr "Trazer Tudo para a Frente"
 
-#: lib/fallbackMenus.js:424 lib/fallbackMenus.js:433 lib/fallbackMenus.js:437
+#: lib/fallbackMenus.js:427 lib/fallbackMenus.js:436 lib/fallbackMenus.js:440
 #, javascript-format
 msgid "%s Help"
 msgstr "Ajuda do %s"
 
-#: lib/fallbackMenus.js:441 lib/fallbackMenus.js:445 prefs.js:246
+#: lib/fallbackMenus.js:444 lib/fallbackMenus.js:448 prefs.js:249
 msgid "Keyboard Shortcuts"
 msgstr "Atalhos de Teclado"
 
-#: lib/farol/strings.js:25 prefs.js:375
+#: lib/farol/strings.js:28 prefs.js:378
 msgid "Calendar"
 msgstr "Calendário"
 
-#: lib/farol/strings.js:28 prefs.js:379
+#: lib/farol/strings.js:31 prefs.js:382
 msgid "Notifications"
 msgstr "Notificações"
 
-#: lib/farol/strings.js:31
+#: lib/farol/strings.js:34
 msgctxt "farol page"
 msgid "Focus"
 msgstr "Foco"
 
-#: lib/farol/strings.js:34 prefs.js:382
+#: lib/farol/strings.js:37 prefs.js:385
 msgid "Reminders"
 msgstr "Lembretes"
 
-#: lib/farol/strings.js:37 prefs.js:393
+#: lib/farol/strings.js:40 prefs.js:396
 msgid "Weather"
 msgstr "Clima"
 
-#: lib/farol/strings.js:42
+#: lib/farol/strings.js:45
 msgid "Today"
 msgstr "Hoje"
 
-#: lib/farol/strings.js:45
+#: lib/farol/strings.js:48
 msgid "Tomorrow"
 msgstr "Amanhã"
 
-#: lib/farol/strings.js:48
+#: lib/farol/strings.js:51
 msgid "Yesterday"
 msgstr "Ontem"
 
-#: lib/farol/strings.js:51
+#: lib/farol/strings.js:54
 msgid "No Events"
 msgstr "Nenhum evento"
 
-#: lib/farol/strings.js:54
+#: lib/farol/strings.js:57
 msgctxt "event time"
 msgid "All Day"
 msgstr "Dia inteiro"
 
-#: lib/farol/strings.js:57
+#: lib/farol/strings.js:60
 msgid "World Clocks"
 msgstr "Relógios mundiais"
 
 #. Translators: first column of the hourly weather forecast.
-#: lib/farol/strings.js:63
+#: lib/farol/strings.js:66
 msgctxt "weather"
 msgid "Now"
 msgstr "Agora"
 
-#: lib/farol/strings.js:66
+#: lib/farol/strings.js:69
 msgid "No weather data yet"
 msgstr "Ainda sem dados do clima"
 
 #. Translators: today's highest and lowest temperatures, e.g. "H: 29°  L: 24°".
-#: lib/farol/strings.js:70
+#: lib/farol/strings.js:73
 msgid "H: {max}  L: {min}"
 msgstr "Máx.: {max}  Mín.: {min}"
 
 #. Translators: {time} is when the weather was last read, e.g. "15:12".
-#: lib/farol/strings.js:74
+#: lib/farol/strings.js:77
 msgid "Updated at {time}"
 msgstr "Atualizado às {time}"
 
-#: lib/farol/strings.js:79
+#: lib/farol/strings.js:82
 msgid "No Notifications"
 msgstr "Nenhuma notificação"
 
-#: lib/farol/strings.js:82 tray/tray.js:81
+#: lib/farol/strings.js:85 tray/tray.js:84
 msgid "Clear"
 msgstr "Limpar"
 
-#: lib/farol/strings.js:85
+#: lib/farol/strings.js:88
 msgid "Do Not Disturb"
 msgstr "Não Perturbe"
 
-#: lib/farol/strings.js:91
+#: lib/farol/strings.js:94
 msgid "Only urgent notifications appear while Do Not Disturb is on"
 msgstr "Com o Não Perturbe ligado, só as notificações urgentes aparecem"
 
-#: lib/farol/strings.js:96
+#: lib/farol/strings.js:99
 msgctxt "focus phase"
 msgid "Break"
 msgstr "Pausa"
 
-#: lib/farol/strings.js:99
+#: lib/farol/strings.js:102
 msgid "Start"
 msgstr "Iniciar"
 
-#: lib/farol/strings.js:102
+#: lib/farol/strings.js:105
 msgid "Pause"
 msgstr "Pausar"
 
-#: lib/farol/strings.js:105
+#: lib/farol/strings.js:108
 msgid "Resume"
 msgstr "Retomar"
 
-#: lib/farol/strings.js:108
+#: lib/farol/strings.js:111
 msgid "Reset"
 msgstr "Redefinir"
 
-#: lib/farol/strings.js:111
+#: lib/farol/strings.js:114
 msgid "Focus session done"
 msgstr "Sessão de foco concluída"
 
-#: lib/farol/strings.js:114
+#: lib/farol/strings.js:117
 msgid "Time for a break"
 msgstr "Hora de uma pausa"
 
-#: lib/farol/strings.js:117
+#: lib/farol/strings.js:120
 msgid "Start Break"
 msgstr "Iniciar pausa"
 
-#: lib/farol/strings.js:120
+#: lib/farol/strings.js:123
 msgid "Break is over"
 msgstr "A pausa terminou"
 
-#: lib/farol/strings.js:123
+#: lib/farol/strings.js:126
 msgid "Ready to focus again?"
 msgstr "Pronto para focar de novo?"
 
-#: lib/farol/strings.js:126
+#: lib/farol/strings.js:129
 msgid "Start Focus"
 msgstr "Iniciar foco"
 
-#: lib/farol/strings.js:131
+#: lib/farol/strings.js:134
 msgid "New reminder…"
 msgstr "Novo lembrete…"
 
-#: lib/farol/strings.js:134
+#: lib/farol/strings.js:137
 msgid "No reminders"
 msgstr "Nenhum lembrete"
 
-#: lib/farol/strings.js:137
+#: lib/farol/strings.js:140
 msgid "Done"
 msgstr "Feito"
 
-#: lib/farol/strings.js:142
+#: lib/farol/strings.js:145
 msgid "Low Battery"
 msgstr "Bateria fraca"
 
-#: lib/farol/strings.js:145
+#: lib/farol/strings.js:148
 msgid "Battery Charged"
 msgstr "Bateria carregada"
 
-#: lib/farol/strings.js:148 prefs.js:642
+#: lib/farol/strings.js:151 prefs.js:645
 msgid "Caps Lock"
 msgstr "Caps Lock"
 
-#: lib/farol/strings.js:152
+#: lib/farol/strings.js:155
 msgid "Turned on"
 msgstr "Ativado"
 
-#: lib/farol/strings.js:155
+#: lib/farol/strings.js:158
 msgid "Turned off"
 msgstr "Desativado"
 
-#: lib/farol/strings.js:158 lib/statusBar/bluetoothButton.js:88
+#: lib/farol/strings.js:161 lib/statusBar/bluetoothButton.js:91
 msgid "Connected"
 msgstr "Conectado"
 
-#: lib/farol/strings.js:161
+#: lib/farol/strings.js:164
 msgid "Disconnected"
 msgstr "Desconectado"
 
-#: lib/farol/strings.js:164
+#: lib/farol/strings.js:167
 msgid "Offline"
 msgstr "Sem conexão"
 
-#: lib/farol/strings.js:167
+#: lib/farol/strings.js:170
 msgid "The network connection was lost"
 msgstr "A conexão de rede caiu"
 
-#: lib/farol/strings.js:170
+#: lib/farol/strings.js:173
 msgid "Back Online"
 msgstr "Conectado de novo"
 
-#: lib/farol/strings.js:173
+#: lib/farol/strings.js:176
 msgid "Join"
 msgstr "Entrar"
 
-#: lib/farol/strings.js:178
+#: lib/farol/strings.js:181
 msgid "Muted"
 msgstr "Mudo"
 
-#: lib/farol/strings.js:183 lib/statusBar/batteryButton.js:165
-#: lib/statusBar/batteryButton.js:194 prefs.js:650
+#: lib/farol/strings.js:186 lib/statusBar/batteryButton.js:168
+#: lib/statusBar/batteryButton.js:197 prefs.js:653
 msgid "Battery"
 msgstr "Bateria"
 
-#: lib/farol/strings.js:186
+#: lib/farol/strings.js:189
 msgid "Charging"
 msgstr "Carregando"
 
-#: lib/farol/strings.js:189 lib/statusBar/batteryButton.js:268
+#: lib/farol/strings.js:192 lib/statusBar/batteryButton.js:271
 msgid "Charged"
 msgstr "Carregada"
 
-#: lib/farol/strings.js:192
+#: lib/farol/strings.js:195
 msgid "Plugged In"
 msgstr "Na tomada"
 
-#: lib/farol/strings.js:195
+#: lib/farol/strings.js:198
 msgid "Power Saver"
 msgstr "Modo de economia"
 
-#: lib/farol/strings.js:200 prefs.js:380 prefs.js:441
+#: lib/farol/strings.js:203 prefs.js:383 prefs.js:444
 msgid "Shelf"
 msgstr "Prateleira"
 
-#: lib/farol/strings.js:203
+#: lib/farol/strings.js:206
 msgid "Search copied items…"
 msgstr "Buscar nos itens copiados…"
 
-#: lib/farol/strings.js:206
+#: lib/farol/strings.js:209
 msgid "Pause history"
 msgstr "Pausar o histórico"
 
-#: lib/farol/strings.js:209
+#: lib/farol/strings.js:212
 msgid "Resume history"
 msgstr "Retomar o histórico"
 
-#: lib/farol/strings.js:212
+#: lib/farol/strings.js:215
 msgid "Paused: nothing new is saved"
 msgstr "Pausado: nada novo é guardado"
 
-#: lib/farol/strings.js:215
+#: lib/farol/strings.js:218
 msgid "Clear (keeps pinned items)"
 msgstr "Limpar (os fixados ficam)"
 
-#: lib/farol/strings.js:218
+#: lib/farol/strings.js:221
 msgid "Nothing copied yet"
 msgstr "Nada copiado ainda"
 
-#: lib/farol/strings.js:221
+#: lib/farol/strings.js:224
 msgid "Nothing found"
 msgstr "Nada encontrado"
 
-#: lib/farol/strings.js:224
+#: lib/farol/strings.js:227
 msgid "Pin"
 msgstr "Fixar"
 
-#: lib/farol/strings.js:227
+#: lib/farol/strings.js:230
 msgid "Unpin"
 msgstr "Desafixar"
 
-#: lib/farol/strings.js:230 prefs.js:880
+#: lib/farol/strings.js:233 prefs.js:883
 msgid "Remove"
 msgstr "Remover"
 
-#: lib/farol/strings.js:233
+#: lib/farol/strings.js:236
 msgid "Image"
 msgstr "Imagem"
 
-#: lib/farol/strings.js:236
+#: lib/farol/strings.js:239
 msgid "Link"
 msgstr "Link"
 
-#: lib/farol/strings.js:239 tray/tray.js:70
+#: lib/farol/strings.js:242 tray/tray.js:73
 msgid "File Tray"
 msgstr "Bandeja de Arquivos"
 
-#: lib/farol/strings.js:242
+#: lib/farol/strings.js:245
 msgid "Drag files onto the clock to keep them at hand"
 msgstr "Arraste arquivos até o relógio para deixá-los à mão"
 
-#: lib/farol/strings.js:247
+#: lib/farol/strings.js:250
 msgid "Usage"
 msgstr "Uso"
 
-#: lib/farol/strings.js:250
+#: lib/farol/strings.js:253
 msgid "7 days"
 msgstr "7 dias"
 
-#: lib/farol/strings.js:253
+#: lib/farol/strings.js:256
 msgid "Nothing recorded yet"
 msgstr "Nada registrado ainda"
 
-#: lib/farol/strings.js:256
+#: lib/farol/strings.js:259
 msgid "Clear history"
 msgstr "Apagar histórico"
 
 #. Translators: {time} is a duration, e.g. "5 h 12 min".
-#: lib/farol/strings.js:260
+#: lib/farol/strings.js:263
 msgid "Total: {time}"
 msgstr "Total: {time}"
 
 #. Translators: date in the top bar clock, e.g. "Wed, Nov 11". Uses
 #. * GLib.DateTime.format() codes: %a weekday, %-d day, %b month.
-#: lib/farol/strings.js:276
+#: lib/farol/strings.js:279
 msgid "%a, %b %-d"
 msgstr "%a, %-d de %b"
 
 #. Translators: time with seconds, 24-hour format (GLib.DateTime.format codes).
-#: lib/farol/strings.js:290
+#: lib/farol/strings.js:293
 msgctxt "time format"
 msgid "%H:%M:%S"
 msgstr "%H:%M:%S"
 
 #. Translators: time with seconds, 12-hour format (GLib.DateTime.format codes).
-#: lib/farol/strings.js:292
+#: lib/farol/strings.js:295
 msgctxt "time format"
 msgid "%-l:%M:%S %p"
 msgstr "%-l:%M:%S %p"
 
 #. Translators: time in 24-hour format (GLib.DateTime.format codes).
-#: lib/farol/strings.js:296
+#: lib/farol/strings.js:299
 msgctxt "time format"
 msgid "%H:%M"
 msgstr "%H:%M"
 
 #. Translators: time in 12-hour format (GLib.DateTime.format codes).
-#: lib/farol/strings.js:298
+#: lib/farol/strings.js:301
 msgctxt "time format"
 msgid "%-l:%M %p"
 msgstr "%-l:%M %p"
 
 #. Translators: a full date with year, e.g. "Wed, Nov 11, 2027".
-#: lib/farol/strings.js:323
+#: lib/farol/strings.js:326
 msgid "%a, %b %-d, %Y"
 msgstr "%a, %-d de %b de %Y"
 
 #. Translators: a duration; {h} = hours, {m} = minutes (two digits).
-#: lib/farol/strings.js:366
+#: lib/farol/strings.js:369
 msgid "{h} h {m} min"
 msgstr "{h} h {m} min"
 
 #. Translators: a duration in minutes.
 #. Translators: a duration in minutes, e.g. "25 min".
-#: lib/farol/strings.js:369 lib/farol/strings.js:421
+#: lib/farol/strings.js:372 lib/farol/strings.js:424
 msgid "{m} min"
 msgstr "{m} min"
 
 #. Translators: battery, e.g. "1 h 05 min until full".
-#: lib/farol/strings.js:385 lib/statusBar/batteryButton.js:271
+#: lib/farol/strings.js:388 lib/statusBar/batteryButton.js:274
 msgid "{time} until full"
 msgstr "{time} até completar"
 
 #. Translators: battery, e.g. "3 h 20 min left".
-#: lib/farol/strings.js:393 lib/statusBar/batteryButton.js:278
+#: lib/farol/strings.js:396 lib/statusBar/batteryButton.js:281
 msgid "{time} left"
 msgstr "{time} restantes"
 
 #. Translators: low battery alert, {p} = "20%".
-#: lib/farol/strings.js:446
+#: lib/farol/strings.js:449
 msgid "{p} left · plug in the charger"
 msgstr "{p} restantes · conecte o carregador"
 
 #. Translators: an event starting now, {title} = its name.
-#: lib/farol/strings.js:459
+#: lib/farol/strings.js:462
 msgid "{title} is starting"
 msgstr "{title} está começando"
 
 #. Translators: an event about to start, e.g. "Weekly sync in 5 min".
-#: lib/farol/strings.js:462
+#: lib/farol/strings.js:465
 msgid "{title} in {n} min"
 msgstr "{title} em {n} min"
 
 #. Translators: number of files copied, e.g. "3 files".
-#: lib/farol/strings.js:473
+#: lib/farol/strings.js:476
 msgid "{n} file"
 msgid_plural "{n} files"
 msgstr[0] "{n} arquivo"
 msgstr[1] "{n} arquivos"
 
 #. Translators: an hour in the 12-hour weather forecast (GLib.DateTime.format codes).
-#: lib/farol/strings.js:508
+#: lib/farol/strings.js:511
 msgctxt "time format"
 msgid "%-l %p"
 msgstr "%-l %p"
 
-#: lib/forceQuitDialog.js:39
+#: lib/forceQuitDialog.js:42
 msgid "Force Quit Applications"
 msgstr "Forçar Encerramento de Aplicativos"
 
-#: lib/forceQuitDialog.js:43
+#: lib/forceQuitDialog.js:46
 msgid ""
 "If an app doesn’t respond for a while, select its name and click Force Quit."
 msgstr ""
 "Se um aplicativo não responder por algum tempo, selecione seu nome e clique "
 "em Forçar Encerramento."
 
-#: lib/forceQuitDialog.js:63 lib/forceQuitDialog.js:144
+#: lib/forceQuitDialog.js:66 lib/forceQuitDialog.js:147
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: lib/forceQuitDialog.js:67 lib/forceQuitDialog.js:148 prefs.js:249
+#: lib/forceQuitDialog.js:70 lib/forceQuitDialog.js:151 prefs.js:252
 msgid "Force Quit"
 msgstr "Forçar Encerramento"
 
-#: lib/forceQuitDialog.js:140
+#: lib/forceQuitDialog.js:143
 #, javascript-format
 msgid "Force “%s” to quit?"
 msgstr "Forçar o encerramento de “%s”?"
 
-#: lib/forceQuitDialog.js:141
+#: lib/forceQuitDialog.js:144
 msgid "You will lose any unsaved changes."
 msgstr "Você perderá as alterações que não foram salvas."
 
-#: lib/keepAwake.js:92
+#: lib/keepAwake.js:95
 msgid "Keeping the screen on"
 msgstr "Mantendo a tela ligada"
 
-#: lib/keepAwake.js:158
+#: lib/keepAwake.js:161
 msgid "Keep Screen On"
 msgstr "Manter Tela Ligada"
 
-#: lib/menuBar.js:285 lib/menuBar.js:294 prefs.js:818
+#: lib/menuBar.js:288 lib/menuBar.js:297 prefs.js:821
 msgid "Help"
 msgstr "Ajuda"
 
-#: lib/menuSearch.js:122
+#: lib/menuSearch.js:125
 msgid "Search"
 msgstr "Buscar"
 
-#: lib/menuSearch.js:164
+#: lib/menuSearch.js:167
 msgid "No results"
 msgstr "Nenhum resultado"
 
-#: lib/shortcuts.js:80
+#: lib/shortcuts.js:83
 msgid "Space"
 msgstr "Espaço"
 
-#: lib/statusBar/batteryButton.js:42
+#: lib/statusBar/batteryButton.js:45
 msgctxt "Power mode"
 msgid "Low Power"
 msgstr "Pouca Energia"
 
-#: lib/statusBar/batteryButton.js:46
+#: lib/statusBar/batteryButton.js:49
 msgctxt "Power mode"
 msgid "Automatic"
 msgstr "Automático"
 
-#: lib/statusBar/batteryButton.js:50
+#: lib/statusBar/batteryButton.js:53
 msgctxt "Power mode"
 msgid "High Power"
 msgstr "Alto Desempenho"
 
-#: lib/statusBar/batteryButton.js:208
+#: lib/statusBar/batteryButton.js:211
 msgid "Power Mode"
 msgstr "Modo de Energia"
 
-#: lib/statusBar/batteryButton.js:216
+#: lib/statusBar/batteryButton.js:219
 msgid "Using Significant Energy"
 msgstr "Apps Usando Muita Energia"
 
-#: lib/statusBar/batteryButton.js:221
+#: lib/statusBar/batteryButton.js:224
 msgid "No Apps Using Significant Energy"
 msgstr "Nenhum App Usando Muita Energia"
 
-#: lib/statusBar/batteryButton.js:227
+#: lib/statusBar/batteryButton.js:230
 msgid "Battery Settings…"
 msgstr "Configurações da Bateria…"
 
-#: lib/statusBar/batteryButton.js:251
+#: lib/statusBar/batteryButton.js:254
 msgid "Power Source: Power Adapter"
 msgstr "Fonte de Energia: Adaptador de Energia"
 
-#: lib/statusBar/batteryButton.js:252
+#: lib/statusBar/batteryButton.js:255
 msgid "Power Source: Battery"
 msgstr "Fonte de Energia: Bateria"
 
-#: lib/statusBar/batteryButton.js:275
+#: lib/statusBar/batteryButton.js:278
 msgid "Battery Is Not Charging"
 msgstr "A Bateria Não Está Carregando"
 
-#: lib/statusBar/bluetoothButton.js:93
+#: lib/statusBar/bluetoothButton.js:96
 #, javascript-format
 msgid "Disconnect %s"
 msgstr "Desconectar %s"
 
-#: lib/statusBar/bluetoothButton.js:94
+#: lib/statusBar/bluetoothButton.js:97
 #, javascript-format
 msgid "Connect to %s"
 msgstr "Conectar a %s"
 
-#: lib/statusBar/bluetoothButton.js:133 lib/statusBar/bluetoothButton.js:162
+#: lib/statusBar/bluetoothButton.js:136 lib/statusBar/bluetoothButton.js:165
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: lib/statusBar/bluetoothButton.js:172
+#: lib/statusBar/bluetoothButton.js:175
 msgid "Devices"
 msgstr "Dispositivos"
 
-#: lib/statusBar/bluetoothButton.js:184
+#: lib/statusBar/bluetoothButton.js:187
 msgid "Bluetooth Settings…"
 msgstr "Configurações de Bluetooth…"
 
-#: lib/statusBar/bluetoothButton.js:239
+#: lib/statusBar/bluetoothButton.js:242
 msgid "No available or connected devices"
 msgstr "Nenhum dispositivo disponível ou conectado"
 
-#: lib/statusBar/bluetoothButton.js:240
+#: lib/statusBar/bluetoothButton.js:243
 msgid "Turn on Bluetooth to connect to devices"
 msgstr "Ligue o Bluetooth para conectar dispositivos"
 
-#: lib/statusBar/controlCenterButton.js:34
+#: lib/statusBar/controlCenterButton.js:37
 msgid "Control Center"
 msgstr "Centro de controle"
 
-#: lib/statusBar/wifiButton.js:51 lib/statusBar/wifiButton.js:80
+#: lib/statusBar/wifiButton.js:54 lib/statusBar/wifiButton.js:83
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: lib/statusBar/wifiButton.js:95
+#: lib/statusBar/wifiButton.js:98
 msgid "Networks"
 msgstr "Redes"
 
-#: lib/statusBar/wifiButton.js:107
+#: lib/statusBar/wifiButton.js:110
 msgid "Wi-Fi Settings…"
 msgstr "Configurações de Wi-Fi…"
 
-#: lib/systemMenu.js:54 prefs.js:823
+#: lib/systemMenu.js:57 prefs.js:826
 msgid "System Menu"
 msgstr "Menu do Sistema"
 
-#: lib/systemMenu.js:75
+#: lib/systemMenu.js:78
 msgid "About This Computer"
 msgstr "Sobre Este Computador"
 
-#: lib/systemMenu.js:78
+#: lib/systemMenu.js:81
 msgid "System Settings…"
 msgstr "Configurações do Sistema…"
 
-#: lib/systemMenu.js:83 prefs.js:824
+#: lib/systemMenu.js:86 prefs.js:827
 msgid "Software Center…"
 msgstr "Central de Programas…"
 
-#: lib/systemMenu.js:91 prefs.js:825
+#: lib/systemMenu.js:94 prefs.js:828
 msgid "Recent Items"
 msgstr "Itens Recentes"
 
-#: lib/systemMenu.js:97 prefs.js:826
+#: lib/systemMenu.js:100 prefs.js:829
 msgid "Force Quit…"
 msgstr "Forçar Encerramento…"
 
-#: lib/systemMenu.js:104
+#: lib/systemMenu.js:107
 msgid "Suspend"
 msgstr "Suspender"
 
-#: lib/systemMenu.js:110
+#: lib/systemMenu.js:113
 msgid "Restart…"
 msgstr "Reiniciar…"
 
-#: lib/systemMenu.js:116
+#: lib/systemMenu.js:119
 msgid "Shut Down…"
 msgstr "Desligar…"
 
-#: lib/systemMenu.js:123
+#: lib/systemMenu.js:126
 msgid "Lock Screen"
 msgstr "Bloquear Tela"
 
-#: lib/systemMenu.js:129
+#: lib/systemMenu.js:132
 #, javascript-format
 msgid "Log Out “%s”…"
 msgstr "Encerrar Sessão de “%s”…"
 
-#: lib/systemMenu.js:139
+#: lib/systemMenu.js:142
 msgid "Applications"
 msgstr "Aplicativos"
 
-#: lib/systemMenu.js:153
+#: lib/systemMenu.js:156
 msgid "No recent applications"
 msgstr "Nenhum aplicativo recente"
 
-#: lib/systemMenu.js:156
+#: lib/systemMenu.js:159
 msgid "Documents"
 msgstr "Documentos"
 
-#: lib/systemMenu.js:158
+#: lib/systemMenu.js:161
 msgid "File history is turned off in Privacy settings"
 msgstr ""
 "O histórico de arquivos está desativado nas configurações de Privacidade"
 
-#: lib/systemMenu.js:175
+#: lib/systemMenu.js:178
 msgid "Clear Menu"
 msgstr "Limpar Menu"
 
-#: prefs/aboutPage.js:73
+#: prefs/aboutPage.js:76
 msgid "About"
 msgstr "Sobre"
 
-#: prefs/aboutPage.js:110
+#: prefs/aboutPage.js:113
 msgid "Links"
 msgstr "Links"
 
-#: prefs/aboutPage.js:112
+#: prefs/aboutPage.js:115
 msgid "GitHub repository"
 msgstr "Repositório no GitHub"
 
-#: prefs/aboutPage.js:128
+#: prefs/aboutPage.js:131
 msgid "Credits"
 msgstr "Créditos"
 
-#: prefs/aboutPage.js:130
+#: prefs/aboutPage.js:133
 msgid "Features"
 msgstr "Recursos"
 
-#: prefs/aboutPage.js:131
+#: prefs/aboutPage.js:134
 msgid "Notice"
 msgstr "Aviso"
 
-#: prefs.js:119
+#: prefs.js:122
 msgid "Disabled"
 msgstr "Desativado"
 
-#: prefs.js:137
+#: prefs.js:140
 msgid "Press the new shortcut"
 msgstr "Pressione o novo atalho"
 
-#: prefs.js:138
+#: prefs.js:141
 msgid "Esc cancels · Backspace disables the shortcut"
 msgstr "Esc cancela · Backspace desativa o atalho"
 
-#: prefs.js:141
+#: prefs.js:144
 msgid "Set Shortcut"
 msgstr "Definir Atalho"
 
-#: prefs.js:176
+#: prefs.js:179
 msgid "General"
 msgstr "Geral"
 
-#: prefs.js:180 prefs.js:702
+#: prefs.js:183 prefs.js:705
 msgid "Menu Bar"
 msgstr "Barra de Menus"
 
-#: prefs.js:181
+#: prefs.js:184
 msgid "Standard menus"
 msgstr "Menus padrão"
 
-#: prefs.js:182
+#: prefs.js:185
 msgid "Show File, Edit, View and Window when the app has no menus of its own"
 msgstr ""
 "Mostrar Arquivo, Editar, Visualizar e Janela quando o app não tem menus "
 "próprios"
 
-#: prefs.js:183
+#: prefs.js:186
 msgid "Hide the Activities button"
 msgstr "Ocultar o botão Atividades"
 
-#: prefs.js:184
+#: prefs.js:187
 msgid "macOS-style Control Center"
 msgstr "Centro de controle no estilo do macOS"
 
-#: prefs.js:185
+#: prefs.js:188
 msgid ""
 "Quick Settings in blocks: connectivity, Focus, Display, Sound and Now Playing"
 msgstr ""
 "Configurações Rápidas em blocos: conectividade, Foco, Tela, Som e Tocando "
 "agora"
 
-#: prefs.js:186
+#: prefs.js:189
 msgid "Floating bar"
 msgstr "Barra flutuante"
 
-#: prefs.js:187
+#: prefs.js:190
 msgid ""
 "Rounded corners and a small margin from the screen edges; it touches the "
 "edges while a window is maximized"
@@ -962,80 +962,80 @@ msgstr ""
 "Cantos arredondados e uma pequena margem das bordas da tela; encosta nas "
 "bordas enquanto houver uma janela maximizada"
 
-#: prefs.js:188
+#: prefs.js:191
 msgid "Bar style"
 msgstr "Estilo da barra"
 
-#: prefs.js:189
+#: prefs.js:192
 msgid "Transparent"
 msgstr "Transparente"
 
-#: prefs.js:190
+#: prefs.js:193
 msgid "GNOME default"
 msgstr "Padrão GNOME"
 
-#: prefs.js:191
+#: prefs.js:194
 msgid "Absolute black"
 msgstr "Preto absoluto"
 
-#: prefs.js:192
+#: prefs.js:195
 msgid "Glass"
 msgstr "Vidro"
 
-#: prefs.js:193
+#: prefs.js:196
 msgid "Transparent, Black and Glass ignore the Blur my Shell effect on the bar"
 msgstr "Transparente, Preto e Vidro ignoram o efeito do Blur my Shell na barra"
 
-#: prefs.js:196
+#: prefs.js:199
 msgid "Glass blur"
 msgstr "Desfoque do vidro"
 
-#: prefs.js:197
+#: prefs.js:200
 msgid "How blurred the wallpaper behind the bar looks"
 msgstr "Quanto o papel de parede atrás da barra fica desfocado"
 
-#: prefs.js:198
+#: prefs.js:201
 msgid "Glass tint (%)"
 msgstr "Tonalidade do vidro (%)"
 
-#: prefs.js:199
+#: prefs.js:202
 msgid ""
 "How much the glass color tints the colors behind it, without darkening them"
 msgstr "Quanto a cor do vidro tinge as cores atrás dele, sem escurecer"
 
-#: prefs.js:208
+#: prefs.js:211
 msgid "Farol-style menus"
 msgstr "Menus no estilo Farol"
 
-#: prefs.js:209
+#: prefs.js:212
 msgid "Menus come out of the bar as smoked glass, with a spring animation"
 msgstr "Os menus saem da barra como vidro fumê, com animação de mola"
 
-#: prefs.js:210
+#: prefs.js:213
 msgid "Clock position"
 msgstr "Posição do relógio"
 
-#: prefs.js:211
+#: prefs.js:214
 msgid "Center"
 msgstr "Centro"
 
-#: prefs.js:212
+#: prefs.js:215
 msgid "Right (like macOS)"
 msgstr "Direita (como no macOS)"
 
-#: prefs.js:213
+#: prefs.js:216
 msgid "Used with the GNOME clock"
 msgstr "Vale com o relógio do GNOME"
 
-#: prefs.js:222
+#: prefs.js:225
 msgid "Status Icons"
 msgstr "Ícones de Status"
 
-#: prefs.js:223
+#: prefs.js:226
 msgid "Classic GNOME layout"
 msgstr "Layout clássico do GNOME"
 
-#: prefs.js:224
+#: prefs.js:227
 msgid ""
 "All icons in one button, with the volume icon, as before: no Control Center "
 "button and no Wi-Fi, Bluetooth or battery menus"
@@ -1043,28 +1043,28 @@ msgstr ""
 "Todos os ícones num botão só, com o ícone de volume, como antes: sem o botão "
 "do centro de controle e sem os menus do Wi-Fi, do Bluetooth e da bateria"
 
-#: prefs.js:226
+#: prefs.js:229
 msgid "Control Center button"
 msgstr "Botão do centro de controle"
 
-#: prefs.js:227
+#: prefs.js:230
 msgid "Two switches next to the clock; a click opens the Control Center"
 msgstr ""
 "Dois interruptores ao lado do relógio; um clique abre o centro de controle"
 
-#: prefs.js:228
+#: prefs.js:231
 msgid "Wi-Fi and Bluetooth menus"
 msgstr "Menus do Wi-Fi e do Bluetooth"
 
-#: prefs.js:229
+#: prefs.js:232
 msgid "Each icon opens its own menu with networks or devices"
 msgstr "Cada ícone abre o próprio menu, com as redes ou os dispositivos"
 
-#: prefs.js:230
+#: prefs.js:233
 msgid "Battery menu"
 msgstr "Menu da bateria"
 
-#: prefs.js:231
+#: prefs.js:234
 msgid ""
 "The battery icon opens its own menu with the power source, power mode and "
 "apps using significant energy"
@@ -1072,31 +1072,31 @@ msgstr ""
 "O ícone da bateria abre o próprio menu, com a fonte de energia, o modo de "
 "energia e os apps usando muita energia"
 
-#: prefs.js:232
+#: prefs.js:235
 msgid "Volume icon in the bar"
 msgstr "Ícone de volume na barra"
 
-#: prefs.js:233
+#: prefs.js:236
 msgid "When off, sound is controlled from the Control Center"
 msgstr "Desligado, o som fica no centro de controle"
 
-#: prefs.js:247
+#: prefs.js:250
 msgid "Focus the menu bar"
 msgstr "Focar a barra de menus"
 
-#: prefs.js:248
+#: prefs.js:251
 msgid "Opens the app menu; use the arrow keys to navigate"
 msgstr "Abre o menu do app; use as setas para navegar"
 
-#: prefs.js:252
+#: prefs.js:255
 msgid "Multiple Monitors"
 msgstr "Vários Monitores"
 
-#: prefs.js:254
+#: prefs.js:257
 msgid "The menu bar is shown on the primary monitor"
 msgstr "A barra de menus aparece no monitor principal"
 
-#: prefs.js:255
+#: prefs.js:258
 msgid ""
 "GNOME has a single top bar, on the primary monitor. Showing the menus on "
 "every monitor would need a second bar, which this extension does not create."
@@ -1104,11 +1104,11 @@ msgstr ""
 "O GNOME tem uma única barra superior, no monitor principal. Mostrar os menus "
 "em todos os monitores exigiria uma segunda barra, que esta extensão não cria."
 
-#: prefs.js:266
+#: prefs.js:269
 msgid "Program Icons"
 msgstr "Ícones de Programas"
 
-#: prefs.js:267
+#: prefs.js:270
 msgid ""
 "Tray icons of programs such as Discord, Steam and Telegram (AppIndicator and "
 "StatusNotifierItem), with the menu of each program. Monochrome uses the "
@@ -1118,11 +1118,11 @@ msgstr ""
 "e StatusNotifierItem), com o menu de cada programa. Monocromático usa o "
 "ícone simbólico quando o tema tem um; senão, tons de cinza."
 
-#: prefs.js:274
+#: prefs.js:277
 msgid "The “AppIndicator and KStatusNotifierItem Support” extension is active"
 msgstr "A extensão “AppIndicator and KStatusNotifierItem Support” está ativa"
 
-#: prefs.js:275
+#: prefs.js:278
 msgid ""
 "It takes priority. Disable it in the Extensions app to use the icons of "
 "AeroTask."
@@ -1130,41 +1130,41 @@ msgstr ""
 "Ela tem prioridade. Desative-a no app Extensões para usar os ícones do "
 "AeroTask."
 
-#: prefs.js:288
+#: prefs.js:291
 msgid "Show program icons in the bar"
 msgstr "Mostrar ícones de programas na barra"
 
-#: prefs.js:289 prefs.js:696
+#: prefs.js:292 prefs.js:699
 msgid "Icon style"
 msgstr "Estilo do ícone"
 
-#: prefs.js:290
+#: prefs.js:293
 msgid "Monochrome (like macOS)"
 msgstr "Monocromático (como no macOS)"
 
-#: prefs.js:291
+#: prefs.js:294
 msgid "Original colors"
 msgstr "Cores originais"
 
-#: prefs.js:298
+#: prefs.js:301
 msgid "Programs"
 msgstr "Programas"
 
-#: prefs.js:299
+#: prefs.js:302
 msgid "Choose which icons appear; programs show up here after they run once"
 msgstr ""
 "Escolha quais ícones aparecem; os programas entram nesta lista depois de "
 "abertos uma vez"
 
-#: prefs.js:309
+#: prefs.js:312
 msgid "No program seen yet"
 msgstr "Nenhum programa visto ainda"
 
-#: prefs.js:341 prefs.js:346
+#: prefs.js:344 prefs.js:349
 msgid "Clock"
 msgstr "Relógio"
 
-#: prefs.js:347
+#: prefs.js:350
 msgid ""
 "A macOS-style clock in the right corner; click it for the calendar, "
 "notifications, copied items, focus and reminders"
@@ -1172,73 +1172,73 @@ msgstr ""
 "Relógio no canto direito, como no macOS; clique nele para o calendário, as "
 "notificações, os itens copiados, o foco e os lembretes"
 
-#: prefs.js:349
+#: prefs.js:352
 msgid "Use the AeroTask clock"
 msgstr "Usar o relógio do AeroTask"
 
-#: prefs.js:350
+#: prefs.js:353
 msgid "Replaces the GNOME clock"
 msgstr "Substitui o relógio do GNOME"
 
-#: prefs.js:355
+#: prefs.js:358
 msgid "Time format"
 msgstr "Formato da hora"
 
-#: prefs.js:356
+#: prefs.js:359
 msgid "24-hour (13:30)"
 msgstr "24 horas (13:30)"
 
-#: prefs.js:357
+#: prefs.js:360
 msgid "12-hour (1:30 PM)"
 msgstr "12 horas (1:30 PM)"
 
-#: prefs.js:358
+#: prefs.js:361
 msgid "The same option as in GNOME Settings"
 msgstr "A mesma opção das Configurações do GNOME"
 
-#: prefs.js:359
+#: prefs.js:362
 msgid "Show seconds"
 msgstr "Mostrar os segundos"
 
-#: prefs.js:362
+#: prefs.js:365
 msgid "Show the date beside the time"
 msgstr "Mostrar a data ao lado da hora"
 
-#: prefs.js:372
+#: prefs.js:375
 msgid "Pages"
 msgstr "Páginas"
 
-#: prefs.js:373
+#: prefs.js:376
 msgid "What appears when you click the clock"
 msgstr "O que aparece quando você clica no relógio"
 
-#: prefs.js:376
+#: prefs.js:379
 msgid "World clocks on the Calendar page"
 msgstr "Relógios mundiais na página Calendário"
 
-#: prefs.js:377
+#: prefs.js:380
 msgid "The cities from the Clocks app"
 msgstr "As cidades do app Relógios"
 
-#: prefs.js:380
+#: prefs.js:383
 msgid "Clipboard history and the file tray"
 msgstr "Histórico da área de transferência e a bandeja de arquivos"
 
-#: prefs.js:381 prefs.js:454
+#: prefs.js:384 prefs.js:457
 msgid "Focus"
 msgstr "Foco"
 
-#: prefs.js:383
+#: prefs.js:386
 msgid "App usage"
 msgstr "Uso de apps"
 
-#: prefs.js:384
+#: prefs.js:387
 msgid "Records how long each app is in use; stored only on this computer"
 msgstr ""
 "Registra quanto tempo cada app fica em uso; os dados ficam só neste "
 "computador"
 
-#: prefs.js:394
+#: prefs.js:397
 msgid ""
 "From GNOME’s weather service (MET Norway); only the city’s approximate "
 "position is sent. “Automatic” uses the location of the GNOME Weather "
@@ -1248,64 +1248,64 @@ msgstr ""
 "é enviada. “Automática” usa a localização das configurações de Clima do "
 "GNOME."
 
-#: prefs.js:396
+#: prefs.js:399
 msgid "Show the temperature beside the clock"
 msgstr "Mostrar a temperatura ao lado do relógio"
 
-#: prefs.js:398
+#: prefs.js:401
 msgid "Unit"
 msgstr "Unidade"
 
-#: prefs.js:399
+#: prefs.js:402
 msgid "Celsius (°C)"
 msgstr "Celsius (°C)"
 
-#: prefs.js:400
+#: prefs.js:403
 msgid "Fahrenheit (°F)"
 msgstr "Fahrenheit (°F)"
 
-#: prefs.js:402
+#: prefs.js:405
 msgid "Location"
 msgstr "Localização"
 
-#: prefs.js:405
+#: prefs.js:408
 msgctxt "weather location"
 msgid "Automatic"
 msgstr "Automática"
 
-#: prefs.js:406
+#: prefs.js:409
 msgid "Chosen city"
 msgstr "Cidade escolhida"
 
-#: prefs.js:418
+#: prefs.js:421
 msgid "Weather page"
 msgstr "Página Clima"
 
-#: prefs.js:419
+#: prefs.js:422
 msgid "Today’s forecast and the next days, in the clock pop-up"
 msgstr "A previsão de hoje e dos próximos dias, no pop-up do relógio"
 
-#: prefs.js:420
+#: prefs.js:423
 msgid "Today, hour by hour"
 msgstr "Hoje, hora a hora"
 
-#: prefs.js:421
+#: prefs.js:424
 msgid "Next days"
 msgstr "Próximos dias"
 
-#: prefs.js:422
+#: prefs.js:425
 msgid "Highest and lowest temperature and the weather of each day"
 msgstr "Temperatura máxima e mínima e o tempo de cada dia"
 
-#: prefs.js:423
+#: prefs.js:426
 msgid "How many days"
 msgstr "Quantos dias"
 
-#: prefs.js:424
+#: prefs.js:427
 msgid "The forecast reaches about 9 days ahead"
 msgstr "A previsão vai até uns 9 dias à frente"
 
-#: prefs.js:442
+#: prefs.js:445
 msgid ""
 "Copied texts, links, images and files. Passwords copied from password "
 "managers are never saved."
@@ -1313,94 +1313,94 @@ msgstr ""
 "Textos, links, imagens e arquivos copiados. Senhas copiadas de gerenciadores "
 "de senha nunca são guardadas."
 
-#: prefs.js:444
+#: prefs.js:447
 msgid "Open the clipboard history"
 msgstr "Abrir o histórico da área de transferência"
 
-#: prefs.js:445
+#: prefs.js:448
 msgid "Paste right away"
 msgstr "Colar na hora"
 
-#: prefs.js:446
+#: prefs.js:449
 msgid ""
 "Choosing an item also pastes it into the app (Ctrl+Shift+V in terminals)"
 msgstr "Escolher um item também cola no app (Ctrl+Shift+V nos terminais)"
 
-#: prefs.js:447
+#: prefs.js:450
 msgid "Items to keep"
 msgstr "Itens guardados"
 
-#: prefs.js:448
+#: prefs.js:451
 msgid "Pinned items are not counted"
 msgstr "Os fixados não entram na conta"
 
-#: prefs.js:449
+#: prefs.js:452
 msgid "Keep between sessions"
 msgstr "Guardar entre sessões"
 
-#: prefs.js:450
+#: prefs.js:453
 msgid ""
 "Turned off, the history lives only in memory and is gone when you log out"
 msgstr ""
 "Desligado, o histórico fica só na memória e some quando você sai da sessão"
 
-#: prefs.js:455
+#: prefs.js:458
 msgid "Also adjustable on the Focus page, with − and +"
 msgstr "Também dá para ajustar na página Foco, com − e +"
 
-#: prefs.js:457
+#: prefs.js:460
 msgid "Focus length"
 msgstr "Duração do foco"
 
-#: prefs.js:457 prefs.js:458 prefs.js:676
+#: prefs.js:460 prefs.js:461 prefs.js:679
 msgid "In minutes"
 msgstr "Em minutos"
 
-#: prefs.js:458
+#: prefs.js:461
 msgid "Break length"
 msgstr "Duração da pausa"
 
-#: prefs.js:459
+#: prefs.js:462
 msgid "Do Not Disturb while focusing"
 msgstr "Não Perturbe durante o foco"
 
-#: prefs.js:460
+#: prefs.js:463
 msgid "Turned off again at the end, if it was the focus that turned it on"
 msgstr "Desligado de novo no fim, se foi o foco que o ligou"
 
-#: prefs.js:494
+#: prefs.js:497
 msgid "City"
 msgstr "Cidade"
 
-#: prefs.js:497
+#: prefs.js:500
 msgid "None chosen"
 msgstr "Nenhuma escolhida"
 
-#: prefs.js:512
+#: prefs.js:515
 msgid "Search for a city…"
 msgstr "Buscar uma cidade…"
 
-#: prefs.js:521 prefs.js:561
+#: prefs.js:524 prefs.js:564
 msgid "Type at least two letters"
 msgstr "Digite pelo menos duas letras"
 
-#: prefs.js:545
+#: prefs.js:548
 msgid "Choose a City"
 msgstr "Escolha uma Cidade"
 
-#: prefs.js:561
+#: prefs.js:564
 msgid "No city found"
 msgstr "Nenhuma cidade encontrada"
 
-#: prefs.js:624
+#: prefs.js:627
 msgid "Alerts"
 msgstr "Alertas"
 
-#: prefs.js:636
+#: prefs.js:639
 msgid "Center of the Screen"
 msgstr "Centro da Tela"
 
-#: prefs.js:637
+#: prefs.js:640
 msgid ""
 "A macOS-style HUD in place of GNOME’s pop-up. Volume and brightness show for "
 "any change (keys, the Quick Settings controls, apps…)"
@@ -1409,71 +1409,71 @@ msgstr ""
 "aparecem em qualquer mudança (teclas, controles das Configurações Rápidas, "
 "apps…)"
 
-#: prefs.js:639
+#: prefs.js:642
 msgid "Volume"
 msgstr "Volume"
 
-#: prefs.js:640
+#: prefs.js:643
 msgid "Brightness"
 msgstr "Brilho"
 
-#: prefs.js:641
+#: prefs.js:644
 msgid "Screen and keyboard backlight"
 msgstr "Da tela e da luz do teclado"
 
-#: prefs.js:643
+#: prefs.js:646
 msgid "Quick Settings Buttons"
 msgstr "Botões das Configurações Rápidas"
 
-#: prefs.js:644
+#: prefs.js:647
 msgid "Wi-Fi, Bluetooth, Power Mode, Night Light, Keep Screen On…"
 msgstr "Wi-Fi, Bluetooth, Modo de energia, Luz noturna, Manter Tela Ligada…"
 
-#: prefs.js:645
+#: prefs.js:648
 msgid "Show the percentage"
 msgstr "Mostrar a porcentagem"
 
-#: prefs.js:646
+#: prefs.js:649
 msgid "“65%” below the volume and brightness bar"
 msgstr "“65%” embaixo da barra de volume e brilho"
 
-#: prefs.js:651
+#: prefs.js:654
 msgid "MacBook-style battery icon"
 msgstr "Ícone de bateria estilo MacBook"
 
-#: prefs.js:652
+#: prefs.js:655
 msgid "Replaces the GNOME battery icon in the top bar"
 msgstr "Substitui o ícone de bateria do GNOME na barra superior"
 
-#: prefs.js:653
+#: prefs.js:656
 msgid "Show the battery percentage"
 msgstr "Mostrar a porcentagem da bateria"
 
-#: prefs.js:654
+#: prefs.js:657
 msgid "Inside the battery icon"
 msgstr "Dentro do ícone da bateria"
 
-#: prefs.js:659
+#: prefs.js:662
 msgid "Battery Alerts"
 msgstr "Alertas da Bateria"
 
-#: prefs.js:660
+#: prefs.js:663
 msgid "Low battery"
 msgstr "Bateria fraca"
 
-#: prefs.js:661
+#: prefs.js:664
 msgid "Once at 20% and once at 10%; the 10% alert shows even in Do Not Disturb"
 msgstr "Uma vez em 20% e outra em 10%; o de 10% aparece mesmo no Não Perturbe"
 
-#: prefs.js:662
+#: prefs.js:665
 msgid "Battery charged"
 msgstr "Bateria carregada"
 
-#: prefs.js:666
+#: prefs.js:669
 msgid "Other Alerts"
 msgstr "Outros Alertas"
 
-#: prefs.js:667
+#: prefs.js:670
 msgid ""
 "Only important alerts: they wait for full screen to end and are held back in "
 "Do Not Disturb"
@@ -1481,155 +1481,155 @@ msgstr ""
 "Só os importantes: esperam a tela cheia acabar e ficam retidos no Não "
 "Perturbe"
 
-#: prefs.js:669
+#: prefs.js:672
 msgid "Bluetooth devices"
 msgstr "Dispositivos Bluetooth"
 
-#: prefs.js:670
+#: prefs.js:673
 msgid "When a device connects or disconnects"
 msgstr "Quando um dispositivo conecta ou desconecta"
 
-#: prefs.js:671
+#: prefs.js:674
 msgid "No internet connection"
 msgstr "Sem conexão com a internet"
 
-#: prefs.js:672
+#: prefs.js:675
 msgid "After 5 seconds offline, and again when it comes back"
 msgstr "Depois de 5 segundos sem conexão, e de novo quando ela volta"
 
-#: prefs.js:673
+#: prefs.js:676
 msgid "Calendar events"
 msgstr "Eventos da agenda"
 
-#: prefs.js:674
+#: prefs.js:677
 msgid "With a “Join” button for Meet, Zoom, Teams and Webex"
 msgstr "Com o botão “Entrar” para Meet, Zoom, Teams e Webex"
 
-#: prefs.js:675
+#: prefs.js:678
 msgid "Remind me before the event"
 msgstr "Avisar antes do evento"
 
-#: prefs.js:685
+#: prefs.js:688
 msgid "Appearance"
 msgstr "Aparência"
 
-#: prefs.js:691
+#: prefs.js:694
 msgid "System Icon"
 msgstr "Ícone do Sistema"
 
-#: prefs.js:692
+#: prefs.js:695
 msgid "The logo shown in place of the Apple menu"
 msgstr "O logo mostrado no lugar da maçã"
 
-#: prefs.js:695
+#: prefs.js:698
 msgid "Icon size"
 msgstr "Tamanho do ícone"
 
-#: prefs.js:695 prefs.js:714
+#: prefs.js:698 prefs.js:717
 msgid "In pixels"
 msgstr "Em pixels"
 
-#: prefs.js:697
+#: prefs.js:700
 msgid "Symbolic (follows the theme color)"
 msgstr "Simbólico (segue a cor do tema)"
 
-#: prefs.js:698
+#: prefs.js:701
 msgid "Color"
 msgstr "Colorido"
 
-#: prefs.js:703
+#: prefs.js:706
 msgid "App name in bold"
 msgstr "Nome do app em negrito"
 
-#: prefs.js:704
+#: prefs.js:707
 msgid "Title spacing"
 msgstr "Espaçamento dos títulos"
 
-#: prefs.js:705
+#: prefs.js:708
 msgid "Space on each side of a menu title, in pixels"
 msgstr "Espaço de cada lado de um título de menu, em pixels"
 
-#: prefs.js:708
+#: prefs.js:711
 msgid "Drop-down Menus"
 msgstr "Menus Suspensos"
 
-#: prefs.js:709
+#: prefs.js:712
 msgid "Shortcut style"
 msgstr "Estilo dos atalhos"
 
-#: prefs.js:710
+#: prefs.js:713
 msgid "Text (Ctrl+C)"
 msgstr "Texto (Ctrl+C)"
 
-#: prefs.js:711
+#: prefs.js:714
 msgid "Mac symbols (⌃C)"
 msgstr "Símbolos do Mac (⌃C)"
 
-#: prefs.js:713
+#: prefs.js:716
 msgid "Opacity"
 msgstr "Opacidade"
 
-#: prefs.js:713
+#: prefs.js:716
 msgid "In percent"
 msgstr "Em porcentagem"
 
-#: prefs.js:714
+#: prefs.js:717
 msgid "Corner radius"
 msgstr "Arredondamento dos cantos"
 
-#: prefs.js:764
+#: prefs.js:767
 msgid "Automatic"
 msgstr "Automático"
 
-#: prefs.js:767
+#: prefs.js:770
 msgid "Custom…"
 msgstr "Personalizado…"
 
-#: prefs.js:784
+#: prefs.js:787
 msgid "Images (SVG, PNG)"
 msgstr "Imagens (SVG, PNG)"
 
-#: prefs.js:790
+#: prefs.js:793
 msgid "Choose an Icon"
 msgstr "Escolha um Ícone"
 
-#: prefs.js:806
+#: prefs.js:809
 msgid "Menus"
 msgstr "Menus"
 
-#: prefs.js:811
+#: prefs.js:814
 msgid "Standard Menus"
 msgstr "Menus Padrão"
 
-#: prefs.js:812
+#: prefs.js:815
 msgid "Used when the app does not export menus of its own"
 msgstr "Usados quando o app não exporta menus próprios"
 
-#: prefs.js:819
+#: prefs.js:822
 msgid "Search field in the Help menu"
 msgstr "Campo de busca no menu Ajuda"
 
-#: prefs.js:820
+#: prefs.js:823
 msgid "Searches every menu item of the current app"
 msgstr "Procura em todos os itens de menu do app atual"
 
-#: prefs.js:827
+#: prefs.js:830
 msgid "Suspend, Restart and Shut Down"
 msgstr "Suspender, Reiniciar e Desligar"
 
-#: prefs.js:834
+#: prefs.js:837
 msgid "Compatibility"
 msgstr "Compatibilidade"
 
-#: prefs.js:838
+#: prefs.js:841
 msgid "Apps That Use DBusMenu"
 msgstr "Apps que Usam DBusMenu"
 
-#: prefs.js:839
+#: prefs.js:842
 msgid "Read menus from Qt, Electron and similar apps"
 msgstr "Ler menus de apps Qt, Electron e semelhantes"
 
-#: prefs.js:840
+#: prefs.js:843
 msgid ""
 "Provides the com.canonical.AppMenu.Registrar service. Works with apps "
 "running through XWayland; apps that were already open need to be restarted."
@@ -1637,23 +1637,23 @@ msgstr ""
 "Oferece o serviço com.canonical.AppMenu.Registrar. Funciona com apps rodando "
 "pelo XWayland; apps que já estavam abertos precisam ser reiniciados."
 
-#: prefs.js:845
+#: prefs.js:848
 msgid "Troubleshooting"
 msgstr "Solução de Problemas"
 
-#: prefs.js:846
+#: prefs.js:849
 msgid "Debug mode"
 msgstr "Modo de depuração"
 
-#: prefs.js:847
+#: prefs.js:850
 msgid "Writes details to the system journal (journalctl)"
 msgstr "Grava detalhes no registro do sistema (journalctl)"
 
-#: prefs.js:855
+#: prefs.js:858
 msgid "Ignored Apps"
 msgstr "Apps Ignorados"
 
-#: prefs.js:856
+#: prefs.js:859
 msgid ""
 "These apps always use the standard menus. Use the app ID (e.g. "
 "org.gnome.TextEditor) or the window class (WM_CLASS)."
@@ -1661,11 +1661,11 @@ msgstr ""
 "Estes apps sempre usam os menus padrão. Use o ID do app (ex.: "
 "org.gnome.TextEditor) ou a classe da janela (WM_CLASS)."
 
-#: prefs.js:860
+#: prefs.js:863
 msgid "Add app"
 msgstr "Adicionar app"
 
-#: prefs.js:909
+#: prefs.js:912
 msgid ""
 "A glassy top bar for GNOME with global app menus, a clock panel, a tile-"
 "style control center and a clean tray."
@@ -1673,15 +1673,15 @@ msgstr ""
 "Uma barra superior de vidro para o GNOME, com menus globais dos apps, painel "
 "do relógio, centro de controle em blocos e uma bandeja limpa."
 
-#: prefs.js:912
-msgid "GPL-3.0 or later"
-msgstr "GPL-3.0 ou posterior"
-
 #: prefs.js:915
+msgid "MIT License"
+msgstr "Licença MIT"
+
+#: prefs.js:918
 msgid "Web Developer · Author and maintainer"
 msgstr "Web Developer · Autor e mantenedor"
 
-#: prefs.js:916
+#: prefs.js:919
 msgid ""
 "Global menu bar with the app’s own menus · Menu search in Help · System menu "
 "· Clock panel with calendar, weather, notifications, Shelf, focus timer and "
@@ -1694,25 +1694,28 @@ msgstr ""
 "Ícones de status com menus próprios · HUD no centro da tela · Ícones de "
 "bandeja monocromáticos · Barra de vidro flutuante"
 
-#: prefs.js:917
+#: prefs.js:920
 msgid "AeroTask is an independent, open-source project."
 msgstr "AeroTask é um projeto independente e de código aberto."
 
-#: tray/tray.js:89
+#: tray/tray.js:92
 msgid "Drag all files from here"
 msgstr "Arraste daqui para levar todos os arquivos"
 
-#: tray/tray.js:96
+#: tray/tray.js:99
 msgid "Drop Files Here"
 msgstr "Solte Arquivos Aqui"
 
-#: tray/tray.js:97
+#: tray/tray.js:100
 msgid "They stay here until you drag them somewhere else"
 msgstr "Eles ficam aqui até você arrastá-los para outro lugar"
 
-#: tray/tray.js:236
+#: tray/tray.js:239
 msgid "Remove from the tray"
 msgstr "Tirar da bandeja"
+
+#~ msgid "GPL-3.0 or later"
+#~ msgstr "GPL-3.0 ou posterior"
 
 #~ msgid "Darker keeps the text readable on light wallpapers"
 #~ msgstr "Mais escuro mantém o texto legível em papéis de parede claros"
@@ -1740,9 +1743,6 @@ msgstr "Tirar da bandeja"
 
 #~ msgid "Source code"
 #~ msgstr "Código-fonte"
-
-#~ msgid "License"
-#~ msgstr "Licença"
 
 #~ msgid "GNU General Public License, version 3 or later"
 #~ msgstr "GNU General Public License, versão 3 ou posterior"

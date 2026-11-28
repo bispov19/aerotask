@@ -1,4 +1,7 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
+// AeroTask
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License - see LICENSE file
 // Janela de preferências do AeroTask (libadwaita).
 //
 // Importante: este arquivo NÃO roda dentro do GNOME Shell. Ele roda num
@@ -908,8 +911,8 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
             name: 'AeroTask',
             description: _('A glassy top bar for GNOME with global app menus, a clock panel, a tile-style control center and a clean tray.'),
             version: String(this.metadata['version-name'] ?? this.metadata.version ?? '—'),
-            // O arquivo LICENSE é a GPL v3; os arquivos dizem "or-later".
-            license: _('GPL-3.0 or later'),
+            // O arquivo LICENSE é a licença MIT.
+            license: _('MIT License'),
             url: this.metadata.url ?? 'https://github.com/bispov19',
             author: 'Vini',
             authorRole: _('Web Developer · Author and maintainer'),

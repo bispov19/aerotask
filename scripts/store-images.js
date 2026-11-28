@@ -1,4 +1,7 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
+// AeroTask
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License - see LICENSE file
 // Monta as imagens de divulgação no formato da página de uma extensão:
 // ícone, título, autor e resumo no topo; a captura de tela; a legenda e uma
 // descrição embaixo.

@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# AeroTask
+# Copyright (c) 2026 Vinícius de Souza Bispo
+# Licensed under the MIT License - see LICENSE file
 # Testes de robustez no Shell aninhado (precisa do dev-nested.sh rodando).
 #
 # Critérios de aceite verificados:

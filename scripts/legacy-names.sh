@@ -1,4 +1,8 @@
 # shellcheck shell=bash
+# SPDX-License-Identifier: MIT
+# AeroTask
+# Copyright (c) 2026 Vinícius de Souza Bispo
+# Licensed under the MIT License - see LICENSE file
 # MIGRAÇÃO: o UUID anterior do AeroTask (com o nome de usuário antigo do
 # GitHub). As configurações NÃO mudam de lugar: o caminho no dconf
 # (/org/gnome/shell/extensions/aerotask/) não tem o nome de usuário. Usado por:

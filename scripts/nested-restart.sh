@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# AeroTask
+# Copyright (c) 2026 Vinícius de Souza Bispo
+# Licensed under the MIT License - see LICENSE file
 # Reinicia o Shell aninhado em segundo plano (reinstalando a extensão) e só
 # termina quando o Shell NOVO responder pelo D-Bus. Útil no ciclo
 # "editar → testar": ./scripts/nested-restart.sh && ./scripts/nested-test.sh

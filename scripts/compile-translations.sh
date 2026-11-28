@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# AeroTask
+# Copyright (c) 2026 Vinícius de Souza Bispo
+# Licensed under the MIT License - see LICENSE file
 # Compila as traduções (po/*.po → locale/<idioma>/LC_MESSAGES/aerotask.mo).
 #
 # Normalmente você NÃO precisa rodar isto: o scripts/build.sh usa

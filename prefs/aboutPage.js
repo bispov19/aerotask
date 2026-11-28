@@ -1,4 +1,7 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
+// AeroTask
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License - see LICENSE file
 // Aba "Sobre" das preferências do AeroTask.
 //
 // Por que um módulo separado? O prefs.js já tem ~900 linhas com as outras
@@ -60,7 +63,7 @@ function infoRow(iconName, title, subtitle) {
  * @param {string} info.name - nome do projeto
  * @param {string} info.description - frase curta
  * @param {string} info.version - ex.: "1.0.0"
- * @param {string} info.license - ex.: "GPL-3.0 ou posterior"
+ * @param {string} info.license - ex.: "Licença MIT"
  * @param {string} info.url - endereço do repositório
  * @param {string} info.author - nome do autor
  * @param {string} info.authorRole - função do autor

@@ -1,5 +1,8 @@
 #!/usr/bin/env -S gjs -m
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
+// AeroTask
+// Copyright (c) 2026 Vinícius de Souza Bispo
+// Licensed under the MIT License - see LICENSE file
 // App de TESTE (desenvolvimento) para a camada A do AeroTask.
 //
 // Um app GTK4 mínimo com GtkApplication + barra de menus (GMenu). O GTK

@@ -63,4 +63,12 @@ Found a bug or have an idea? Please [open an issue](https://github.com/bispov19/
 
 ## License
 
-AeroTask is free software under the [GNU GPL version 3 or later](LICENSE). Distro logos come from [Simple Icons](https://simpleicons.org); see [icons/CREDITS.md](icons/CREDITS.md). Trademarks belong to their owners.
+AeroTask is released under the [MIT License](LICENSE). Distro logos come from [Simple Icons](https://simpleicons.org) and keep their own licenses; see [icons/CREDITS.md](icons/CREDITS.md). Trademarks belong to their owners.
+
+## Créditos / Credits
+
+AeroTask was created and is maintained by **Vinícius de Souza Bispo** ([github.com/bispov19](https://github.com/bispov19)).
+
+Any copy, fork or modified version of AeroTask must keep the copyright notice and the [MIT License](LICENSE) text, and credit the original author, Vinícius de Souza Bispo.
+
+*Qualquer cópia, fork ou versão modificada do AeroTask deve manter o aviso de copyright e o texto da [licença MIT](LICENSE), citando o autor original, Vinícius de Souza Bispo.*

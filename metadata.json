@@ -12,5 +12,7 @@
     "user",
     "unlock-dialog"
   ],
-  "version-name": "1.0.0"
+  "version-name": "1.0.0",
+  "author": "Vinícius de Souza Bispo",
+  "author-url": "https://github.com/bispov19"
 }

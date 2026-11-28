@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# AeroTask
+# Copyright (c) 2026 Vinícius de Souza Bispo
+# Licensed under the MIT License - see LICENSE file
 # Desinstala o AeroTask: desativa, tira da lista de extensões ativas e
 # apaga a pasta instalada.
 #

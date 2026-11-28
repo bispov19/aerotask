@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# AeroTask
+# Copyright (c) 2026 Vinícius de Souza Bispo
+# Licensed under the MIT License - see LICENSE file
 # Empacota e instala o AeroTask em ~/.local/share/gnome-shell/extensions/.
 #
 # Por que não usar um link simbólico para a pasta do projeto? Porque um

@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# AeroTask
+# Copyright (c) 2026 Vinícius de Souza Bispo
+# Licensed under the MIT License - see LICENSE file
 """Ativa extensões no dconf em uso (respeita DCONF_PROFILE).
 
 Uso interno do scripts/dev-nested.sh: roda DENTRO do barramento da sessão

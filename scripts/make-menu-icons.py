@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# AeroTask
+# Copyright (c) 2026 Vinícius de Souza Bispo
+# Licensed under the MIT License - see LICENSE file
 """Gera os ícones dos menus em icons/menu/<nome>-symbolic.svg.
 
 Estilo: contorno fino (traço de 1,5 px, pontas e cantos redondos) numa grade

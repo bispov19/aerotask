@@ -2,7 +2,7 @@
   "name": "aerotask",
   "private": true,
   "description": "Ferramentas de desenvolvimento do AeroTask (não fazem parte da extensão instalada)",
-  "license": "GPL-3.0-or-later",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "lint": "eslint .",
