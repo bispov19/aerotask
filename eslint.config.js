@@ -1,7 +1,7 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
 // AeroTask
 // Copyright (c) 2026 Vinícius de Souza Bispo
-// Licensed under the MIT License - see LICENSE file
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
 // Configuração do ESLint (formato "flat config", ESLint 9+).
 //
 // As regras de estilo seguem as do próprio GNOME Shell (indentação de 4

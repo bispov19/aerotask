@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MIT-Attribution
 # AeroTask
 # Copyright (c) 2026 Vinícius de Souza Bispo
-# Licensed under the MIT License - see LICENSE file
+# Licensed under the MIT License with Attribution Requirement - see LICENSE file
 # Extrai as strings traduzíveis do código e atualiza as traduções.
 #
 #   1. xgettext varre os .js procurando _('...') e gera po/aerotask.pot

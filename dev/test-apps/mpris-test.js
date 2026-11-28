@@ -1,8 +1,8 @@
 #!/usr/bin/env -S gjs -m
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
 // AeroTask
 // Copyright (c) 2026 Vinícius de Souza Bispo
-// Licensed under the MIT License - see LICENSE file
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
 // Player MPRIS FALSO, para testar o bloco "Tocando agora" do centro de
 // controle sem abrir um player de verdade. Responde a PlayPause/Next/Previous
 // (imprime cada comando) e troca de faixa no Next/Previous.

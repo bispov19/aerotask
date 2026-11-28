@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MIT-Attribution
 # AeroTask
 # Copyright (c) 2026 Vinícius de Souza Bispo
-# Licensed under the MIT License - see LICENSE file
+# Licensed under the MIT License with Attribution Requirement - see LICENSE file
 # Abre um GNOME Shell 51 "aninhado" (dentro de uma janela) usando o mutter-devkit,
 # já com o AeroTask instalado e ativado.
 #

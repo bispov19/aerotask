@@ -26,11 +26,12 @@ antigas só no dconf isolado. "Luma" que DEVE ficar: Luma Dock (outra extensão 
 Se o Registrar já existir no processo (ex.: uma versão antiga ainda ativa), a extensão
 segue sem a camada B em vez de falhar.
 
-**Licença (2026-11-28, pedido do usuário): MIT**, `Copyright (c) 2026 Vinícius de Souza Bispo`. Todo arquivo de
-código (.js/.css/.sh/.py/.xml) começa com `SPDX-License-Identifier: MIT` + nome do projeto + copyright + "Licensed
-under the MIT License - see LICENSE file" (depois do `#!`/`# shellcheck`). README tem "Créditos / Credits" (autor
+**Licença (2026-11-28, pedido do usuário): MIT com atribuição obrigatória** (`LicenseRef-MIT-Attribution`, NÃO é a MIT pura; mesmo
+texto da Orla Dock), `Copyright (c) 2026 Vinícius de Souza Bispo`. Todo arquivo de
+código (.js/.css/.sh/.py/.xml) começa com `SPDX-License-Identifier: LicenseRef-MIT-Attribution` + nome do projeto + copyright + "Licensed
+under the MIT License with Attribution Requirement - see LICENSE file" (depois do `#!`/`# shellcheck`). README tem "Créditos / Credits" (autor
 e aviso de manter copyright/licença em cópias e forks); `metadata.json` tem `author`/`author-url`; aba Sobre mostra
-"Licença MIT". Arquivo novo: copiar o mesmo cabeçalho.
+o identificador e o crédito exigido (texto exato, sem traduzir). Verificador do EGO: `shexli` (PyPI, num venv). Arquivo novo: copiar o mesmo cabeçalho.
 **Publicação (2026-11-17, versão 1.0.0)**: textos de publicação em INGLÊS; autor nos textos de publicação = "Web Developer". `README.md` (inglês) + `docs/README.pt-BR.md` (documentação antiga em pt-BR).
 logo (2026-11-22): `icons/aerotask-mark.svg` (símbolo sem fundo: aba Sobre e README), `icons/aerotask-symbolic.svg`
 (ícone da aba Sobre via `IconTheme.add_search_path`; asa já convertida de traço para contorno — o GTK 4.24
@@ -600,6 +601,10 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   descartada, detalhes de outra cor viram furo, desenho recortado/centralizado → `St.ImageContent`
   branco + template; fundo de várias cores → tons de cinza. Arquivo analisado assíncrono (cache por
   botão). Simular na CPU: GJS importa `file:///…/iconShape.js` (caminho absoluto sem `file://` falha).
+- **Movimento das formas de vidro (2026-11-28)**: `lib/farol/motion.js` (`Motion`: canais x/width/height/openness,
+  fórmula exata da mola, `Clutter.Timeline` FINITO com a duração calculada na partida; presets `LIVELY`/`CALM`).
+  `lib/farol/pageUtils.js`: `showListOr`, `setPseudoClass`. Regra de origem: nada copiado de outros projetos (nem trechos
+  curtos); boilerplate de API/XML D-Bus é inevitável.
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do
@@ -649,9 +654,9 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
 - `St.ButtonMask.ONE/TWO/THREE` estão obsoletos: usar `PRIMARY/MIDDLE/SECONDARY`.
 - Fonte do tema pode ser absoluta (WhiteSur: "Inter Medium 13.333px") →
   `font.get_size_is_absolute()` decide px ou pt.
-- Calendário da ilha EMPRESTA `dateMenu._calendar` e `dateMenu._clocksItem` e usa
+- Calendário do Farol EMPRESTA `dateMenu._calendar` e `dateMenu._clocksItem` e usa
   `dateMenu._eventSource` (o `Calendar.Calendar` do Shell nunca desconecta o GSettings:
-  criar outro vazaria). Devolver antes de destruir a ilha (feito também no 'destroy').
+  criar outro vazaria). Devolver antes de destruir o Farol (feito também no 'destroy').
 - CalendarServer só entrega id/título/início/fim (sem descrição/local): link de reunião
   exige `gi://ECal` (decidido: sob demanda, assíncrono).
 - `Source` emite `notification-added` antes de `notification-request-banner`; o MessageTray
@@ -723,7 +728,7 @@ Você é um desenvolvedor sênior de extensões do GNOME Shell (GJS, ES Modules,
 
 ## 2. Objetivo
 
-Criar do zero a extensão **AeroTask** (UUID `aerotask@bispov19`, schema `org.gnome.shell.extensions.aerotask`, licença MIT), que transforma o lado esquerdo do painel superior do GNOME em uma **barra de menus global praticamente idêntica à do macOS**, com:
+Criar do zero a extensão **AeroTask** (UUID `aerotask@bispov19`, schema `org.gnome.shell.extensions.aerotask`, licença LicenseRef-MIT-Attribution), que transforma o lado esquerdo do painel superior do GNOME em uma **barra de menus global praticamente idêntica à do macOS**, com:
 
 1. Um **ícone de sistema Linux** no lugar da maçã (logo do Fedora por padrão, configurável).
 2. O **nome do app ativo em negrito**, com o menu do aplicativo.
@@ -735,7 +740,7 @@ Criar do zero a extensão **AeroTask** (UUID `aerotask@bispov19`, schema `org.gn
 - Fedora 45, GNOME Shell **51.1**, sessão **Wayland**.
 - Notebook Lenovo Yoga Slim 6i, tela 14" de alta resolução (escala fracionária possível — a barra tem que ficar nítida em qualquer escala).
 - Tema GTK + Shell: **WhiteSur-Dark** (via extensão User Themes).
-- Extensões que precisam continuar funcionando junto: **Luma Dock** (meu fork do Dhruva), Blur my Shell, Just Perfection, AppIndicator and KStatusNotifierItem Support, Caffeine, Astra Monitor.
+- Extensões que precisam continuar funcionando junto: **Luma Dock**, Blur my Shell, Just Perfection, AppIndicator and KStatusNotifierItem Support, Caffeine, Astra Monitor.
 - Tenho a extensão **Global Menu for GNOME** instalada: o AeroTask vai substituí-la. No início, me mostre como desativá-la para não haver conflito.
 
 ## 4. Realidade técnica (leia antes de projetar)
@@ -917,7 +922,7 @@ aerotask/
 ├── po/
 ├── scripts/                 # build, install, pack, compile-translations
 ├── README.md                # em pt-BR, com limitações explicadas
-└── LICENSE                  # MIT
+└── LICENSE                  # MIT com atribuição
 ```
 
 ## 12. Qualidade e compatibilidade

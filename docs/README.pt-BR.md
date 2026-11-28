@@ -259,7 +259,7 @@ npm run lint
 - [x] Uso de API interna documentado: `Main.panel._leftBox/_centerBox/_rightBox`.
 - [x] `shell-version` só com a versão testada (`51`).
 - [x] Pacote gerado com `gnome-extensions pack` (sem `dev/`, `node_modules`, scripts).
-- [x] Licença MIT e créditos dos logos (`icons/CREDITS.md`).
+- [x] Licença MIT com atribuição obrigatória (`LicenseRef-MIT-Attribution`) e créditos dos logos (`icons/CREDITS.md`).
 - [ ] Testar numa sessão real com as extensões do dia a dia antes de enviar.
 - [ ] Enviar o `.zip` em <https://extensions.gnome.org/upload/>.
 
@@ -281,11 +281,18 @@ código desses projetos foi copiado.
 
 ## Licença e créditos
 
-AeroTask é distribuído sob a [licença MIT](../LICENSE).
+AeroTask é distribuído sob a [licença MIT com atribuição obrigatória](../LICENSE)
+(`LicenseRef-MIT-Attribution`).
 
 Autor e mantenedor: **Vinícius de Souza Bispo** ([github.com/bispov19](https://github.com/bispov19)).
-Qualquer cópia, fork ou versão modificada deve manter o aviso de copyright e o
-texto da licença MIT, citando o autor original.
+Quem distribuir uma cópia, um fork, uma versão modificada ou um projeto com partes
+substanciais deve manter o copyright, os cabeçalhos e o texto da licença, avisar que
+modificou, não se passar pelo original e mostrar, no README e na tela "Sobre":
+
+> Based on Aerotask by Vinícius de Souza Bispo\
+> https://github.com/bispov19/aerotask
+
+Quem apenas usa a extensão no próprio computador não precisa fazer nada.
 
 Os logos vêm do [Simple Icons](https://simpleicons.org); origem, licença e
 diretrizes de marca de cada um estão em [icons/CREDITS.md](../icons/CREDITS.md).

@@ -1,7 +1,7 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
 // AeroTask
 // Copyright (c) 2026 Vinícius de Souza Bispo
-// Licensed under the MIT License - see LICENSE file
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
 // Janela de preferências do AeroTask (libadwaita).
 //
 // Importante: este arquivo NÃO roda dentro do GNOME Shell. Ele roda num
@@ -31,6 +31,19 @@ import {buildAboutPage, loadPrefsCss} from './prefs/aboutPage.js';
 const CLOCK_PAGES = ['calendar', 'weather', 'notifications', 'shelf', 'focus', 'reminders'];
 /** Quantas cidades mostrar na busca (o resto: digite mais). */
 const MAX_CITY_RESULTS = 40;
+
+/** A linha lê a chave ao contrário: chave ligada = linha desligada. */
+const {GET, INVERT_BOOLEAN} = Gio.SettingsBindFlags;
+const GET_INVERTED = GET | INVERT_BOOLEAN;
+
+/** "Bahia, Brasil": o estado (quando a base tem esse nível) e o país. */
+function regionOf(city) {
+    const places = [city.get_country_name()];
+    const above = city.get_parent();
+    if (above && above.get_level() === GWeather.LocationLevel.ADM1)
+        places.unshift(above.get_name());
+    return places.filter(Boolean).join(', ');
+}
 
 export default class AeroTaskPreferences extends ExtensionPreferences {
     fillPreferencesWindow(window) {
@@ -94,22 +107,23 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
      * @param {Gio.Settings} [settings] - outro esquema (ex.: o do GNOME)
      */
     _combo(key, title, options, subtitle = '', settings = this._settings) {
-        const row = new Adw.ComboRow({
-            title,
-            subtitle,
-            model: Gtk.StringList.new(options.map(([, label]) => label)),
-        });
-        const sync = () => {
-            const index = options.findIndex(([value]) => value === settings.get_string(key));
-            row.selected = Math.max(0, index);
+        const names = new Map(options); // valor guardado → texto mostrado
+        const stored = [...names.keys()];
+        const model = Gtk.StringList.new([...names.values()]);
+        const row = new Adw.ComboRow({title, subtitle, model});
+
+        // Valor desconhecido (ex.: de uma versão mais nova): mostra a 1ª opção.
+        const showStored = () => {
+            const position = stored.indexOf(settings.get_string(key));
+            row.set_selected(position < 0 ? 0 : position);
         };
-        sync();
-        row.connect('notify::selected', () => {
-            const value = options[row.selected]?.[0];
-            if (value && value !== settings.get_string(key))
-                settings.set_string(key, value);
+        showStored();
+        settings.connect(`changed::${key}`, showStored);
+        row.connect('notify::selected', ({selected}) => {
+            // Só grava se a escolha mudou de fato (evita ida e volta sem fim).
+            if (selected < stored.length && stored[selected] !== settings.get_string(key))
+                settings.set_string(key, stored[selected]);
         });
-        settings.connect(`changed::${key}`, sync);
         return row;
     }
 
@@ -217,7 +231,7 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
         // Com o relógio do AeroTask ligado, ele fica sempre no canto direito
         // (como no macOS): a opção fica cinza.
         this._settings.bind('farol-enabled', clockRow, 'sensitive',
-            Gio.SettingsBindFlags.GET | Gio.SettingsBindFlags.INVERT_BOOLEAN);
+            GET_INVERTED);
         bar.add(clockRow);
         page.add(bar);
 
@@ -239,7 +253,7 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
         // guardam a escolha, para quando o layout do macOS voltar).
         for (const row of statusRows) {
             this._settings.bind('status-classic-layout', row, 'sensitive',
-                Gio.SettingsBindFlags.GET | Gio.SettingsBindFlags.INVERT_BOOLEAN);
+                GET_INVERTED);
             status.add(row);
         }
         page.add(status);
@@ -515,11 +529,9 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
             placeholder_text: _('Search for a city…'),
             hexpand: true,
         });
-        const list = new Gtk.ListBox({
-            css_classes: ['boxed-list'],
-            selection_mode: Gtk.SelectionMode.NONE,
-            valign: Gtk.Align.START,
-        });
+        const list = new Gtk.ListBox({valign: Gtk.Align.START});
+        list.add_css_class('boxed-list');
+        list.set_selection_mode(Gtk.SelectionMode.NONE); // clicar já escolhe
         const hint = new Gtk.Label({
             label: _('Type at least two letters'),
             css_classes: ['dim-label'],
@@ -602,12 +614,9 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
                 if (!child.has_coords())
                     continue;
                 const name = child.get_name();
-                const parent = child.get_parent();
-                const state = parent?.get_level() === GWeather.LocationLevel.ADM1 ? parent.get_name() : '';
-                const country = child.get_country_name() ?? '';
                 cities.push({
                     name,
-                    region: [state, country].filter(Boolean).join(', '),
+                    region: regionOf(child),
                     coords: child.get_coords(),
                     key: normalize(name),
                 });
@@ -911,8 +920,10 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
             name: 'AeroTask',
             description: _('A glassy top bar for GNOME with global app menus, a clock panel, a tile-style control center and a clean tray.'),
             version: String(this.metadata['version-name'] ?? this.metadata.version ?? '—'),
-            // O arquivo LICENSE é a licença MIT.
-            license: _('MIT License'),
+            // Identificador da licença do arquivo LICENSE (não se traduz).
+            license: 'LicenseRef-MIT-Attribution',
+            // Crédito exigido pela licença, no texto exato (não se traduz).
+            attribution: 'Based on Aerotask by Vinícius de Souza Bispo\nhttps://github.com/bispov19/aerotask',
             url: this.metadata.url ?? 'https://github.com/bispov19',
             author: 'Vini',
             authorRole: _('Web Developer · Author and maintainer'),

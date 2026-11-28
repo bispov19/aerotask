@@ -1,8 +1,8 @@
 #!/usr/bin/env -S gjs -m
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
 // AeroTask
 // Copyright (c) 2026 Vinícius de Souza Bispo
-// Licensed under the MIT License - see LICENSE file
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
 // gnome-session FALSO, só para testar "Manter Tela Ligada" na sessão
 // aninhada (lá não existe gnome-session). Implementa o mínimo:
 // Inhibit/Uninhibit e a propriedade InhibitedActions, e imprime cada

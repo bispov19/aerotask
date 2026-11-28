@@ -31,6 +31,6 @@ cor oficial da marca na versão colorida).
 
 | Arquivos | Origem | Licença |
 |---|---|---|
-| `keep-awake-symbolic.svg`, `keep-awake-off-symbolic.svg` | Xícara (com e sem fumaça) desenhada para o AeroTask — usada em "Manter Tela Ligada" | MIT (a mesma do projeto) |
-| `caps-lock-symbolic.svg`, `caps-lock-on-symbolic.svg` | Símbolo ⇪ (contorno = desligado, cheio = ligado) desenhado para o AeroTask — usado no aviso do Caps Lock | MIT (a mesma do projeto) |
-| `aerotask-mark.svg`, `aerotask-symbolic.svg`, `aerotask.svg` (e `assets/aerotask-logo.svg`) | Logo do AeroTask (asa + barra), feito para o projeto. Na versão simbólica a asa foi convertida de traço para contorno preenchido (GTK/St recolorem só o `fill`) | MIT (a mesma do projeto) |
+| `keep-awake-symbolic.svg`, `keep-awake-off-symbolic.svg` | Xícara (com e sem fumaça) desenhada para o AeroTask — usada em "Manter Tela Ligada" | LicenseRef-MIT-Attribution (a mesma do projeto) |
+| `caps-lock-symbolic.svg`, `caps-lock-on-symbolic.svg` | Símbolo ⇪ (contorno = desligado, cheio = ligado) desenhado para o AeroTask — usado no aviso do Caps Lock | LicenseRef-MIT-Attribution (a mesma do projeto) |
+| `aerotask-mark.svg`, `aerotask-symbolic.svg`, `aerotask.svg` (e `assets/aerotask-logo.svg`) | Logo do AeroTask (asa + barra), feito para o projeto. Na versão simbólica a asa foi convertida de traço para contorno preenchido (GTK/St recolorem só o `fill`) | LicenseRef-MIT-Attribution (a mesma do projeto) |

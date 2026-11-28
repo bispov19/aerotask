@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MIT-Attribution
 # AeroTask
 # Copyright (c) 2026 Vinícius de Souza Bispo
-# Licensed under the MIT License - see LICENSE file
+# Licensed under the MIT License with Attribution Requirement - see LICENSE file
 # Abre um GNOME Shell aninhado LIMPO, em inglês, só com o AeroTask — para tirar
 # as capturas da página da extensão (extensions.gnome.org).
 #

@@ -1,7 +1,7 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
 // AeroTask
 // Copyright (c) 2026 Vinícius de Souza Bispo
-// Licensed under the MIT License - see LICENSE file
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
 // Extensão auxiliar, SÓ para desenvolvimento (não é publicada).
 //
 // O "modo inseguro" (unsafe mode) do GNOME Shell libera duas coisas por D-Bus:

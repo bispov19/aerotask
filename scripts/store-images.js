@@ -1,7 +1,7 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-MIT-Attribution
 // AeroTask
 // Copyright (c) 2026 Vinícius de Souza Bispo
-// Licensed under the MIT License - see LICENSE file
+// Licensed under the MIT License with Attribution Requirement - see LICENSE file
 // Monta as imagens de divulgação no formato da página de uma extensão:
 // ícone, título, autor e resumo no topo; a captura de tela; a legenda e uma
 // descrição embaixo.
