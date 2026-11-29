@@ -925,7 +925,7 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
             // Crédito exigido pela licença, no texto exato (não se traduz).
             attribution: 'Based on Aerotask by Vinícius de Souza Bispo\nhttps://github.com/bispov19/aerotask',
             url: this.metadata.url ?? 'https://github.com/bispov19',
-            author: 'Vini',
+            author: 'ViniB19',
             authorRole: _('Web Developer · Author and maintainer'),
             features: _('Global menu bar with the app’s own menus · Menu search in Help · System menu · Clock panel with calendar, weather, notifications, Shelf, focus timer and reminders · Tile-style control center · Status icons with their own menus · On-screen HUD · Monochrome tray icons · Floating glass bar'),
             notice: _('AeroTask is an independent, open-source project.'),

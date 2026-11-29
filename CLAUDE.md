@@ -39,7 +39,7 @@ TAMBÉM preenche traços de -symbolic, testado: virava triângulo cheio), `asset
 escuro; fonte do `assets/icon-512.png`, render por GdkPixbuf). **Aba Sobre (2026-11-22)**: `prefs/aboutPage.js`
 (`buildAboutPage(dados)`; dados no `_aboutPage` do prefs.js, versão/url do metadata) + `prefs/prefs.css` (card
 `.about-hero`, `var(--card-bg-color)` + borda #ff6b57; `Gtk.CssProvider` por display, retirado no `close-request`).
-Autor "Vini" (Web Developer · Autor e mantenedor). `build.sh` inclui `--extra-source=prefs`. Link: Gtk.UriLauncher →
+Autor "ViniB19" (Web Developer · Autor e mantenedor). `build.sh` inclui `--extra-source=prefs`. Link: Gtk.UriLauncher →
 portal OpenURI (conferido com dbus-monitor no aninhado; o endereço em `nested-bus` tem sufixo `#pid`: cortar). `assets/screenshots/`
 (`raw/` = capturas puras para o campo de screenshot do site; as outras = molde de página, geradas
 por `gjs -m scripts/store-images.js` a partir de `captions.json`). Capturas limpas em inglês:
