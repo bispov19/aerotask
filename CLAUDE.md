@@ -605,6 +605,14 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   fórmula exata da mola, `Clutter.Timeline` FINITO com a duração calculada na partida; presets `LIVELY`/`CALM`).
   `lib/farol/pageUtils.js`: `showListOr`, `setPseudoClass`. Regra de origem: nada copiado de outros projetos (nem trechos
   curtos); boilerplate de API/XML D-Bus é inevitável.
+- **Tamanho único do pop-up do relógio (2026-11-30, pedido do usuário)**: `lib/farol/popupSize.js` (`POPUP_WIDTH` 752 ×
+  `POPUP_HEIGHT` 456 = caixa visível; × escala × `text-scaling-factor`, limitado à área de trabalho − 12 px). NENHUMA aba define
+  largura/altura própria. `set_size` no conteúdo (a caixa do menu tem o estilo reescrito pelo BMS). Páginas num
+  `St.ScrollView` + `St.Viewport` (BinLayout; `St.Widget` puro não é StScrollable), `x/y_expand`; listas com `y_expand` rolam
+  sozinhas; a rolagem de fora só se a página não couber. Margens: 10 (content; a direita fica no header/page, para a barra de
+  rolagem) + 6 da caixa. Dias do calendário 42 px só em `.aerotask-farol-calendar-stage`. `alignToEdge` usa `allocation` (com
+  `has_allocation()` o pop-up abria 3 px fora). `actor.width` sem alocação inclui a margem do CSS. Troca de aba: 200 ms, 24 px.
+  `nested-eval.sh` com `--timeout 120` (25 s estourava com a máquina carregada); o item "desativar fecha a bandeja" é intermitente.
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do

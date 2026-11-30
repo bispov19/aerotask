@@ -297,10 +297,18 @@
     margin: 0;
 }
 
+/* Tamanho: lib/farol/popupSize.js. Aqui só as margens, iguais em todas as
+ * abas: 10 + 6 da caixa do menu (padding e borda) = 16 px em volta. */
 .aerotask-farol-content {
-    min-width: 540px;
-    padding: 4px 6px 6px;
-    spacing: 10px;
+    padding: 10px 0 10px 10px;
+    spacing: 12px;
+}
+
+/* A margem direita fica nas partes de dentro: assim a barra de rolagem da
+ * aba, quando aparece, usa a margem em vez de cobrir o conteúdo. */
+.aerotask-farol-header,
+.aerotask-farol-page {
+    padding-right: 10px;
 }
 
 .aerotask-farol-header {
@@ -327,25 +335,29 @@
     color: -st-accent-fg-color;
 }
 
-.aerotask-farol-page {
-    padding: 4px 8px 6px;
-}
-
 .aerotask-farol-calendar {
-    spacing: 18px;
+    spacing: 24px;
 }
 
 .aerotask-farol-events {
     spacing: 8px;
-    min-width: 230px;
 }
 
 .aerotask-farol-events-title {
     font-weight: bold;
 }
 
+/* Com muitos relógios mundiais, sempre sobra lugar para os eventos. */
 .aerotask-farol-events-scroll {
-    max-height: 190px;
+    min-height: 110px;
+}
+
+/* Dias maiores que os do relógio do GNOME, para o mês ocupar a altura da
+ * aba (36 → 42 px). Vale só enquanto o calendário está aqui. */
+.aerotask-farol-calendar-stage .calendar .calendar-day {
+    width: 42px;
+    height: 42px;
+    margin: 4px 3px;
 }
 
 .aerotask-farol-events-list {
@@ -370,7 +382,12 @@
 }
 
 .aerotask-farol-world-clocks {
-    margin-top: 4px;
+    padding-top: 4px;
+}
+
+/* Mesmas bordas do resto da aba (o tema põe uma margem própria). */
+.aerotask-farol-world-clocks .world-clocks-button {
+    margin: 0;
 }
 
 /* ---------- Temperatura ao lado do relógio ---------- */
@@ -432,7 +449,6 @@
 /* ---------- Página Clima ---------- */
 .aerotask-weather {
     spacing: 12px;
-    min-width: 500px;
 }
 
 .aerotask-weather-dim {
@@ -500,7 +516,7 @@
 }
 
 .aerotask-weather-bar {
-    width: 96px;
+    width: 180px;
     height: 5px;
 }
 
@@ -551,7 +567,6 @@
 
 .aerotask-notifications {
     spacing: 8px;
-    min-width: 420px;
 }
 
 .aerotask-notifications-bar {
@@ -582,10 +597,6 @@
 
 .aerotask-farol-pill-icon {
     icon-size: 14px;
-}
-
-.aerotask-notifications-scroll {
-    max-height: 320px;
 }
 
 .aerotask-notifications-list {
@@ -655,7 +666,6 @@
 
 .aerotask-notifications-empty {
     spacing: 6px;
-    padding: 30px 0;
 }
 
 .aerotask-notifications-empty-icon {
@@ -728,12 +738,11 @@
 /* ---------- Página Foco ---------- */
 .aerotask-focus {
     spacing: 24px;
-    padding: 6px 4px;
 }
 
 .aerotask-focus-ring {
-    width: 150px;
-    height: 150px;
+    width: 220px;
+    height: 220px;
     -aerotask-ring-color: -st-accent-color;
 }
 
@@ -749,7 +758,7 @@
 
 .aerotask-focus-side {
     spacing: 10px;
-    min-width: 230px;
+    min-width: 260px;
 }
 
 .aerotask-focus-stepper {
@@ -791,16 +800,11 @@
 /* ---------- Página Lembretes ---------- */
 .aerotask-reminders {
     spacing: 8px;
-    min-width: 420px;
 }
 
 .aerotask-reminders-entry {
     border-radius: 8px;
     padding: 6px 10px;
-}
-
-.aerotask-reminders-scroll {
-    max-height: 300px;
 }
 
 .aerotask-reminders-list {
@@ -849,14 +853,9 @@
     color: rgba(150, 150, 150, 1);
 }
 
-.aerotask-reminders-empty {
-    padding: 24px 0;
-}
-
 /* ---------- Página Prateleira (área de transferência) ---------- */
 .aerotask-shelf {
     spacing: 8px;
-    min-width: 440px;
 }
 
 .aerotask-shelf-top {
@@ -889,12 +888,10 @@
     font-size: 0.9em;
 }
 
-.aerotask-shelf-scroll {
-    max-height: 320px;
-}
-
 .aerotask-shelf-list {
     spacing: 2px;
+    /* A barra de rolagem flutua: sem isto ela cobriria o ×. */
+    padding-right: 10px;
 }
 
 .aerotask-shelf-row {
@@ -937,10 +934,6 @@
 
 .aerotask-shelf-item-icon {
     icon-size: 16px;
-}
-
-.aerotask-shelf-item-title {
-    max-width: 300px;
 }
 
 .aerotask-shelf-item-subtitle {
@@ -990,7 +983,6 @@
 /* ---------- Página Uso de apps ---------- */
 .aerotask-usage {
     spacing: 10px;
-    min-width: 440px;
 }
 
 .aerotask-usage-top {
@@ -1011,7 +1003,7 @@
 }
 
 .aerotask-usage-name {
-    width: 130px;
+    width: 180px;
 }
 
 .aerotask-usage-track {
