@@ -699,6 +699,11 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   launchpad-search, dynamic-calendar-and-clocks-icons-reborn, luma-dock,
   hiragana-clock.
 - Astra Monitor **não está instalada** neste momento.
+- **Aero Blur** (`aero-blur@bispov19`, do mesmo autor; 2026-12-04, pedido do usuário: "100% de
+  conectividade" com o AeroTask e a Orla Dock): contrato em `docs/COEXISTENCIA-AERO-BLUR.md`.
+  Classe `aero-blur-skip` = "aqui o vidro é nosso" (barra nos estilos absolutos, menu principal com
+  `farol-menus`); caixa com `aero-blur-glass` = vidro do Aero Blur, `_applyAppearance` não mexe.
+  Teste: `scripts/test-siblings.sh` no repositório do Aero Blur (usa esta pasta).
 - `globalmenu@ShiroOSL.github.io` (Global Menu for GNOME v26) instalada e **desativada**.
   Ela só implementa a camada D (menus fixos + teclado virtual do Clutter); não lê menus
   reais dos apps; usa `Gio.DBusProxy.new_for_bus_sync` (síncrono) no painel de informações.
