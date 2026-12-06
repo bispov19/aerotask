@@ -22,6 +22,7 @@ AeroTask turns the GNOME top bar into one complete, glassy menu bar. On the left
 - **System menu** behind the logo (AeroTask by default, or your distro's): About This Computer, settings, software center, recent items, Force Quit, suspend, restart, power off, lock and log out.
 - **Search in the Help menu**: finds any menu item of the current app and runs it with Enter.
 - **Clock panel**: calendar with world clocks, weather with an hourly and multi-day forecast, notifications, clipboard history (Shelf) with a file tray, focus timer and reminders.
+- **System Monitor**: an icon in the bar with processor, memory, graphics, storage, network, battery, sensors and system details, read from `/proc` and `/sys` only while its menu is open. Show or hide it from the logo menu or the preferences; anything your hardware does not provide is hidden.
 - **Tile-style control center** built on GNOME's own Quick Settings, with a Now Playing tile and a Keep Screen On toggle.
 - **Status icons with their own menus**: Wi-Fi and Bluetooth open a menu of networks or devices, a Control Center button next to the clock opens Quick Settings, and the volume icon can stay out of the bar (or switch back to GNOME's classic layout). Every icon sits at the same distance from its neighbours.
 - **One on-screen HUD** in the center of the screen for volume, brightness, keyboard backlight, Caps Lock and Quick Settings toggles.

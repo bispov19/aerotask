@@ -41,6 +41,13 @@ flutuante. Interface em português do Brasil.
   Finder).
 - **Relógio** no canto direito, com um painel de abas (Calendário, Notificações,
   Prateleira da área de transferência, Foco, Lembretes) e a temperatura ao lado.
+- **Monitor do Sistema**: um ícone na barra com processador (uso, frequência,
+  temperatura), memória (RAM e swap), placa de vídeo, armazenamento (espaço,
+  leitura e escrita), rede (download, upload, IP local), bateria (nível, estado,
+  consumo, saúde), sensores e sistema (tempo ligado, carga). Lê só `/proc` e
+  `/sys`, de forma assíncrona e **só com o menu aberto**; o que o hardware não
+  fornece fica oculto. Liga/desliga no menu do logo ou nas preferências (as
+  duas opções são a mesma chave).
 - **Centro de controle** em blocos (conectividade, Foco, Tela, Som, Tocando
   agora), sobre os próprios controles do GNOME.
 - **Avisos no centro da tela** com um só visual: volume, brilho, Caps Lock e os

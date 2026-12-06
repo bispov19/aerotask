@@ -79,6 +79,27 @@
       <default>false</default>
       <summary>Show the volume icon in the top bar (when off, sound stays in the Control Center)</summary>
     </key>
+    <key name="sysmon-enabled" type="b">
+      <default>true</default>
+      <summary>System Monitor icon in the top bar (processor, memory, GPU, storage, network, battery, sensors and system)</summary>
+    </key>
+    <key name="sysmon-sections" type="as">
+      <default>['cpu', 'memory', 'gpu', 'storage', 'network', 'battery', 'sensors', 'system']</default>
+      <summary>Sections shown in the System Monitor (cpu, memory, gpu, storage, network, battery, sensors, system)</summary>
+    </key>
+    <key name="sysmon-interval" type="i">
+      <range min="1" max="10"/>
+      <default>2</default>
+      <summary>System Monitor refresh interval in seconds (it only refreshes while its menu is open)</summary>
+    </key>
+    <key name="sysmon-temperature-unit" type="s">
+      <choices>
+        <choice value="celsius"/>
+        <choice value="fahrenheit"/>
+      </choices>
+      <default>'celsius'</default>
+      <summary>Temperature unit of the System Monitor</summary>
+    </key>
     <key name="floating-panel" type="b">
       <default>true</default>
       <summary>Floating top bar with rounded corners; it touches the screen edges while a window is maximized</summary>

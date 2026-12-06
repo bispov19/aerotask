@@ -257,6 +257,7 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
             status.add(row);
         }
         page.add(status);
+        page.add(this._systemMonitorGroup());
 
         page.add(this._trayGroup());
 
@@ -517,6 +518,67 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
         this._settings.connect('changed::weather-manual-city', sync);
         row.connect('activated', () => this._chooseCity(row));
         return row;
+    }
+
+    /**
+     * Monitor do Sistema (lib/sysmon/): liga/desliga — o mesmo interruptor do
+     * menu do logo —, intervalo, unidade de temperatura e as seções.
+     */
+    _systemMonitorGroup() {
+        const group = new Adw.PreferencesGroup({
+            title: _('System Monitor'),
+            description: _('An icon in the bar with processor, memory, graphics, storage, network, battery, sensors and system details. It only reads anything while its menu is open'),
+        });
+        const enabled = this._switch('sysmon-enabled', _('Show the System Monitor'),
+            _('Also in the menu of the logo in the bar'));
+        group.add(enabled);
+        const rows = [
+            this._spin('sysmon-interval', _('Refresh interval'), _('Seconds between readings while the menu is open'), 1, 10),
+            this._combo('sysmon-temperature-unit', _('Temperature unit'), [
+                ['celsius', _('Celsius (°C)')],
+                ['fahrenheit', _('Fahrenheit (°F)')],
+            ]),
+        ];
+        // Seções: uma chave de lista (strv); cada interruptor tira ou põe a sua.
+        const sections = new Adw.ExpanderRow({
+            title: _('Sections'),
+            subtitle: _('Sections your hardware does not provide are hidden anyway'),
+        });
+        const names = [
+            ['cpu', _('Processor')],
+            ['memory', _('Memory')],
+            ['gpu', _('Graphics')],
+            ['storage', _('Storage')],
+            ['network', _('Network')],
+            ['battery', _('Battery')],
+            ['sensors', _('Sensors')],
+            ['system', _('System')],
+        ];
+        for (const [id, title] of names) {
+            const row = new Adw.SwitchRow({title});
+            const sync = () => {
+                row.active = this._settings.get_strv('sysmon-sections').includes(id);
+            };
+            sync();
+            this._settings.connect('changed::sysmon-sections', sync);
+            row.connect('notify::active', () => {
+                const list = this._settings.get_strv('sysmon-sections');
+                if (row.active === list.includes(id))
+                    return;
+                // Mantém a ordem do pop-up.
+                const wanted = row.active ? [...list, id] : list.filter(s => s !== id);
+                this._settings.set_strv('sysmon-sections',
+                    names.map(([key]) => key).filter(key => wanted.includes(key)));
+            });
+            sections.add_row(row);
+        }
+        rows.push(sections);
+        // Desligado: o resto fica cinza (e guarda as escolhas).
+        for (const row of rows) {
+            this._settings.bind('sysmon-enabled', row, 'sensitive', Gio.SettingsBindFlags.GET);
+            group.add(row);
+        }
+        return group;
     }
 
     /**

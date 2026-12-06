@@ -613,6 +613,18 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   rolagem) + 6 da caixa. Dias do calendário 42 px só em `.aerotask-farol-calendar-stage`. `alignToEdge` usa `allocation` (com
   `has_allocation()` o pop-up abria 3 px fora). `actor.width` sem alocação inclui a margem do CSS. Troca de aba: 200 ms, 24 px.
   `nested-eval.sh` com `--timeout 120` (25 s estourava com a máquina carregada); o item "desativar fecha a bandeja" é intermitente.
+- **Monitor do Sistema (2026-12-05, pedido do usuário; código 100% próprio, NÃO copiar o Vitals)**: `lib/sysmon/sampler.js`
+  (`SystemSampler`: `discover()` 1× ~15 ms — cpufreq, coretemp/k10temp ou thermal_zone x86_pkg_temp, GPUs em
+  /sys/class/drm/cardN, discos e placas com `device`, baterias type=Battery e scope≠Device (mouse hidpp é Device), hwmon
+  restantes = Sensores (NVMe só "Composite"); `sample()` assíncrono via Gio, taxas por diferença de contadores, null =
+  "—") + `lib/sysmon/monitorButton.js` (`StatusMenuButton`, 1º ícone do `StatusBar`, papel `aerotask-system-monitor`;
+  linhas criadas 1× e só o texto muda; largura fixa 300 px + `tnum`; timer SÓ com o pop-up aberto, próxima leitura só
+  depois da anterior; fechar = `timers.clear()` + cancelar). IP local pelo `NM.Client` do próprio menu de rede do GNOME
+  (`quickSettings._network._client`). Chaves `sysmon-enabled` (true), `sysmon-sections`, `sysmon-interval` (1–10 s),
+  `sysmon-temperature-unit`. Item marcável "Monitor do Sistema" no menu do logo (`systemMenu.js`, `checked`) = mesma chave
+  das preferências (Geral › Monitor do Sistema). Hardware do usuário: Intel Iris Xe só expõe FREQUÊNCIA (sem uso/temp),
+  sem ventoinhas no hwmon; bateria BAT0 com `power_now` 0 na tomada. Ícone próprio `icons/system-monitor-symbolic.svg`.
+  `iconsDir` dos botões é um `Gio.File` (não string: virava "[object …]" e o ícone saía cinza).
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do

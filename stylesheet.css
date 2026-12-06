@@ -1449,3 +1449,58 @@
 .aero-blur-glass .aerotask-farol-world-clocks .world-clocks-button:focus {
     background-color: rgba(255, 255, 255, 0.14);
 }
+
+/* ---------- Monitor do Sistema (lib/sysmon/) ----------
+ * Largura FIXA e números de largura igual (tnum): os valores mudam a cada
+ * leitura, mas o pop-up não muda de tamanho nem "treme". */
+.aerotask-sysmon-item {
+    padding: 4px 6px;
+    margin: 0;
+}
+
+.aerotask-sysmon {
+    width: 300px;
+    spacing: 14px;
+    padding: 4px 10px 4px 6px;
+}
+
+.aerotask-sysmon-section {
+    spacing: 4px;
+}
+
+.aerotask-sysmon-title {
+    font-size: 0.78em;
+    font-weight: bold;
+    color: rgba(150, 150, 150, 1);
+    padding-bottom: 2px;
+}
+
+.aerotask-sysmon-row {
+    spacing: 12px;
+}
+
+.aerotask-sysmon-value {
+    font-feature-settings: "tnum";
+    text-align: right;
+}
+
+.aerotask-sysmon-track {
+    height: 4px;
+    border-radius: 99px;
+    background-color: rgba(128, 128, 128, 0.22);
+    margin-bottom: 4px;
+}
+
+.aerotask-sysmon-fill {
+    border-radius: 99px;
+    background-color: -st-accent-color;
+}
+
+/* Sobre o vidro do Aero Blur: o mesmo contraste dos outros pop-ups. */
+.aero-blur-glass .aerotask-sysmon-title {
+    color: rgba(255, 255, 255, 0.62);
+}
+
+.aero-blur-glass .aerotask-sysmon-track {
+    background-color: rgba(255, 255, 255, 0.18);
+}
