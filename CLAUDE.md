@@ -556,6 +556,13 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   `picture-options 'none'` → cor primária/média do degradê; `.xml` → branco) → classe `aerotask-panel-on-light`
   (CSS: preto 85% + brilho claro sutil). Bateria e bandeja seguem a cor do texto. Testado: fundo `#f2f2f4` → escuro;
   `curvaturingster-l.jxl` → branco. A escolha do usuário continua `glass` (definida explicitamente).
+- **Cor do texto da barra (2026-12-06; causa do "texto preto")**: o usuário trocou o papel de parede (`~/.config/background`,
+  SEMPRE o mesmo arquivo sobrescrito) por céu claro + montanhas escuras: média da faixa 0,63 > 0,6 → texto preto ilegível em
+  26% da barra. Nenhuma outra extensão interfere (`scripts/panel-color-test.sh` desliga uma por vez no aninhado). Agora:
+  chave `panel-text-color` auto|light|dark; `PanelLook._syncTone` decide e põe UMA classe (`PANEL_TEXT_CLASSES`,
+  padrão claro) + `aerotask-panel`; cores SÓ no bloco "Cor do texto da barra" do stylesheet (`#panel.aerotask-panel.
+  aerotask-panel-text-* .panel-button`, 1 id + 3 classes). `WallpaperTone.isLightStrip`: média ≥ 0,6 E ≤ 8% de pixels
+  < 0,5 (faixa 5%); falha de leitura → padrão claro; `Gio.FileMonitor` no arquivo (re-mede ~0,5 s após gravar).
 - **Troca de mês fluida no calendário (2026-11-26)**: `lib/farol/pages/calendarMotion.js` (`CalendarMotion`). O
   `Calendar` do GNOME 51 (`ui/calendar.js`) troca o mês em `_rebuildCalendar()`, que DESTRÓI os filhos a partir de
   `_firstDayIndex` (42 dias; SEMPRE 6 semanas → altura fixa, conferido em 24 meses: 313 px) e cria outros. Enquanto

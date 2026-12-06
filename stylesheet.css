@@ -1301,14 +1301,7 @@
 }
 
 /* ======================= Estilo da barra (panelLook.js) =======================
- * Nos estilos Preto e Vidro o fundo é escuro sempre (o AeroTask pinta), então
- * texto e ícones ficam brancos mesmo num tema claro. "#panel.aerotask-panel-…
- * .panel-button" (1 id + 2 classes) vence o "#panel .panel-button" do tema. */
-#panel.aerotask-panel-transparent .panel-button,
-#panel.aerotask-panel-black .panel-button,
-#panel.aerotask-panel-glass .panel-button {
-    color: #ffffff;
-}
+ * Sombras próprias de cada estilo. A COR do texto fica no bloco de baixo. */
 
 /* Vidro: o fundo NÃO é escurecido (o material do vidro, em lib/glass.js,
  * só puxa o brilho para um tom médio). Para o texto branco continuar
@@ -1328,12 +1321,19 @@
     icon-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
 }
 
-/* Transparente sobre papel de parede CLARO (classe posta por panelLook.js,
- * medida por wallpaperTone.js): texto e ícones escuros, como no macOS. A
- * sombra vira um leve brilho claro. "#panel.a.b .panel-button" (1 id +
- * 3 classes) vence a regra do texto branco acima. A bateria e os ícones de
- * bandeja seguem a cor do texto, então escurecem junto. */
-#panel.aerotask-panel-transparent.aerotask-panel-on-light .panel-button {
+/* ===================== Cor do texto da barra (UM lugar só) =====================
+ * panelLook.js põe na barra UMA destas classes (PANEL_TEXT_CLASSES), conforme
+ * "Cor do texto da barra" nas preferências: Automática (claro; escuro só no
+ * Transparente sobre papel de parede claro de verdade), Sempre clara ou Sempre
+ * escura. Padrão: claro. "#panel.aerotask-panel.aerotask-panel-text-… .panel-
+ * button" (1 id + 3 classes) vence o tema ("#panel .panel-button"), as sombras
+ * acima (1 id + 2 classes) e regras parecidas de outras extensões. A bateria e
+ * os ícones de bandeja seguem a cor do texto. */
+#panel.aerotask-panel.aerotask-panel-text-light .panel-button {
+    color: #ffffff;
+}
+
+#panel.aerotask-panel.aerotask-panel-text-dark .panel-button {
     color: rgba(0, 0, 0, 0.85);
     text-shadow: 0 1px 2px rgba(255, 255, 255, 0.35);
     icon-shadow: 0 1px 2px rgba(255, 255, 255, 0.35);

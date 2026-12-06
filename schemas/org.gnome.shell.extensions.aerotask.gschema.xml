@@ -118,6 +118,17 @@
       <default>'transparent'</default>
       <summary>Top bar style: transparent, GNOME default, absolute black or glass</summary>
     </key>
+    <key name="panel-text-color" type="s">
+      <!-- auto = branco, e escuro só no Transparente sobre um papel de
+           parede claro DE VERDADE (lib/wallpaperTone.js); light/dark = fixo. -->
+      <choices>
+        <choice value="auto"/>
+        <choice value="light"/>
+        <choice value="dark"/>
+      </choices>
+      <default>'auto'</default>
+      <summary>Color of the top bar text and icons in the Transparent, Black and Glass styles: automatic, always light or always dark</summary>
+    </key>
     <key name="glass-blur-radius" type="i">
       <range min="2" max="60"/>
       <!-- 8 px: o mesmo desfoque do vidro da Orla Dock. -->
