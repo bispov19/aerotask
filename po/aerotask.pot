@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: AeroTask 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/bispov19/aerotask/issues\n"
-"POT-Creation-Date: 2026-12-05 23:16-0300\n"
+"POT-Creation-Date: 2026-12-06 16:21-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -35,15 +35,15 @@ msgstr ""
 msgid "Computer"
 msgstr ""
 
-#: lib/aboutDialog.js:128 lib/sysmon/monitorButton.js:47 prefs.js:560
+#: lib/aboutDialog.js:128 lib/sysmon/monitorButton.js:47 prefs.js:548
 msgid "Processor"
 msgstr ""
 
-#: lib/aboutDialog.js:129 lib/sysmon/monitorButton.js:48 prefs.js:561
+#: lib/aboutDialog.js:129 lib/sysmon/monitorButton.js:48 prefs.js:549
 msgid "Memory"
 msgstr ""
 
-#: lib/aboutDialog.js:130 lib/sysmon/monitorButton.js:49 prefs.js:562
+#: lib/aboutDialog.js:130 lib/sysmon/monitorButton.js:49 prefs.js:550
 msgid "Graphics"
 msgstr ""
 
@@ -115,19 +115,19 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
-#: lib/fallbackMenus.js:185 prefs.js:900
+#: lib/fallbackMenus.js:185 prefs.js:888
 msgid "File"
 msgstr ""
 
-#: lib/fallbackMenus.js:187 prefs.js:901
+#: lib/fallbackMenus.js:187 prefs.js:889
 msgid "Edit"
 msgstr ""
 
-#: lib/fallbackMenus.js:189 prefs.js:902
+#: lib/fallbackMenus.js:189 prefs.js:890
 msgid "View"
 msgstr ""
 
-#: lib/fallbackMenus.js:191 prefs.js:903
+#: lib/fallbackMenus.js:191 prefs.js:891
 msgid "Window"
 msgstr ""
 
@@ -293,15 +293,15 @@ msgstr ""
 msgid "%s Help"
 msgstr ""
 
-#: lib/fallbackMenus.js:444 lib/fallbackMenus.js:448 prefs.js:276
+#: lib/fallbackMenus.js:444 lib/fallbackMenus.js:448 prefs.js:264
 msgid "Keyboard Shortcuts"
 msgstr ""
 
-#: lib/farol/strings.js:28 prefs.js:405
+#: lib/farol/strings.js:28 prefs.js:393
 msgid "Calendar"
 msgstr ""
 
-#: lib/farol/strings.js:31 prefs.js:409
+#: lib/farol/strings.js:31 prefs.js:397
 msgid "Notifications"
 msgstr ""
 
@@ -310,11 +310,11 @@ msgctxt "farol page"
 msgid "Focus"
 msgstr ""
 
-#: lib/farol/strings.js:37 prefs.js:412
+#: lib/farol/strings.js:37 prefs.js:400
 msgid "Reminders"
 msgstr ""
 
-#: lib/farol/strings.js:40 prefs.js:423
+#: lib/farol/strings.js:40 prefs.js:411
 msgid "Weather"
 msgstr ""
 
@@ -444,7 +444,7 @@ msgstr ""
 msgid "Battery Charged"
 msgstr ""
 
-#: lib/farol/strings.js:151 prefs.js:728
+#: lib/farol/strings.js:151 prefs.js:716
 msgid "Caps Lock"
 msgstr ""
 
@@ -486,7 +486,7 @@ msgstr ""
 
 #: lib/farol/strings.js:186 lib/statusBar/batteryButton.js:168
 #: lib/statusBar/batteryButton.js:197 lib/sysmon/monitorButton.js:52
-#: prefs.js:565 prefs.js:736
+#: prefs.js:553 prefs.js:724
 msgid "Battery"
 msgstr ""
 
@@ -506,7 +506,7 @@ msgstr ""
 msgid "Power Saver"
 msgstr ""
 
-#: lib/farol/strings.js:203 prefs.js:410 prefs.js:471
+#: lib/farol/strings.js:203 prefs.js:398 prefs.js:459
 msgid "Shelf"
 msgstr ""
 
@@ -546,7 +546,7 @@ msgstr ""
 msgid "Unpin"
 msgstr ""
 
-#: lib/farol/strings.js:233 prefs.js:966
+#: lib/farol/strings.js:233 prefs.js:954
 msgid "Remove"
 msgstr ""
 
@@ -685,7 +685,7 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
-#: lib/forceQuitDialog.js:70 lib/forceQuitDialog.js:151 prefs.js:279
+#: lib/forceQuitDialog.js:70 lib/forceQuitDialog.js:151 prefs.js:267
 msgid "Force Quit"
 msgstr ""
 
@@ -706,7 +706,7 @@ msgstr ""
 msgid "Keep Screen On"
 msgstr ""
 
-#: lib/menuBar.js:288 lib/menuBar.js:297 prefs.js:904
+#: lib/menuBar.js:288 lib/menuBar.js:297 prefs.js:892
 msgid "Help"
 msgstr ""
 
@@ -811,19 +811,19 @@ msgstr ""
 msgid "Wi-Fi Settings…"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:50 prefs.js:563
+#: lib/sysmon/monitorButton.js:50 prefs.js:551
 msgid "Storage"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:51 prefs.js:564
+#: lib/sysmon/monitorButton.js:51 prefs.js:552
 msgid "Network"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:53 prefs.js:566
+#: lib/sysmon/monitorButton.js:53 prefs.js:554
 msgid "Sensors"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:54 prefs.js:567
+#: lib/sysmon/monitorButton.js:54 prefs.js:555
 msgid "System"
 msgstr ""
 
@@ -866,7 +866,7 @@ msgstr ""
 msgid "Unknown"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:128 lib/systemMenu.js:96 prefs.js:541
+#: lib/sysmon/monitorButton.js:128 lib/systemMenu.js:96 prefs.js:529
 msgid "System Monitor"
 msgstr ""
 
@@ -956,7 +956,7 @@ msgstr ""
 msgid "%d RPM"
 msgstr ""
 
-#: lib/systemMenu.js:57 prefs.js:909
+#: lib/systemMenu.js:57 prefs.js:897
 msgid "System Menu"
 msgstr ""
 
@@ -968,15 +968,15 @@ msgstr ""
 msgid "System Settings…"
 msgstr ""
 
-#: lib/systemMenu.js:86 prefs.js:910
+#: lib/systemMenu.js:86 prefs.js:898
 msgid "Software Center…"
 msgstr ""
 
-#: lib/systemMenu.js:101 prefs.js:911
+#: lib/systemMenu.js:101 prefs.js:899
 msgid "Recent Items"
 msgstr ""
 
-#: lib/systemMenu.js:107 prefs.js:912
+#: lib/systemMenu.js:107 prefs.js:900
 msgid "Force Quit…"
 msgstr ""
 
@@ -1069,7 +1069,7 @@ msgstr ""
 msgid "General"
 msgstr ""
 
-#: prefs.js:197 prefs.js:788
+#: prefs.js:197 prefs.js:776
 msgid "Menu Bar"
 msgstr ""
 
@@ -1128,721 +1128,698 @@ msgstr ""
 msgid "Transparent, Black and Glass ignore the Blur my Shell effect on the bar"
 msgstr ""
 
-#: prefs.js:212
-msgid "Bar text color"
-msgstr ""
-
 #: prefs.js:213
-msgctxt "bar text color"
-msgid "Automatic"
+msgid "Glass blur"
 msgstr ""
 
 #: prefs.js:214
-msgid "Always light"
+msgid "How blurred the wallpaper behind the bar looks"
 msgstr ""
 
 #: prefs.js:215
-msgid "Always dark"
+msgid "Glass tint (%)"
 msgstr ""
 
 #: prefs.js:216
 msgid ""
-"Automatic: light, and dark only with the Transparent style over a clearly "
-"light wallpaper"
-msgstr ""
-
-#: prefs.js:225
-msgid "Glass blur"
-msgstr ""
-
-#: prefs.js:226
-msgid "How blurred the wallpaper behind the bar looks"
-msgstr ""
-
-#: prefs.js:227
-msgid "Glass tint (%)"
-msgstr ""
-
-#: prefs.js:228
-msgid ""
 "How much the glass color tints the colors behind it, without darkening them"
 msgstr ""
 
-#: prefs.js:237
+#: prefs.js:225
 msgid "Farol-style menus"
 msgstr ""
 
-#: prefs.js:238
+#: prefs.js:226
 msgid "Menus come out of the bar as smoked glass, with a spring animation"
 msgstr ""
 
-#: prefs.js:239
+#: prefs.js:227
 msgid "Clock position"
 msgstr ""
 
-#: prefs.js:240
+#: prefs.js:228
 msgid "Center"
 msgstr ""
 
-#: prefs.js:241
+#: prefs.js:229
 msgid "Right (like macOS)"
 msgstr ""
 
-#: prefs.js:242
+#: prefs.js:230
 msgid "Used with the GNOME clock"
 msgstr ""
 
-#: prefs.js:251
+#: prefs.js:239
 msgid "Status Icons"
 msgstr ""
 
-#: prefs.js:252
+#: prefs.js:240
 msgid "Classic GNOME layout"
 msgstr ""
 
-#: prefs.js:253
+#: prefs.js:241
 msgid ""
 "All icons in one button, with the volume icon, as before: no Control Center "
 "button and no Wi-Fi, Bluetooth or battery menus"
 msgstr ""
 
-#: prefs.js:255
+#: prefs.js:243
 msgid "Control Center button"
 msgstr ""
 
-#: prefs.js:256
+#: prefs.js:244
 msgid "Two switches next to the clock; a click opens the Control Center"
 msgstr ""
 
-#: prefs.js:257
+#: prefs.js:245
 msgid "Wi-Fi and Bluetooth menus"
 msgstr ""
 
-#: prefs.js:258
+#: prefs.js:246
 msgid "Each icon opens its own menu with networks or devices"
 msgstr ""
 
-#: prefs.js:259
+#: prefs.js:247
 msgid "Battery menu"
 msgstr ""
 
-#: prefs.js:260
+#: prefs.js:248
 msgid ""
 "The battery icon opens its own menu with the power source, power mode and "
 "apps using significant energy"
 msgstr ""
 
-#: prefs.js:261
+#: prefs.js:249
 msgid "Volume icon in the bar"
 msgstr ""
 
-#: prefs.js:262
+#: prefs.js:250
 msgid "When off, sound is controlled from the Control Center"
 msgstr ""
 
-#: prefs.js:277
+#: prefs.js:265
 msgid "Focus the menu bar"
 msgstr ""
 
-#: prefs.js:278
+#: prefs.js:266
 msgid "Opens the app menu; use the arrow keys to navigate"
 msgstr ""
 
-#: prefs.js:282
+#: prefs.js:270
 msgid "Multiple Monitors"
 msgstr ""
 
-#: prefs.js:284
+#: prefs.js:272
 msgid "The menu bar is shown on the primary monitor"
 msgstr ""
 
-#: prefs.js:285
+#: prefs.js:273
 msgid ""
 "GNOME has a single top bar, on the primary monitor. Showing the menus on "
 "every monitor would need a second bar, which this extension does not create."
 msgstr ""
 
-#: prefs.js:296
+#: prefs.js:284
 msgid "Program Icons"
 msgstr ""
 
-#: prefs.js:297
+#: prefs.js:285
 msgid ""
 "Tray icons of programs such as Discord, Steam and Telegram (AppIndicator and "
 "StatusNotifierItem), with the menu of each program. Monochrome uses the "
 "symbolic icon when the theme has one; otherwise, grayscale."
 msgstr ""
 
-#: prefs.js:304
+#: prefs.js:292
 msgid "The “AppIndicator and KStatusNotifierItem Support” extension is active"
 msgstr ""
 
-#: prefs.js:305
+#: prefs.js:293
 msgid ""
 "It takes priority. Disable it in the Extensions app to use the icons of "
 "AeroTask."
 msgstr ""
 
-#: prefs.js:318
+#: prefs.js:306
 msgid "Show program icons in the bar"
 msgstr ""
 
-#: prefs.js:319 prefs.js:782
+#: prefs.js:307 prefs.js:770
 msgid "Icon style"
 msgstr ""
 
-#: prefs.js:320
+#: prefs.js:308
 msgid "Monochrome (like macOS)"
 msgstr ""
 
-#: prefs.js:321
+#: prefs.js:309
 msgid "Original colors"
 msgstr ""
 
-#: prefs.js:328
+#: prefs.js:316
 msgid "Programs"
 msgstr ""
 
-#: prefs.js:329
+#: prefs.js:317
 msgid "Choose which icons appear; programs show up here after they run once"
 msgstr ""
 
-#: prefs.js:339
+#: prefs.js:327
 msgid "No program seen yet"
 msgstr ""
 
-#: prefs.js:371 prefs.js:376
+#: prefs.js:359 prefs.js:364
 msgid "Clock"
 msgstr ""
 
-#: prefs.js:377
+#: prefs.js:365
 msgid ""
 "A macOS-style clock in the right corner; click it for the calendar, "
 "notifications, copied items, focus and reminders"
 msgstr ""
 
-#: prefs.js:379
+#: prefs.js:367
 msgid "Use the AeroTask clock"
 msgstr ""
 
-#: prefs.js:380
+#: prefs.js:368
 msgid "Replaces the GNOME clock"
 msgstr ""
 
-#: prefs.js:385
+#: prefs.js:373
 msgid "Time format"
 msgstr ""
 
-#: prefs.js:386
+#: prefs.js:374
 msgid "24-hour (13:30)"
 msgstr ""
 
-#: prefs.js:387
+#: prefs.js:375
 msgid "12-hour (1:30 PM)"
 msgstr ""
 
-#: prefs.js:388
+#: prefs.js:376
 msgid "The same option as in GNOME Settings"
 msgstr ""
 
-#: prefs.js:389
+#: prefs.js:377
 msgid "Show seconds"
 msgstr ""
 
-#: prefs.js:392
+#: prefs.js:380
 msgid "Show the date beside the time"
 msgstr ""
 
-#: prefs.js:402
+#: prefs.js:390
 msgid "Pages"
 msgstr ""
 
-#: prefs.js:403
+#: prefs.js:391
 msgid "What appears when you click the clock"
 msgstr ""
 
-#: prefs.js:406
+#: prefs.js:394
 msgid "World clocks on the Calendar page"
 msgstr ""
 
-#: prefs.js:407
+#: prefs.js:395
 msgid "The cities from the Clocks app"
 msgstr ""
 
-#: prefs.js:410
+#: prefs.js:398
 msgid "Clipboard history and the file tray"
 msgstr ""
 
-#: prefs.js:411 prefs.js:484
+#: prefs.js:399 prefs.js:472
 msgid "Focus"
 msgstr ""
 
-#: prefs.js:413
+#: prefs.js:401
 msgid "App usage"
 msgstr ""
 
-#: prefs.js:414
+#: prefs.js:402
 msgid "Records how long each app is in use; stored only on this computer"
 msgstr ""
 
-#: prefs.js:424
+#: prefs.js:412
 msgid ""
 "From GNOME’s weather service (MET Norway); only the city’s approximate "
 "position is sent. “Automatic” uses the location of the GNOME Weather "
 "settings."
 msgstr ""
 
-#: prefs.js:426
+#: prefs.js:414
 msgid "Show the temperature beside the clock"
 msgstr ""
 
-#: prefs.js:428
+#: prefs.js:416
 msgid "Unit"
 msgstr ""
 
-#: prefs.js:429 prefs.js:550
+#: prefs.js:417 prefs.js:538
 msgid "Celsius (°C)"
 msgstr ""
 
-#: prefs.js:430 prefs.js:551
+#: prefs.js:418 prefs.js:539
 msgid "Fahrenheit (°F)"
 msgstr ""
 
-#: prefs.js:432
+#: prefs.js:420
 msgid "Location"
 msgstr ""
 
-#: prefs.js:435
+#: prefs.js:423
 msgctxt "weather location"
 msgid "Automatic"
 msgstr ""
 
-#: prefs.js:436
+#: prefs.js:424
 msgid "Chosen city"
 msgstr ""
 
-#: prefs.js:448
+#: prefs.js:436
 msgid "Weather page"
 msgstr ""
 
-#: prefs.js:449
+#: prefs.js:437
 msgid "Today’s forecast and the next days, in the clock pop-up"
 msgstr ""
 
-#: prefs.js:450
+#: prefs.js:438
 msgid "Today, hour by hour"
 msgstr ""
 
-#: prefs.js:451
+#: prefs.js:439
 msgid "Next days"
 msgstr ""
 
-#: prefs.js:452
+#: prefs.js:440
 msgid "Highest and lowest temperature and the weather of each day"
 msgstr ""
 
-#: prefs.js:453
+#: prefs.js:441
 msgid "How many days"
 msgstr ""
 
-#: prefs.js:454
+#: prefs.js:442
 msgid "The forecast reaches about 9 days ahead"
 msgstr ""
 
-#: prefs.js:472
+#: prefs.js:460
 msgid ""
 "Copied texts, links, images and files. Passwords copied from password "
 "managers are never saved."
 msgstr ""
 
-#: prefs.js:474
+#: prefs.js:462
 msgid "Open the clipboard history"
 msgstr ""
 
-#: prefs.js:475
+#: prefs.js:463
 msgid "Paste right away"
 msgstr ""
 
-#: prefs.js:476
+#: prefs.js:464
 msgid ""
 "Choosing an item also pastes it into the app (Ctrl+Shift+V in terminals)"
 msgstr ""
 
-#: prefs.js:477
+#: prefs.js:465
 msgid "Items to keep"
 msgstr ""
 
-#: prefs.js:478
+#: prefs.js:466
 msgid "Pinned items are not counted"
 msgstr ""
 
-#: prefs.js:479
+#: prefs.js:467
 msgid "Keep between sessions"
 msgstr ""
 
-#: prefs.js:480
+#: prefs.js:468
 msgid ""
 "Turned off, the history lives only in memory and is gone when you log out"
 msgstr ""
 
-#: prefs.js:485
+#: prefs.js:473
 msgid "Also adjustable on the Focus page, with − and +"
 msgstr ""
 
-#: prefs.js:487
+#: prefs.js:475
 msgid "Focus length"
 msgstr ""
 
-#: prefs.js:487 prefs.js:488 prefs.js:762
+#: prefs.js:475 prefs.js:476 prefs.js:750
 msgid "In minutes"
 msgstr ""
 
-#: prefs.js:488
+#: prefs.js:476
 msgid "Break length"
 msgstr ""
 
-#: prefs.js:489
+#: prefs.js:477
 msgid "Do Not Disturb while focusing"
 msgstr ""
 
-#: prefs.js:490
+#: prefs.js:478
 msgid "Turned off again at the end, if it was the focus that turned it on"
 msgstr ""
 
-#: prefs.js:524
+#: prefs.js:512
 msgid "City"
 msgstr ""
 
-#: prefs.js:527
+#: prefs.js:515
 msgid "None chosen"
 msgstr ""
 
-#: prefs.js:542
+#: prefs.js:530
 msgid ""
 "An icon in the bar with processor, memory, graphics, storage, network, "
 "battery, sensors and system details. It only reads anything while its menu "
 "is open"
 msgstr ""
 
-#: prefs.js:544
+#: prefs.js:532
 msgid "Show the System Monitor"
 msgstr ""
 
-#: prefs.js:545
+#: prefs.js:533
 msgid "Also in the menu of the logo in the bar"
 msgstr ""
 
-#: prefs.js:548
+#: prefs.js:536
 msgid "Refresh interval"
 msgstr ""
 
-#: prefs.js:548
+#: prefs.js:536
 msgid "Seconds between readings while the menu is open"
 msgstr ""
 
-#: prefs.js:549
+#: prefs.js:537
 msgid "Temperature unit"
 msgstr ""
 
-#: prefs.js:556
+#: prefs.js:544
 msgid "Sections"
 msgstr ""
 
-#: prefs.js:557
+#: prefs.js:545
 msgid "Sections your hardware does not provide are hidden anyway"
 msgstr ""
 
-#: prefs.js:603
+#: prefs.js:591
 msgid "Search for a city…"
 msgstr ""
 
-#: prefs.js:610 prefs.js:650
+#: prefs.js:598 prefs.js:638
 msgid "Type at least two letters"
 msgstr ""
 
-#: prefs.js:634
+#: prefs.js:622
 msgid "Choose a City"
 msgstr ""
 
-#: prefs.js:650
+#: prefs.js:638
 msgid "No city found"
 msgstr ""
 
-#: prefs.js:710
+#: prefs.js:698
 msgid "Alerts"
 msgstr ""
 
-#: prefs.js:722
+#: prefs.js:710
 msgid "Center of the Screen"
 msgstr ""
 
-#: prefs.js:723
+#: prefs.js:711
 msgid ""
 "A macOS-style HUD in place of GNOME’s pop-up. Volume and brightness show for "
 "any change (keys, the Quick Settings controls, apps…)"
 msgstr ""
 
-#: prefs.js:725
+#: prefs.js:713
 msgid "Volume"
 msgstr ""
 
-#: prefs.js:726
+#: prefs.js:714
 msgid "Brightness"
 msgstr ""
 
-#: prefs.js:727
+#: prefs.js:715
 msgid "Screen and keyboard backlight"
 msgstr ""
 
-#: prefs.js:729
+#: prefs.js:717
 msgid "Quick Settings Buttons"
 msgstr ""
 
-#: prefs.js:730
+#: prefs.js:718
 msgid "Wi-Fi, Bluetooth, Power Mode, Night Light, Keep Screen On…"
 msgstr ""
 
-#: prefs.js:731
+#: prefs.js:719
 msgid "Show the percentage"
 msgstr ""
 
-#: prefs.js:732
+#: prefs.js:720
 msgid "“65%” below the volume and brightness bar"
 msgstr ""
 
-#: prefs.js:737
+#: prefs.js:725
 msgid "MacBook-style battery icon"
 msgstr ""
 
-#: prefs.js:738
+#: prefs.js:726
 msgid "Replaces the GNOME battery icon in the top bar"
 msgstr ""
 
-#: prefs.js:739
+#: prefs.js:727
 msgid "Show the battery percentage"
 msgstr ""
 
-#: prefs.js:740
+#: prefs.js:728
 msgid "Inside the battery icon"
 msgstr ""
 
-#: prefs.js:745
+#: prefs.js:733
 msgid "Battery Alerts"
 msgstr ""
 
-#: prefs.js:746
+#: prefs.js:734
 msgid "Low battery"
 msgstr ""
 
-#: prefs.js:747
+#: prefs.js:735
 msgid "Once at 20% and once at 10%; the 10% alert shows even in Do Not Disturb"
 msgstr ""
 
-#: prefs.js:748
+#: prefs.js:736
 msgid "Battery charged"
 msgstr ""
 
-#: prefs.js:752
+#: prefs.js:740
 msgid "Other Alerts"
 msgstr ""
 
-#: prefs.js:753
+#: prefs.js:741
 msgid ""
 "Only important alerts: they wait for full screen to end and are held back in "
 "Do Not Disturb"
 msgstr ""
 
-#: prefs.js:755
+#: prefs.js:743
 msgid "Bluetooth devices"
 msgstr ""
 
-#: prefs.js:756
+#: prefs.js:744
 msgid "When a device connects or disconnects"
 msgstr ""
 
-#: prefs.js:757
+#: prefs.js:745
 msgid "No internet connection"
 msgstr ""
 
-#: prefs.js:758
+#: prefs.js:746
 msgid "After 5 seconds offline, and again when it comes back"
 msgstr ""
 
-#: prefs.js:759
+#: prefs.js:747
 msgid "Calendar events"
 msgstr ""
 
-#: prefs.js:760
+#: prefs.js:748
 msgid "With a “Join” button for Meet, Zoom, Teams and Webex"
 msgstr ""
 
-#: prefs.js:761
+#: prefs.js:749
 msgid "Remind me before the event"
 msgstr ""
 
-#: prefs.js:771
+#: prefs.js:759
 msgid "Appearance"
 msgstr ""
 
-#: prefs.js:777
+#: prefs.js:765
 msgid "System Icon"
 msgstr ""
 
-#: prefs.js:778
+#: prefs.js:766
 msgid "The logo shown in place of the Apple menu"
 msgstr ""
 
-#: prefs.js:781
+#: prefs.js:769
 msgid "Icon size"
 msgstr ""
 
-#: prefs.js:781 prefs.js:800
+#: prefs.js:769 prefs.js:788
 msgid "In pixels"
 msgstr ""
 
-#: prefs.js:783
+#: prefs.js:771
 msgid "Symbolic (follows the theme color)"
 msgstr ""
 
-#: prefs.js:784
+#: prefs.js:772
 msgid "Color"
 msgstr ""
 
-#: prefs.js:789
+#: prefs.js:777
 msgid "App name in bold"
 msgstr ""
 
-#: prefs.js:790
+#: prefs.js:778
 msgid "Title spacing"
 msgstr ""
 
-#: prefs.js:791
+#: prefs.js:779
 msgid "Space on each side of a menu title, in pixels"
 msgstr ""
 
-#: prefs.js:794
+#: prefs.js:782
 msgid "Drop-down Menus"
 msgstr ""
 
-#: prefs.js:795
+#: prefs.js:783
 msgid "Shortcut style"
 msgstr ""
 
-#: prefs.js:796
+#: prefs.js:784
 msgid "Text (Ctrl+C)"
 msgstr ""
 
-#: prefs.js:797
+#: prefs.js:785
 msgid "Mac symbols (⌃C)"
 msgstr ""
 
-#: prefs.js:799
+#: prefs.js:787
 msgid "Opacity"
 msgstr ""
 
-#: prefs.js:799
+#: prefs.js:787
 msgid "In percent"
 msgstr ""
 
-#: prefs.js:800
+#: prefs.js:788
 msgid "Corner radius"
 msgstr ""
 
-#: prefs.js:850
+#: prefs.js:838
 msgid "Automatic"
 msgstr ""
 
-#: prefs.js:853
+#: prefs.js:841
 msgid "Custom…"
 msgstr ""
 
-#: prefs.js:870
+#: prefs.js:858
 msgid "Images (SVG, PNG)"
 msgstr ""
 
-#: prefs.js:876
+#: prefs.js:864
 msgid "Choose an Icon"
 msgstr ""
 
-#: prefs.js:892
+#: prefs.js:880
 msgid "Menus"
 msgstr ""
 
-#: prefs.js:897
+#: prefs.js:885
 msgid "Standard Menus"
 msgstr ""
 
-#: prefs.js:898
+#: prefs.js:886
 msgid "Used when the app does not export menus of its own"
 msgstr ""
 
-#: prefs.js:905
+#: prefs.js:893
 msgid "Search field in the Help menu"
 msgstr ""
 
-#: prefs.js:906
+#: prefs.js:894
 msgid "Searches every menu item of the current app"
 msgstr ""
 
-#: prefs.js:913
+#: prefs.js:901
 msgid "Suspend, Restart and Shut Down"
 msgstr ""
 
-#: prefs.js:920
+#: prefs.js:908
 msgid "Compatibility"
 msgstr ""
 
-#: prefs.js:924
+#: prefs.js:912
 msgid "Apps That Use DBusMenu"
 msgstr ""
 
-#: prefs.js:925
+#: prefs.js:913
 msgid "Read menus from Qt, Electron and similar apps"
 msgstr ""
 
-#: prefs.js:926
+#: prefs.js:914
 msgid ""
 "Provides the com.canonical.AppMenu.Registrar service. Works with apps "
 "running through XWayland; apps that were already open need to be restarted."
 msgstr ""
 
-#: prefs.js:931
+#: prefs.js:919
 msgid "Troubleshooting"
 msgstr ""
 
-#: prefs.js:932
+#: prefs.js:920
 msgid "Debug mode"
 msgstr ""
 
-#: prefs.js:933
+#: prefs.js:921
 msgid "Writes details to the system journal (journalctl)"
 msgstr ""
 
-#: prefs.js:941
+#: prefs.js:929
 msgid "Ignored Apps"
 msgstr ""
 
-#: prefs.js:942
+#: prefs.js:930
 msgid ""
 "These apps always use the standard menus. Use the app ID (e.g. "
 "org.gnome.TextEditor) or the window class (WM_CLASS)."
 msgstr ""
 
-#: prefs.js:946
+#: prefs.js:934
 msgid "Add app"
 msgstr ""
 
-#: prefs.js:995
+#: prefs.js:983
 msgid ""
 "A glassy top bar for GNOME with global app menus, a clock panel, a tile-"
 "style control center and a clean tray."
 msgstr ""
 
-#: prefs.js:1003
+#: prefs.js:991
 msgid "Web Developer · Author and maintainer"
 msgstr ""
 
-#: prefs.js:1004
+#: prefs.js:992
 msgid ""
 "Global menu bar with the app’s own menus · Menu search in Help · System menu "
 "· Clock panel with calendar, weather, notifications, Shelf, focus timer and "
@@ -1850,7 +1827,7 @@ msgid ""
 "On-screen HUD · Monochrome tray icons · Floating glass bar"
 msgstr ""
 
-#: prefs.js:1005
+#: prefs.js:993
 msgid "AeroTask is an independent, open-source project."
 msgstr ""
 

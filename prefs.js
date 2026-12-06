@@ -208,18 +208,6 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
             ['black', _('Absolute black')],
             ['glass', _('Glass')],
         ], _('Transparent, Black and Glass ignore the Blur my Shell effect on the bar')));
-        // Cor do texto: vale nos estilos do AeroTask (no GNOME manda o tema).
-        const textColor = this._combo('panel-text-color', _('Bar text color'), [
-            ['auto', pgettext('bar text color', 'Automatic')],
-            ['light', _('Always light')],
-            ['dark', _('Always dark')],
-        ], _('Automatic: light, and dark only with the Transparent style over a clearly light wallpaper'));
-        const syncTextColor = () => {
-            textColor.sensitive = this._settings.get_string('panel-style') !== 'gnome';
-        };
-        this._settings.connect('changed::panel-style', syncTextColor);
-        syncTextColor();
-        bar.add(textColor);
         // Ajustes do Vidro: só aparecem com o Vidro escolhido.
         const glassRows = [
             this._spin('glass-blur-radius', _('Glass blur'),

@@ -1321,22 +1321,22 @@
     icon-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
 }
 
-/* ===================== Cor do texto da barra (UM lugar só) =====================
- * panelLook.js põe na barra UMA destas classes (PANEL_TEXT_CLASSES), conforme
- * "Cor do texto da barra" nas preferências: Automática (claro; escuro só no
- * Transparente sobre papel de parede claro de verdade), Sempre clara ou Sempre
- * escura. Padrão: claro. "#panel.aerotask-panel.aerotask-panel-text-… .panel-
- * button" (1 id + 3 classes) vence o tema ("#panel .panel-button"), as sombras
- * acima (1 id + 2 classes) e regras parecidas de outras extensões. A bateria e
- * os ícones de bandeja seguem a cor do texto. */
-#panel.aerotask-panel.aerotask-panel-text-light .panel-button {
-    color: #ffffff;
-}
-
-#panel.aerotask-panel.aerotask-panel-text-dark .panel-button {
-    color: rgba(0, 0, 0, 0.85);
-    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.35);
-    icon-shadow: 0 1px 2px rgba(255, 255, 255, 0.35);
+/* ========================= Cor do texto da barra =========================
+ * Branco fixo em qualquer estilo (pedido do usuário, 2026-12-06). O VALOR fica
+ * em UM lugar só: PANEL_FOREGROUND em lib/panelLook.js, aplicado em linha na
+ * própria barra (#panel). Aqui cada botão da barra apenas HERDA essa cor — os
+ * rótulos (menus, relógio, data) e os ícones simbólicos seguem o botão — em
+ * todos os estados. Prefixo próprio + 1 id + 1 classe + !important: nenhum
+ * tema ou outra extensão troca a cor por cima. */
+#panel.aerotask-panel-fg .panel-button,
+#panel.aerotask-panel-fg .panel-button:hover,
+#panel.aerotask-panel-fg .panel-button:active,
+#panel.aerotask-panel-fg .panel-button:checked,
+#panel.aerotask-panel-fg .panel-button:focus,
+#panel.aerotask-panel-fg .panel-button:overview,
+#panel.aerotask-panel-fg .panel-button .system-status-icon,
+#panel.aerotask-panel-fg .panel-button .clock {
+    color: inherit !important;
 }
 
 /* ========================== Com o vidro do Aero Blur ==========================
