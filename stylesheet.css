@@ -1338,3 +1338,114 @@
     text-shadow: 0 1px 2px rgba(255, 255, 255, 0.35);
     icon-shadow: 0 1px 2px rgba(255, 255, 255, 0.35);
 }
+
+/* ========================== Com o vidro do Aero Blur ==========================
+ * O Aero Blur põe "aero-blur-glass" na caixa que está com o vidro dele
+ * (lib/aeroBlur.js). Os cinzas fixos daqui foram pensados para o fundo escuro
+ * do AeroTask; sobre o vidro (que pode ser claro, como o Liquid Glass) eles
+ * perdiam contraste. Com o vidro: texto branco e tons secundários em branco
+ * translúcido, como nos pop-ups do próprio GNOME. Sem o Aero Blur, nada muda. */
+.aerotask-menu-content.aero-blur-glass,
+.aerotask-menu-content.aero-blur-glass .popup-menu-item {
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.aerotask-menu-content.aero-blur-glass .popup-menu-item:selected,
+.aerotask-menu-content.aero-blur-glass .popup-menu-item:checked {
+    color: -st-accent-fg-color;
+}
+
+.aerotask-menu-content.aero-blur-glass .popup-menu-item:insensitive {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* O painel do relógio é um item "não clicável" (o St o marca :insensitive),
+ * mas é conteúdo, não um item desativado. */
+.aerotask-menu-content.aero-blur-glass .aerotask-farol-panel,
+.aerotask-menu-content.aero-blur-glass .aerotask-farol-panel:insensitive {
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.aero-blur-glass .aerotask-menu-accel,
+.aero-blur-glass .aerotask-menu-header,
+.aero-blur-glass .aerotask-about-version,
+.aero-blur-glass .aerotask-about-key,
+.aero-blur-glass .aerotask-force-quit-hint,
+.aero-blur-glass .aerotask-farol-event-time,
+.aero-blur-glass .aerotask-farol-placeholder,
+.aero-blur-glass .aerotask-farol-weather-condition,
+.aero-blur-glass .aerotask-weather-dim,
+.aero-blur-glass .aerotask-weather-updated,
+.aero-blur-glass .aerotask-notification-meta,
+.aero-blur-glass .aerotask-notification-close,
+.aero-blur-glass .aerotask-notifications-empty-icon,
+.aero-blur-glass .aerotask-alert-subtitle,
+.aero-blur-glass .aerotask-alert-close,
+.aero-blur-glass .aerotask-focus-phase,
+.aero-blur-glass .aerotask-shelf-search-icon,
+.aero-blur-glass .aerotask-shelf-note,
+.aero-blur-glass .aerotask-shelf-item-subtitle,
+.aero-blur-glass .aerotask-shelf-tray-hint,
+.aero-blur-glass .aerotask-usage-total,
+.aero-blur-glass .aerotask-usage-time,
+.aero-blur-glass .aerotask-status-placeholder,
+.aero-blur-glass .aerotask-battery-menu-percent {
+    color: rgba(255, 255, 255, 0.62);
+}
+
+.aero-blur-glass .aerotask-reminder-done .aerotask-reminder-text,
+.aero-blur-glass .aerotask-reminder-done .aerotask-reminder-text StLabel,
+.aero-blur-glass .aerotask-shelf-row .aerotask-shelf-icon-button {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* (Os estados de destaque continuam valendo sobre o vidro.) */
+.aero-blur-glass .aerotask-shelf-row:hover .aerotask-shelf-icon-button {
+    color: inherit;
+}
+
+.aero-blur-glass .aerotask-shelf-row .aerotask-shelf-pin:checked {
+    color: -st-accent-color;
+}
+
+/* Calendário emprestado do GNOME, sobre o vidro. No tema padrão, os dias, os
+ * títulos e as setas têm fundo da MESMA cor do pop-up (#36363a): invisível no
+ * fundo opaco, mas sobre o vidro vira um círculo escuro em cada dia. Aqui o
+ * fundo some, e passar o mouse, a seleção e "hoje" continuam marcados. */
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day-heading,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-month-header .calendar-month-label,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-month-header .pager-button {
+    background-color: transparent;
+}
+
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day:hover,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day:focus,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-month-header .pager-button:hover,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-month-header .pager-button:focus {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day:selected,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day:active,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day:checked {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day.calendar-today,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day.calendar-today:hover,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day.calendar-today:focus,
+.aero-blur-glass .aerotask-farol-calendar-stage .calendar .calendar-day.calendar-today:selected {
+    background-color: -st-accent-color;
+    color: -st-accent-fg-color;
+}
+
+/* "Adicionar relógios mundiais…": o mesmo cartão claro das outras abas. */
+.aero-blur-glass .aerotask-farol-world-clocks .world-clocks-button {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.aero-blur-glass .aerotask-farol-world-clocks .world-clocks-button:hover,
+.aero-blur-glass .aerotask-farol-world-clocks .world-clocks-button:focus {
+    background-color: rgba(255, 255, 255, 0.14);
+}

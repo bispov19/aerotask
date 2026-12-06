@@ -35,6 +35,7 @@ import {MenuBar} from './lib/menuBar.js';
 import {OsdOverride} from './lib/osdOverride.js';
 import {PanelLayout} from './lib/panelLayout.js';
 import {PanelLook} from './lib/panelLook.js';
+import {AeroBlurLink} from './lib/aeroBlur.js';
 import {Registrar} from './lib/sources/registrar.js';
 import {TrayIcons} from './lib/tray/trayIcons.js';
 import {StatusNotifierWatcher} from './lib/tray/watcher.js';
@@ -68,6 +69,19 @@ export default class AeroTaskExtension extends Extension {
                 }
             },
             this);
+
+        // Aero Blur ativo: ele é o único vidro (lib/aeroBlur.js). Vive aqui,
+        // não na interface: ligar/desligar o Aero Blur com a tela bloqueada
+        // também é visto. Os menus no estilo Farol têm vidro próprio, então
+        // com ele ativo saem de cena — e a barra é recriada SÓ se essa opção
+        // estiver ligada (o visual dos menus é decidido ao criá-los).
+        this._aeroBlur = new AeroBlurLink();
+        this._aeroBlur.connect('changed', () => {
+            if (this._menuBar && this._settings.get_boolean('farol-menus')) {
+                this._destroyUi();
+                this._createUi();
+            }
+        });
 
         this._registrar = null;
         this._syncRegistrar();
@@ -111,6 +125,8 @@ export default class AeroTaskExtension extends Extension {
         clearMenuIcons();
         this._registrar?.destroy();
         this._registrar = null;
+        this._aeroBlur?.destroy();
+        this._aeroBlur = null;
         Main.extensionManager.disconnectObject(this);
         this._trayWatcher?.destroy();
         this._trayWatcher = null;
@@ -192,7 +208,7 @@ export default class AeroTaskExtension extends Extension {
 
         // A cor da barra (preto fumê ou a do tema), usada pelos menus e pelo
         // painel do relógio para "sair da barra" com o mesmo visual dela.
-        this._barLook = new BarLook(this._settings);
+        this._barLook = new BarLook(this._settings, this._aeroBlur);
 
         // A barra é um único ator (St.BoxLayout) com todos os títulos dentro.
         this._menuBar = new MenuBar(this, this._registrar, this._barLook);
@@ -209,7 +225,7 @@ export default class AeroTaskExtension extends Extension {
         this._panelLayout = new PanelLayout(this._settings);
 
         // Estilo da barra: Padrão GNOME, Preto absoluto ou Vidro.
-        this._panelLook = new PanelLook(this._settings);
+        this._panelLook = new PanelLook(this._settings, this._aeroBlur);
 
         // Bateria no estilo do MacBook, no lugar do ícone do GNOME.
         this._battery = new BatteryIndicator(this._settings);

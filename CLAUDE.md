@@ -699,11 +699,16 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   launchpad-search, dynamic-calendar-and-clocks-icons-reborn, luma-dock,
   hiragana-clock.
 - Astra Monitor **não está instalada** neste momento.
-- **Aero Blur** (`aero-blur@bispov19`, do mesmo autor; 2026-12-04, pedido do usuário: "100% de
-  conectividade" com o AeroTask e a Orla Dock): contrato em `docs/COEXISTENCIA-AERO-BLUR.md`.
-  Classe `aero-blur-skip` = "aqui o vidro é nosso" (barra nos estilos absolutos, menu principal com
-  `farol-menus`); caixa com `aero-blur-glass` = vidro do Aero Blur, `_applyAppearance` não mexe.
-  Teste: `scripts/test-siblings.sh` no repositório do Aero Blur (usa esta pasta).
+- **Aero Blur** (`aero-blur@bispov19`, do mesmo autor): contrato **v2** (2026-12-05, `INTEGRATION.md` dele;
+  nosso lado: `docs/COEXISTENCIA-AERO-BLUR.md`). Com ele ATIVO ele é o único vidro: `lib/aeroBlur.js`
+  (`AeroBlurLink` ao vivo via `extension-state-changed`; `surfaceClasses(kind)` para pop-ups que não são
+  PopupMenu: HUD = `osd`, dica da bateria = `panel-menus`). `farol-menus` fica desligado (BarLook.menusEnabled;
+  recria a UI só se a opção estiver ligada); barra Vidro cede SÓ se o Aero Blur puser `aero-blur-glass` na
+  barra (o elemento "Barra superior" dele está DESLIGADO na config do usuário); Transparente/Preto seguem com
+  `aero-blur-skip`. Legibilidade: regras `.aero-blur-glass …` no fim do stylesheet (cinzas → branco; dias do
+  calendário do tema Adwaita têm fundo #36363a = cor do pop-up). O painel do relógio é `:insensitive`
+  (reactive false): a regra de item desativado não pode valer para ele. Teste: `scripts/test-siblings.sh`
+  no repo do Aero Blur (29 itens).
 - `globalmenu@ShiroOSL.github.io` (Global Menu for GNOME v26) instalada e **desativada**.
   Ela só implementa a camada D (menus fixos + teclado virtual do Clutter); não lê menus
   reais dos apps; usa `Gio.DBusProxy.new_for_bus_sync` (síncrono) no painel de informações.
