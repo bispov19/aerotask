@@ -13,9 +13,7 @@ as configurações escolhidas nele, ao vivo. Sem o Aero Blur, o AeroTask usa o v
 | HUD do centro (volume, brilho, luz do teclado, Caps Lock, Manter Tela Ligada, Configurações Rápidas) | Vidro de OSD do Aero Blur (`aero-blur-surface aero-blur-kind-osd`) | `.aerotask-hud` |
 | Dica da bateria | Vidro de menus da barra (`aero-blur-kind-panel-menus`) | `.aerotask-battery-tooltip` |
 | Menus no estilo Farol (`farol-menus`) | Desligados (a opção fica guardada): vidro do Aero Blur | Forma de vidro fumê do AeroTask |
-| Barra no estilo Vidro | Vidro do Aero Blur, se o elemento "Barra superior" dele estiver ligado; senão, o do AeroTask | Vidro do AeroTask |
-| Barra nos estilos Transparente e Preto | Do AeroTask (`aero-blur-skip`): não são vidro, são escolhas de cor | Do AeroTask |
-| Barra no estilo GNOME | Do Aero Blur, se a "Barra superior" dele estiver ligada | Tema do GNOME |
+| **Barra superior, em qualquer estilo** (Transparente, Padrão GNOME, Vidro, Liquid Glass, Blur padrão) | **Do AeroTask** (`aero-blur-skip` sempre): o Aero Blur não põe vidro nela | Do AeroTask |
 
 ## Como funciona
 
@@ -30,8 +28,12 @@ as configurações escolhidas nele, ao vivo. Sem o Aero Blur, o AeroTask usa o v
 - **Legibilidade**: os cinzas fixos do AeroTask foram pensados para o fundo escuro dele. Com
   `aero-blur-glass`, o `stylesheet.css` (fim do arquivo) usa branco e branco translúcido, e o
   calendário emprestado do GNOME perde o fundo #36363a dos dias (virava um círculo escuro sobre o vidro).
-- A barra no estilo Vidro só cede quando o Aero Blur põe `aero-blur-glass` nela (vigiado em
-  `notify::style-class`); com o elemento "Barra superior" dele desligado, o vidro do AeroTask fica.
+- **Regra da barra (2026-12-07, pedido do usuário):** a barra é sempre do AeroTask. `lib/panelLook.js`
+  põe `aero-blur-skip` no `Main.panel` em todos os estilos (e devolve a classe se alguém a tirar); o
+  elemento "Barra superior" do Aero Blur respeita a classe (`lib/glassHost.js` dele: o vidro pausa e o
+  estilo da barra volta ao original). Antes, o estilo Vidro cedia a barra ao Aero Blur e o Padrão GNOME
+  não pedia nada: com a "Barra superior" dele ligada, a barra ganhava o vidro dele — no Padrão GNOME
+  por cima do tema/Blur my Shell, e no Vidro trocando o material escolhido no AeroTask.
 - Os menus são montados com o visual decidido na criação: se `farol-menus` estiver ligado, ligar ou
   desligar o Aero Blur recria a barra (só nesse caso).
 

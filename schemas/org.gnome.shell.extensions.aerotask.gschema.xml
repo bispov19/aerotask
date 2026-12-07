@@ -106,17 +106,21 @@
     </key>
     <key name="panel-style" type="s">
       <!-- transparent = sem fundo, como no macOS (padrão); gnome = visual do
-           tema/Blur my Shell; black = preto opaco; glass = desfoque próprio do
-           AeroTask. Transparent, black e glass neutralizam o Blur my Shell na
-           barra (sem mexer nas configurações dele). -->
+           tema/Blur my Shell; glass = vidro próprio do AeroTask; liquid =
+           Liquid Glass; blur = Blur padrão. Os quatro que não são "gnome"
+           neutralizam o Blur my Shell na barra (sem mexer nas configurações
+           dele). Em todos, o Aero Blur não põe vidro na barra. "black"
+           (Preto absoluto) saiu em 2026-12-07: migratePanelStyle o troca por
+           transparent. -->
       <choices>
         <choice value="transparent"/>
         <choice value="gnome"/>
-        <choice value="black"/>
         <choice value="glass"/>
+        <choice value="liquid"/>
+        <choice value="blur"/>
       </choices>
       <default>'transparent'</default>
-      <summary>Top bar style: transparent, GNOME default, absolute black or glass</summary>
+      <summary>Top bar style: transparent, GNOME default, glass, Liquid Glass or standard blur</summary>
     </key>
     <key name="glass-blur-radius" type="i">
       <range min="2" max="60"/>
@@ -129,6 +133,26 @@
       <!-- 10%: a cor do vidro tinge sem escurecer (igual à Orla Dock). -->
       <default>10</default>
       <summary>How much the glass color tints the wallpaper behind the bar (percent; it never darkens)</summary>
+    </key>
+    <key name="liquid-blur-radius" type="i">
+      <range min="4" max="60"/>
+      <default>24</default>
+      <summary>Blur radius of the Liquid Glass bar (px)</summary>
+    </key>
+    <key name="liquid-tint" type="i">
+      <range min="0" max="60"/>
+      <default>8</default>
+      <summary>How much the Liquid Glass color tints the wallpaper behind the bar (percent)</summary>
+    </key>
+    <key name="blur-radius" type="i">
+      <range min="2" max="60"/>
+      <default>20</default>
+      <summary>Blur radius of the standard blur bar (px)</summary>
+    </key>
+    <key name="blur-opacity" type="i">
+      <range min="0" max="90"/>
+      <default>35</default>
+      <summary>Opacity of the neutral background over the standard blur (percent)</summary>
     </key>
     <key name="farol-menus" type="b">
       <!-- Desligado: menus e relógio abrem o pop-up ("balão") do GNOME. -->

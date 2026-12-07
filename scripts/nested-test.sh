@@ -137,7 +137,7 @@ checks = {
     "desativar devolve o calendário ao relógio": data["desativada"]["calendarioEmCasa"],
     "desativar restaura o Super+V": data["desativada"]["superVOriginal"],
     "fundo da barra conforme o estilo": d["fundoNosso"] == (d["estiloBarra"] != "gnome"),
-    "no máximo 1 desfoque de vidro": d["vidros"] == (1 if d["estiloBarra"] == "glass" else 0),
+    "no máximo 1 desfoque de vidro": d["vidros"] == (1 if d["estiloBarra"] in ("glass", "liquid", "blur") else 0),
     "desativar devolve a cor original da barra": not data["desativada"]["fundoNosso"],
     "desativar remove o desfoque de vidro": data["desativada"]["vidros"] == 0,
     "desativar remove as formas de vidro": data["desativada"]["superficies"] == 0,

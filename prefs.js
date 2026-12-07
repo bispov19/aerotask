@@ -205,23 +205,39 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
         bar.add(this._combo('panel-style', _('Bar style'), [
             ['transparent', _('Transparent')],
             ['gnome', _('GNOME default')],
-            ['black', _('Absolute black')],
             ['glass', _('Glass')],
-        ], _('Transparent, Black and Glass ignore the Blur my Shell effect on the bar')));
-        // Ajustes do Vidro: só aparecem com o Vidro escolhido.
-        const glassRows = [
-            this._spin('glass-blur-radius', _('Glass blur'),
-                _('How blurred the wallpaper behind the bar looks'), 2, 60, 1),
-            this._spin('glass-opacity', _('Glass tint (%)'),
-                _('How much the glass color tints the colors behind it, without darkening them'), 0, 60, 5),
-        ];
-        const syncGlassRows = () => {
-            const glass = this._settings.get_string('panel-style') === 'glass';
-            glassRows.forEach(row => (row.visible = glass));
+            ['liquid', _('Liquid Glass')],
+            ['blur', _('Standard blur')],
+        ], _('The bar always keeps AeroTask’s own look: the Aero Blur glass is never added to it. Every style except GNOME default also ignores the Blur my Shell effect on the bar')));
+        // Ajustes de cada estilo com desfoque: só aparecem com ele escolhido.
+        const styleRows = {
+            glass: [
+                this._spin('glass-blur-radius', _('Glass blur'),
+                    _('How blurred the wallpaper behind the bar looks'), 2, 60, 1),
+                this._spin('glass-opacity', _('Glass tint (%)'),
+                    _('How much the glass color tints the colors behind it, without darkening them'), 0, 60, 5),
+            ],
+            liquid: [
+                this._spin('liquid-blur-radius', _('Liquid Glass blur'),
+                    _('How blurred the wallpaper behind the bar looks'), 4, 60, 1),
+                this._spin('liquid-tint', _('Liquid Glass tint (%)'),
+                    _('How much the glass color tints the colors behind it, without darkening them'), 0, 60, 2),
+            ],
+            blur: [
+                this._spin('blur-radius', _('Blur intensity'),
+                    _('How blurred the wallpaper behind the bar looks'), 2, 60, 1),
+                this._spin('blur-opacity', _('Background opacity (%)'),
+                    _('How much of the neutral background covers the blur'), 0, 90, 5),
+            ],
         };
-        glassRows.forEach(row => bar.add(row));
-        this._settings.connect('changed::panel-style', syncGlassRows);
-        syncGlassRows();
+        const syncStyleRows = () => {
+            const style = this._settings.get_string('panel-style');
+            for (const [name, rows] of Object.entries(styleRows))
+                rows.forEach(row => (row.visible = name === style));
+        };
+        Object.values(styleRows).flat().forEach(row => bar.add(row));
+        this._settings.connect('changed::panel-style', syncStyleRows);
+        syncStyleRows();
         bar.add(this._switch('farol-menus', _('Farol-style menus'),
             _('Menus come out of the bar as smoked glass, with a spring animation')));
         const clockRow = this._combo('clock-position', _('Clock position'), [

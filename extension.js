@@ -34,7 +34,7 @@ import {FloatingPanel} from './lib/floatingPanel.js';
 import {MenuBar} from './lib/menuBar.js';
 import {OsdOverride} from './lib/osdOverride.js';
 import {PanelLayout} from './lib/panelLayout.js';
-import {PanelLook} from './lib/panelLook.js';
+import {PanelLook, migratePanelStyle} from './lib/panelLook.js';
 import {AeroBlurLink} from './lib/aeroBlur.js';
 import {Registrar} from './lib/sources/registrar.js';
 import {TrayIcons} from './lib/tray/trayIcons.js';
@@ -54,6 +54,8 @@ const APPINDICATOR_UUID = 'appindicatorsupport@rgcjonas.gmail.com';
 export default class AeroTaskExtension extends Extension {
     enable() {
         this._settings = this.getSettings();
+        // "Preto absoluto" saiu do Estilo da barra: quem o tinha volta ao padrão.
+        migratePanelStyle(this._settings);
         setDebug(this._settings.get_boolean('debug'));
         this._settings.connectObject(
             'changed::debug', () => setDebug(this._settings.get_boolean('debug')),
@@ -225,7 +227,7 @@ export default class AeroTaskExtension extends Extension {
         this._panelLayout = new PanelLayout(this._settings);
 
         // Estilo da barra: Padrão GNOME, Preto absoluto ou Vidro.
-        this._panelLook = new PanelLook(this._settings, this._aeroBlur);
+        this._panelLook = new PanelLook(this._settings);
 
         // Bateria no estilo do MacBook, no lugar do ícone do GNOME.
         this._battery = new BatteryIndicator(this._settings);

@@ -566,6 +566,16 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   {color: inherit !important}` (estados, `.system-status-icon`, `.clock`). Chave `panel-text-color` removida. Limite conhecido:
   `color:` em linha posto por outra extensão no PRÓPRIO botão dela vence (ex.: indicadores coloridos de propósito).
   Sessão do usuário só pega mudanças após logout/login (Wayland): conferir `ps -o lstart= -C gnome-shell` × hora do install.
+- **Estilos da barra (2026-12-07, pedido do usuário)**: `panel-style` = transparent | gnome | glass | liquid | blur
+  (Preto absoluto REMOVIDO; `migratePanelStyle` em `lib/panelLook.js`, chamada no `enable()`: o GSettings já descarta
+  "black" ao ler — `get_user_value` vem null, testado — então sem escolha válida faz `reset`; escolha válida intacta).
+  `BlurBackground` (antes GlassBackground) serve os 3 com `BACKDROPS`: glass = `GlassEffect(GLASS_MATERIAL)`, liquid =
+  `GlassEffect(LIQUID_MATERIAL)` (saturação 1,5, adapt 0,3, sheen 1, dispersão 1; `LIQUID_BORDER` = brilho inset no topo),
+  blur = `Shell.BlurEffect` puro + fundo em linha rgba(28,28,30, blur-opacity). Chaves `liquid-blur-radius` (24),
+  `liquid-tint` (8), `blur-radius` (20), `blur-opacity` (35). Desfoque estático do papel de parede (só redesenha ao
+  mudar a barra). Prefs: linhas de cada estilo visíveis só nele. **Aero Blur: a barra é SEMPRE do AeroTask** —
+  `aero-blur-skip` no `Main.panel` em TODOS os estilos (devolvido se alguém tirar); acabou o "Vidro cede ao Aero Blur".
+  Teste de convivência do Aero Blur (`tests/shell/…/siblings.js`) confere os 5 estilos.
 - **Troca de mês fluida no calendário (2026-11-26)**: `lib/farol/pages/calendarMotion.js` (`CalendarMotion`). O
   `Calendar` do GNOME 51 (`ui/calendar.js`) troca o mês em `_rebuildCalendar()`, que DESTRÓI os filhos a partir de
   `_firstDayIndex` (42 dias; SEMPRE 6 semanas → altura fixa, conferido em 24 meses: 313 px) e cria outros. Enquanto
