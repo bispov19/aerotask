@@ -645,16 +645,20 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   das preferências (Geral › Monitor do Sistema). Hardware do usuário: Intel Iris Xe só expõe FREQUÊNCIA (sem uso/temp),
   sem ventoinhas no hwmon; bateria BAT0 com `power_now` 0 na tomada. Ícone próprio `icons/system-monitor-symbolic.svg`.
   `iconsDir` dos botões é um `Gio.File` (não string: virava "[object …]" e o ícone saía cinza).
-- **Suavidade dos pop-ups (2026-12-09)**: `lib/popupMotion.js` = ÚNICO lugar das durações/curvas (abrir 200 ms
-  EASE_OUT_CUBIC, fechar 150 ms EASE_IN_QUAD, iguais às da Orla Dock). `softenBoxPointer(bp)` troca SÓ na instância o
-  `open/close` do BoxPointer (abre com `PopupAnimation.NONE` e anima só a OPACIDADE; `delete` devolve o protótipo) —
-  usado no AeroTaskMenu, CascadeMenu e no menu do quickSettings (devolvido no destroy do StatusBar). Causa medida: o
-  deslize+escala 0,96 do GNOME movia/redimensionava o vidro → o Aero Blur refazia o desfoque em 15 de 16 quadros.
-  Métrica: `box.get_effect('aero-blur-glass').lastPath` (`dynamic` = refeito; `dynamic-kept`/`static` = reaproveitado).
-  **Aero Blur 0.9 (instalado) refaz o desfoque em QUALQUER fade** (raio = cheio×(0,3+0,7·opacidade)); a 0.10 (em
-  andamento no repo dele) reaproveita: com ela, 0 quadros refeitos em todos os pop-ups e no HUD. `rebindMenu` (popup.js):
-  modelo com a mesma assinatura só troca `item._aeroNode` (não recria itens: 13→5 ms no logo). Prateleira e Clima só
-  reconstroem quando a chave do conteúdo muda (aba Prateleira custava 24 ms por abertura).
+- **Movimento dos pop-ups (2026-12-09, 2ª versão)**: `lib/popupMotion.js` = ÚNICO lugar (abre 240 ms: escala/deslize
+  EASE_OUT_CUBIC + opacidade EASE_OUT_QUAD; fecha 170 ms: EASE_IN_QUAD + opacidade EASE_IN_CUBIC; escala 0,96; deslize 10 px ×
+  `scale_factor`) — números iguais aos do card da **Wavebar**, que tem animação PRÓPRIA no balão (`bp.open = … _openBoxPointer`):
+  NÃO sobrescrever. `softenBoxPointer(bp)` troca só na instância (pivô no ponto do botão, recalculado no `notify::allocation`
+  da 1ª abertura; reabrir no meio do fechamento continua do ponto atual; restauração só apaga o que ainda é nosso).
+  `PanelPopupMotion` (no `_createUi`) aplica o mesmo a TODO menu do `Main.panel.menuManager` (inclusive de outras extensões e
+  as Configurações Rápidas), pulando balões com `open`/`close` próprios; troca `addMenu` só na instância. HUD: `popIn/popOut`
+  (cresce do centro). "Reduzir movimento" = só fade. Ao desativar uma extensão, o GNOME desativa e reativa as ativadas DEPOIS
+  dela (Wavebar, OneShot): os menus delas são recriados. Aero Blur 0.10 (instalado): 1 desfoque por abertura, escala e
+  deslize reaproveitam (`lastPath` 'dynamic-kept'); reabrir na mesma tela = 0 desfoques. Mosaico do vidro = Aero Blur: reduz
+  de uma vez (até 16×) com 1 shader de 4 amostras (`DOWNSCALE_CODE`), ampliado pela lente do Liquid Glass. `rebindMenu`
+  (popup.js) e cache de Prateleira/Clima evitam reconstruir no clique. Monitor do Sistema: estilo só se mudou e 1ª leitura
+  depois da animação. Medição: `St.Settings.get().slow_down_factor` no Eval (capturas levam ~1 s cada: ler os valores do
+  balão em vez de confiar nelas).
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do

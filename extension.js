@@ -40,6 +40,7 @@ import {Registrar} from './lib/sources/registrar.js';
 import {TrayIcons} from './lib/tray/trayIcons.js';
 import {StatusNotifierWatcher} from './lib/tray/watcher.js';
 import {OsdHud} from './lib/osdHud.js';
+import {PanelPopupMotion} from './lib/popupMotion.js';
 import {IndicatorSpacing} from './lib/indicatorSpacing.js';
 import {KeepAwake, KeepAwakeIndicator} from './lib/keepAwake.js';
 import {StatusBar} from './lib/statusBar/statusBar.js';
@@ -271,6 +272,10 @@ export default class AeroTaskExtension extends Extension {
         // O Farol (relógio + painel) no lugar do relógio, se ligado nas preferências.
         this._farol = null;
         this._syncFarol();
+
+        // Todo pop-up da barra (inclusive de outras extensões) abre e fecha
+        // com o mesmo movimento (lib/popupMotion.js).
+        this._popupMotion = new PanelPopupMotion();
     }
 
     /** Liga/desliga o Farol ao vivo (só enquanto a interface existe). */
@@ -306,6 +311,8 @@ export default class AeroTaskExtension extends Extension {
     }
 
     _destroyUi() {
+        this._popupMotion?.destroy();
+        this._popupMotion = null;
         // O Farol primeiro: ele devolve o relógio do GNOME ao painel antes de
         // o PanelLayout restaurar a posição dele.
         this._farol?.destroy();
