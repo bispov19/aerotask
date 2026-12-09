@@ -645,6 +645,16 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   das preferências (Geral › Monitor do Sistema). Hardware do usuário: Intel Iris Xe só expõe FREQUÊNCIA (sem uso/temp),
   sem ventoinhas no hwmon; bateria BAT0 com `power_now` 0 na tomada. Ícone próprio `icons/system-monitor-symbolic.svg`.
   `iconsDir` dos botões é um `Gio.File` (não string: virava "[object …]" e o ícone saía cinza).
+- **Suavidade dos pop-ups (2026-12-09)**: `lib/popupMotion.js` = ÚNICO lugar das durações/curvas (abrir 200 ms
+  EASE_OUT_CUBIC, fechar 150 ms EASE_IN_QUAD, iguais às da Orla Dock). `softenBoxPointer(bp)` troca SÓ na instância o
+  `open/close` do BoxPointer (abre com `PopupAnimation.NONE` e anima só a OPACIDADE; `delete` devolve o protótipo) —
+  usado no AeroTaskMenu, CascadeMenu e no menu do quickSettings (devolvido no destroy do StatusBar). Causa medida: o
+  deslize+escala 0,96 do GNOME movia/redimensionava o vidro → o Aero Blur refazia o desfoque em 15 de 16 quadros.
+  Métrica: `box.get_effect('aero-blur-glass').lastPath` (`dynamic` = refeito; `dynamic-kept`/`static` = reaproveitado).
+  **Aero Blur 0.9 (instalado) refaz o desfoque em QUALQUER fade** (raio = cheio×(0,3+0,7·opacidade)); a 0.10 (em
+  andamento no repo dele) reaproveita: com ela, 0 quadros refeitos em todos os pop-ups e no HUD. `rebindMenu` (popup.js):
+  modelo com a mesma assinatura só troca `item._aeroNode` (não recria itens: 13→5 ms no logo). Prateleira e Clima só
+  reconstroem quando a chave do conteúdo muda (aba Prateleira custava 24 ms por abertura).
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do
