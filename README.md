@@ -26,7 +26,7 @@ AeroTask turns the GNOME top bar into one complete, glassy menu bar. On the left
 - **Tile-style control center** built on GNOME's own Quick Settings, with a Now Playing tile and a Keep Screen On toggle.
 - **Status icons with their own menus**: Wi-Fi and Bluetooth open a menu of networks or devices, a Control Center button next to the clock opens Quick Settings, and the volume icon can stay out of the bar (or switch back to GNOME's classic layout). Every icon sits at the same distance from its neighbours.
 - **One on-screen HUD** in the center of the screen for volume, brightness, keyboard backlight, Caps Lock and Quick Settings toggles.
-- **Clean tray**: native tray icons (AppIndicator / StatusNotifierItem), shown monochrome to match the bar, and a battery icon with the percentage inside.
+- **Clean tray**: the icons of open programs (AppIndicator / StatusNotifierItem) live behind a single button, so the bar stays minimal; they are monochrome to match the bar and can go back to separate icons in the preferences. Also, a battery icon with the percentage inside.
 - **Bar style**: fully transparent like the macOS menu bar (the default), GNOME's own look, Glass, Liquid Glass (a stronger, vivid macOS-style glass) or a standard blur, all three blurring the wallpaper with AeroTask's own effect. An optional floating bar with rounded corners touches the screen edges while a window is maximized.
 - **Settings** for the logo, icon size, menu opacity and corner radius, bar opacity, clock pages, shortcuts and alerts. Changes apply instantly.
 

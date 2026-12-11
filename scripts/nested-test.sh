@@ -59,8 +59,10 @@ BEFORE=$(wc -l < "$LOG")
     barraTransformada: Main.panel.translation_y !== 0 || Main.panel.scale_x !== 1,
     // Ícones de bandeja (rodar com um programa de bandeja aberto, ex.:
     // dev/test-apps/sni-test.js): ao desativar, nenhum botão sobra.
-    iconesBandeja: Main.panel._rightBox.get_children()
-      .filter(c => c.get_first_child()?.constructor.name === 'AeroTaskTrayButton').length,
+    // Conta os botões soltos e as linhas dentro do botão "Programas".
+    iconesBandeja: Main.panel._rightBox.get_children().map(c => c.get_first_child())
+      .reduce((n, b) => n + (b?.constructor.name === 'AeroTaskTrayButton' ? 1
+        : b?.constructor.name === 'AeroTaskTrayOverflowButton' ? b.menu._getMenuItems().length : 0), 0),
     bandejas: global.get_window_actors().filter(a => a.meta_window.get_wm_class() === 'io.github.bispov19.AeroTask.Tray').length,
   });
   // Conta, no palco inteiro, os atores ESTRUTURAIS das nossas classes

@@ -1130,6 +1130,11 @@
     padding-left: 10px;
 }
 
+/* Botão "Programas" (ícones de bandeja agrupados): nomes curtos. */
+.aerotask-status-menu.aerotask-tray-menu {
+    min-width: 190px;
+}
+
 /* Aviso "Nenhum dispositivo…": cinza e pode quebrar linha. */
 .aerotask-status-placeholder {
     color: rgba(150, 150, 150, 1);

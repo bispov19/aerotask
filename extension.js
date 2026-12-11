@@ -236,17 +236,18 @@ export default class AeroTaskExtension extends Extension {
         // Barra flutuante (cantos arredondados; encosta com janela maximizada).
         this._floatingPanel = new FloatingPanel(this._settings);
 
-        // Ícones de bandeja na barra (os do serviço que já está rodando).
+        const iconsDir = this.dir.get_child('icons');
+        // Ícones dos programas, num botão só por padrão (os do serviço que já está rodando).
         this._tray = new TrayIcons(this._settings, {
             getAppearance: () => this._menuBar.getAppearance(),
             getMenuOptions: () => this._menuBar.getMenuOptions(),
+            iconsDir,
         });
         this._tray.setWatcher(this._trayWatcher);
 
         // O OSD do GNOME passa por um ponto só, e TODOS os avisos (volume,
         // brilho, luz do teclado, Caps Lock, microfone…) saem no mesmo HUD no
         // centro da tela, no padrão do macOS.
-        const iconsDir = this.dir.get_child('icons');
         this._osd = new OsdOverride();
         this._hud = new OsdHud(this._settings, this._osd, iconsDir);
 

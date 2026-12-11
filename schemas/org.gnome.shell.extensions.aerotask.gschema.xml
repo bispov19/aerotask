@@ -400,6 +400,10 @@
       <default>true</default>
       <summary>Show the tray icons of programs (AppIndicator / StatusNotifierItem) in the top bar</summary>
     </key>
+    <key name="tray-group-icons" type="b">
+      <default>true</default>
+      <summary>Keep the tray icons of all programs inside a single button of the top bar</summary>
+    </key>
     <key name="tray-icon-style" enum="org.gnome.shell.extensions.aerotask.TrayIconStyle">
       <default>'monochrome'</default>
       <summary>Tray icons: monochrome (symbolic or grayscale, like macOS) or the program’s original colors</summary>

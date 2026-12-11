@@ -8,6 +8,7 @@
 //
 // Uso: gjs -m dev/test-apps/sni-test.js [nome-do-ícone | --pixmap] [título]
 //   --pixmap: manda o ícone em pixels (IconPixmap) em vez de nome.
+//   depois do título: --no-menu (programa sem menu) e --attention (pede atenção).
 
 import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
@@ -15,6 +16,8 @@ import {programArgs} from 'system';
 
 const iconArg = programArgs[0] ?? 'org.gnome.Settings';
 const title = programArgs[1] ?? 'Teste da Bandeja';
+const noMenu = programArgs.includes('--no-menu');
+const attention = programArgs.includes('--attention');
 const usePixmap = iconArg === '--pixmap';
 const loop = new GLib.MainLoop(null, false);
 const conn = Gio.DBus.session;
@@ -52,7 +55,7 @@ const MENU_XML = `
   <signal name="LayoutUpdated"><arg type="u"/><arg type="i"/></signal>
 </interface></node>`;
 
-const state = {status: 'Active', icon: usePixmap ? '' : iconArg, revision: 1, events: []};
+const state = {status: attention ? 'NeedsAttention' : 'Active', icon: usePixmap ? '' : iconArg, revision: 1, events: []};
 
 // Ícone em pixels: um quadrado laranja 22×22 (ARGB, ordem de rede).
 function pixmap() {
@@ -86,7 +89,7 @@ const item = {
         return true;
     },
     get Menu() {
-        return '/MenuBar';
+        return noMenu ? '/' : '/MenuBar';
     },
     Activate() {
         print('Activate');

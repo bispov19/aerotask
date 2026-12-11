@@ -659,6 +659,13 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   (popup.js) e cache de Prateleira/Clima evitam reconstruir no clique. Monitor do Sistema: estilo só se mudou e 1ª leitura
   depois da animação. Medição: `St.Settings.get().slow_down_factor` no Eval (capturas levam ~1 s cada: ler os valores do
   balão em vez de confiar nelas).
+- **Botão "Programas Abertos" (2026-12-11, pedido do usuário; PADRÃO)**: os ícones de TODOS os programas (StatusNotifierItem)
+  ficam num botão só (chave `tray-group-icons`, true; desligada = ícones soltos como antes). `lib/tray/trayItem.js` (`TrayItem`:
+  D-Bus, ícone, estado, menu, cliques; sinais `changed`/`menu-changed`) é o modelo; as visões são `trayButton.js` (botão solto) e
+  `trayOverflow.js` (`TrayRow` = linha ícone + nome, menu do programa em cascata ao lado; `TrayOverflowButton`, papel
+  `aerotask-tray-programs`, some sem programas, seta com ponto = algum programa pede atenção). Extensões (OneShot, Wavebar) NÃO são
+  programas: continuam na barra. Nome da linha: `friendlyName()` limpa ids ("discord_status_icon_1" → "Discord"). Teste:
+  `sni-test.js` com `--no-menu` e `--attention`; `nested-test.sh` conta botões soltos + linhas.
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do

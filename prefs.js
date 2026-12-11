@@ -320,6 +320,10 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
         group.add(conflict);
 
         group.add(this._switch('tray-icons-enabled', _('Show program icons in the bar')));
+        const grouped = this._switch('tray-group-icons', _('Group the icons in one button'),
+            _('The bar shows a single button; click it to see all open programs'));
+        this._settings.bind('tray-icons-enabled', grouped, 'sensitive', Gio.SettingsBindFlags.GET);
+        group.add(grouped);
         const style = this._combo('tray-icon-style', _('Icon style'), [
             ['monochrome', _('Monochrome (like macOS)')],
             ['original', _('Original colors')],
