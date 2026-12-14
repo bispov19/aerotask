@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: AeroTask 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/bispov19/aerotask/issues\n"
-"POT-Creation-Date: 2026-12-09 14:41-0300\n"
+"POT-Creation-Date: 2026-12-11 20:21-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -35,15 +35,15 @@ msgstr ""
 msgid "Computer"
 msgstr ""
 
-#: lib/aboutDialog.js:128 lib/sysmon/monitorButton.js:48 prefs.js:568
+#: lib/aboutDialog.js:128 lib/sysmon/monitorButton.js:51 prefs.js:568
 msgid "Processor"
 msgstr ""
 
-#: lib/aboutDialog.js:129 lib/sysmon/monitorButton.js:49 prefs.js:569
+#: lib/aboutDialog.js:129 lib/sysmon/monitorButton.js:52 prefs.js:569
 msgid "Memory"
 msgstr ""
 
-#: lib/aboutDialog.js:130 lib/sysmon/monitorButton.js:50 prefs.js:570
+#: lib/aboutDialog.js:130 lib/sysmon/monitorButton.js:53 prefs.js:570
 msgid "Graphics"
 msgstr ""
 
@@ -115,19 +115,19 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
-#: lib/fallbackMenus.js:185 prefs.js:908
+#: lib/fallbackMenus.js:185 prefs.js:914
 msgid "File"
 msgstr ""
 
-#: lib/fallbackMenus.js:187 prefs.js:909
+#: lib/fallbackMenus.js:187 prefs.js:915
 msgid "Edit"
 msgstr ""
 
-#: lib/fallbackMenus.js:189 prefs.js:910
+#: lib/fallbackMenus.js:189 prefs.js:916
 msgid "View"
 msgstr ""
 
-#: lib/fallbackMenus.js:191 prefs.js:911
+#: lib/fallbackMenus.js:191 prefs.js:917
 msgid "Window"
 msgstr ""
 
@@ -444,7 +444,7 @@ msgstr ""
 msgid "Battery Charged"
 msgstr ""
 
-#: lib/farol/strings.js:151 prefs.js:736
+#: lib/farol/strings.js:151 prefs.js:742
 msgid "Caps Lock"
 msgstr ""
 
@@ -485,12 +485,12 @@ msgid "Muted"
 msgstr ""
 
 #: lib/farol/strings.js:186 lib/statusBar/batteryButton.js:168
-#: lib/statusBar/batteryButton.js:197 lib/sysmon/monitorButton.js:53
-#: prefs.js:573 prefs.js:744
+#: lib/statusBar/batteryButton.js:197 lib/sysmon/monitorButton.js:56
+#: prefs.js:573 prefs.js:750
 msgid "Battery"
 msgstr ""
 
-#: lib/farol/strings.js:189 lib/sysmon/monitorButton.js:95
+#: lib/farol/strings.js:189 lib/sysmon/monitorButton.js:103
 msgid "Charging"
 msgstr ""
 
@@ -546,7 +546,7 @@ msgstr ""
 msgid "Unpin"
 msgstr ""
 
-#: lib/farol/strings.js:233 prefs.js:974
+#: lib/farol/strings.js:233 prefs.js:980
 msgid "Remove"
 msgstr ""
 
@@ -566,8 +566,7 @@ msgstr ""
 msgid "Drag files onto the clock to keep them at hand"
 msgstr ""
 
-#: lib/farol/strings.js:250 lib/sysmon/monitorButton.js:213
-#: lib/sysmon/monitorButton.js:228
+#: lib/farol/strings.js:250
 msgid "Usage"
 msgstr ""
 
@@ -706,7 +705,7 @@ msgstr ""
 msgid "Keep Screen On"
 msgstr ""
 
-#: lib/menuBar.js:288 lib/menuBar.js:297 prefs.js:912
+#: lib/menuBar.js:288 lib/menuBar.js:297 prefs.js:918
 msgid "Help"
 msgstr ""
 
@@ -811,152 +810,122 @@ msgstr ""
 msgid "Wi-Fi Settings…"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:51 prefs.js:571
+#: lib/sysmon/monitorButton.js:54 prefs.js:571
 msgid "Storage"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:52 prefs.js:572
+#: lib/sysmon/monitorButton.js:55 prefs.js:572
 msgid "Network"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:54 prefs.js:574
-msgid "Sensors"
-msgstr ""
-
-#: lib/sysmon/monitorButton.js:55 prefs.js:575
-msgid "System"
-msgstr ""
-
 #. Translators: a transfer rate, e.g. "1.2 MB/s".
-#: lib/sysmon/monitorButton.js:71
+#: lib/sysmon/monitorButton.js:79
 #, javascript-format
 msgid "%s/s"
 msgstr ""
 
 #. Translators: an uptime, e.g. "3 d 4 h".
-#: lib/sysmon/monitorButton.js:85
+#: lib/sysmon/monitorButton.js:93
 #, javascript-format
 msgid "%d d %d h"
 msgstr ""
 
 #. Translators: an uptime, e.g. "5 h 12 min".
-#: lib/sysmon/monitorButton.js:88
+#: lib/sysmon/monitorButton.js:96
 #, javascript-format
 msgid "%d h %d min"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:89
+#: lib/sysmon/monitorButton.js:97
 #, javascript-format
 msgid "%d min"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:96
+#: lib/sysmon/monitorButton.js:104
 msgid "On battery"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:97
+#: lib/sysmon/monitorButton.js:105
 msgid "Fully charged"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:98
+#: lib/sysmon/monitorButton.js:106
 msgid "Not charging"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:99
+#: lib/sysmon/monitorButton.js:107
 msgid "Unknown"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:129 lib/systemMenu.js:96 prefs.js:549
+#: lib/sysmon/monitorButton.js:137 lib/systemMenu.js:96 prefs.js:549
 msgid "System Monitor"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:215 lib/sysmon/monitorButton.js:230
+#: lib/sysmon/monitorButton.js:271 lib/sysmon/monitorButton.js:281
 msgid "Frequency"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:217 lib/sysmon/monitorButton.js:232
-msgid "Temperature"
-msgstr ""
-
-#: lib/sysmon/monitorButton.js:220
-msgid "RAM"
-msgstr ""
-
-#: lib/sysmon/monitorButton.js:221
+#: lib/sysmon/monitorButton.js:274
 msgid "Swap"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:237
+#: lib/sysmon/monitorButton.js:293
 msgid "Used"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:238
-msgid "Free"
-msgstr ""
-
-#: lib/sysmon/monitorButton.js:240
+#: lib/sysmon/monitorButton.js:295
 msgid "Read"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:241
+#: lib/sysmon/monitorButton.js:296
 msgid "Write"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:246
-msgid "Download"
-msgstr ""
-
-#: lib/sysmon/monitorButton.js:247
-msgid "Upload"
-msgstr ""
-
-#: lib/sysmon/monitorButton.js:249
+#: lib/sysmon/monitorButton.js:300
 msgid "Local IP"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:255
-msgid "Level"
-msgstr ""
-
-#: lib/sysmon/monitorButton.js:256
-msgid "State"
-msgstr ""
-
-#: lib/sysmon/monitorButton.js:257
+#: lib/sysmon/monitorButton.js:305
 msgid "Power draw"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:258
+#: lib/sysmon/monitorButton.js:306
 msgid "Health"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:259
+#: lib/sysmon/monitorButton.js:307
 msgid "Charge cycles"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:270
-msgid "Uptime"
-msgstr ""
-
-#: lib/sysmon/monitorButton.js:271
+#: lib/sysmon/monitorButton.js:312
 msgid "Load (1, 5, 15 min)"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:391
+#: lib/sysmon/monitorButton.js:313
+msgid "Uptime"
+msgstr ""
+
+#: lib/sysmon/monitorButton.js:473
 msgid "Off"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:411
+#. Translators: free disk space, e.g. "474.6 GB free".
+#: lib/sysmon/monitorButton.js:487
+#, javascript-format
+msgid "%s free"
+msgstr ""
+
+#: lib/sysmon/monitorButton.js:494
 msgid "Not connected"
 msgstr ""
 
 #. Translators: fan speed, rotations per minute.
-#: lib/sysmon/monitorButton.js:425
+#: lib/sysmon/monitorButton.js:509
 #, javascript-format
 msgid "%d RPM"
 msgstr ""
 
-#: lib/systemMenu.js:57 prefs.js:917
+#: lib/systemMenu.js:57 prefs.js:923
 msgid "System Menu"
 msgstr ""
 
@@ -968,15 +937,15 @@ msgstr ""
 msgid "System Settings…"
 msgstr ""
 
-#: lib/systemMenu.js:86 prefs.js:918
+#: lib/systemMenu.js:86 prefs.js:924
 msgid "Software Center…"
 msgstr ""
 
-#: lib/systemMenu.js:101 prefs.js:919
+#: lib/systemMenu.js:101 prefs.js:925
 msgid "Recent Items"
 msgstr ""
 
-#: lib/systemMenu.js:107 prefs.js:920
+#: lib/systemMenu.js:107 prefs.js:926
 msgid "Force Quit…"
 msgstr ""
 
@@ -1073,7 +1042,7 @@ msgstr ""
 msgid "General"
 msgstr ""
 
-#: prefs.js:197 prefs.js:796
+#: prefs.js:197 prefs.js:802
 msgid "Menu Bar"
 msgstr ""
 
@@ -1303,7 +1272,7 @@ msgstr ""
 msgid "The bar shows a single button; click it to see all open programs"
 msgstr ""
 
-#: prefs.js:327 prefs.js:790
+#: prefs.js:327 prefs.js:796
 msgid "Icon style"
 msgstr ""
 
@@ -1509,7 +1478,7 @@ msgstr ""
 msgid "Focus length"
 msgstr ""
 
-#: prefs.js:495 prefs.js:496 prefs.js:770
+#: prefs.js:495 prefs.js:496 prefs.js:776
 msgid "In minutes"
 msgstr ""
 
@@ -1536,8 +1505,8 @@ msgstr ""
 #: prefs.js:550
 msgid ""
 "An icon in the bar with processor, memory, graphics, storage, network, "
-"battery, sensors and system details. It only reads anything while its menu "
-"is open"
+"battery, sensors and system details. Click a line in its menu to see more. "
+"It only reads anything while the menu is open"
 msgstr ""
 
 #: prefs.js:552
@@ -1568,297 +1537,313 @@ msgstr ""
 msgid "Sections your hardware does not provide are hidden anyway"
 msgstr ""
 
-#: prefs.js:611
+#: prefs.js:574
+msgid "Sensors"
+msgstr ""
+
+#: prefs.js:575
+msgid "System"
+msgstr ""
+
+#: prefs.js:579
+msgid "In the processor details when the card does not report its usage"
+msgstr ""
+
+#: prefs.js:580 prefs.js:581
+msgid "In the processor details"
+msgstr ""
+
+#: prefs.js:617
 msgid "Search for a city…"
 msgstr ""
 
-#: prefs.js:618 prefs.js:658
+#: prefs.js:624 prefs.js:664
 msgid "Type at least two letters"
 msgstr ""
 
-#: prefs.js:642
+#: prefs.js:648
 msgid "Choose a City"
 msgstr ""
 
-#: prefs.js:658
+#: prefs.js:664
 msgid "No city found"
 msgstr ""
 
-#: prefs.js:718
+#: prefs.js:724
 msgid "Alerts"
 msgstr ""
 
-#: prefs.js:730
+#: prefs.js:736
 msgid "Center of the Screen"
 msgstr ""
 
-#: prefs.js:731
+#: prefs.js:737
 msgid ""
 "A macOS-style HUD in place of GNOME’s pop-up. Volume and brightness show for "
 "any change (keys, the Quick Settings controls, apps…)"
 msgstr ""
 
-#: prefs.js:733
+#: prefs.js:739
 msgid "Volume"
 msgstr ""
 
-#: prefs.js:734
+#: prefs.js:740
 msgid "Brightness"
 msgstr ""
 
-#: prefs.js:735
+#: prefs.js:741
 msgid "Screen and keyboard backlight"
 msgstr ""
 
-#: prefs.js:737
+#: prefs.js:743
 msgid "Quick Settings Buttons"
 msgstr ""
 
-#: prefs.js:738
+#: prefs.js:744
 msgid "Wi-Fi, Bluetooth, Power Mode, Night Light, Keep Screen On…"
 msgstr ""
 
-#: prefs.js:739
+#: prefs.js:745
 msgid "Show the percentage"
 msgstr ""
 
-#: prefs.js:740
+#: prefs.js:746
 msgid "“65%” below the volume and brightness bar"
 msgstr ""
 
-#: prefs.js:745
+#: prefs.js:751
 msgid "MacBook-style battery icon"
 msgstr ""
 
-#: prefs.js:746
+#: prefs.js:752
 msgid "Replaces the GNOME battery icon in the top bar"
 msgstr ""
 
-#: prefs.js:747
+#: prefs.js:753
 msgid "Show the battery percentage"
 msgstr ""
 
-#: prefs.js:748
+#: prefs.js:754
 msgid "Inside the battery icon"
 msgstr ""
 
-#: prefs.js:753
+#: prefs.js:759
 msgid "Battery Alerts"
 msgstr ""
 
-#: prefs.js:754
+#: prefs.js:760
 msgid "Low battery"
 msgstr ""
 
-#: prefs.js:755
+#: prefs.js:761
 msgid "Once at 20% and once at 10%; the 10% alert shows even in Do Not Disturb"
 msgstr ""
 
-#: prefs.js:756
+#: prefs.js:762
 msgid "Battery charged"
 msgstr ""
 
-#: prefs.js:760
+#: prefs.js:766
 msgid "Other Alerts"
 msgstr ""
 
-#: prefs.js:761
+#: prefs.js:767
 msgid ""
 "Only important alerts: they wait for full screen to end and are held back in "
 "Do Not Disturb"
 msgstr ""
 
-#: prefs.js:763
+#: prefs.js:769
 msgid "Bluetooth devices"
 msgstr ""
 
-#: prefs.js:764
+#: prefs.js:770
 msgid "When a device connects or disconnects"
 msgstr ""
 
-#: prefs.js:765
+#: prefs.js:771
 msgid "No internet connection"
 msgstr ""
 
-#: prefs.js:766
+#: prefs.js:772
 msgid "After 5 seconds offline, and again when it comes back"
 msgstr ""
 
-#: prefs.js:767
+#: prefs.js:773
 msgid "Calendar events"
 msgstr ""
 
-#: prefs.js:768
+#: prefs.js:774
 msgid "With a “Join” button for Meet, Zoom, Teams and Webex"
 msgstr ""
 
-#: prefs.js:769
+#: prefs.js:775
 msgid "Remind me before the event"
 msgstr ""
 
-#: prefs.js:779
+#: prefs.js:785
 msgid "Appearance"
 msgstr ""
 
-#: prefs.js:785
+#: prefs.js:791
 msgid "System Icon"
 msgstr ""
 
-#: prefs.js:786
+#: prefs.js:792
 msgid "The logo shown in place of the Apple menu"
 msgstr ""
 
-#: prefs.js:789
+#: prefs.js:795
 msgid "Icon size"
 msgstr ""
 
-#: prefs.js:789 prefs.js:808
+#: prefs.js:795 prefs.js:814
 msgid "In pixels"
 msgstr ""
 
-#: prefs.js:791
+#: prefs.js:797
 msgid "Symbolic (follows the theme color)"
 msgstr ""
 
-#: prefs.js:792
+#: prefs.js:798
 msgid "Color"
 msgstr ""
 
-#: prefs.js:797
+#: prefs.js:803
 msgid "App name in bold"
 msgstr ""
 
-#: prefs.js:798
+#: prefs.js:804
 msgid "Title spacing"
 msgstr ""
 
-#: prefs.js:799
+#: prefs.js:805
 msgid "Space on each side of a menu title, in pixels"
 msgstr ""
 
-#: prefs.js:802
+#: prefs.js:808
 msgid "Drop-down Menus"
 msgstr ""
 
-#: prefs.js:803
+#: prefs.js:809
 msgid "Shortcut style"
 msgstr ""
 
-#: prefs.js:804
+#: prefs.js:810
 msgid "Text (Ctrl+C)"
 msgstr ""
 
-#: prefs.js:805
+#: prefs.js:811
 msgid "Mac symbols (⌃C)"
 msgstr ""
 
-#: prefs.js:807
+#: prefs.js:813
 msgid "Opacity"
 msgstr ""
 
-#: prefs.js:807
+#: prefs.js:813
 msgid "In percent"
 msgstr ""
 
-#: prefs.js:808
+#: prefs.js:814
 msgid "Corner radius"
 msgstr ""
 
-#: prefs.js:858
+#: prefs.js:864
 msgid "Automatic"
 msgstr ""
 
-#: prefs.js:861
+#: prefs.js:867
 msgid "Custom…"
 msgstr ""
 
-#: prefs.js:878
+#: prefs.js:884
 msgid "Images (SVG, PNG)"
 msgstr ""
 
-#: prefs.js:884
+#: prefs.js:890
 msgid "Choose an Icon"
 msgstr ""
 
-#: prefs.js:900
+#: prefs.js:906
 msgid "Menus"
 msgstr ""
 
-#: prefs.js:905
+#: prefs.js:911
 msgid "Standard Menus"
 msgstr ""
 
-#: prefs.js:906
+#: prefs.js:912
 msgid "Used when the app does not export menus of its own"
 msgstr ""
 
-#: prefs.js:913
+#: prefs.js:919
 msgid "Search field in the Help menu"
 msgstr ""
 
-#: prefs.js:914
+#: prefs.js:920
 msgid "Searches every menu item of the current app"
 msgstr ""
 
-#: prefs.js:921
+#: prefs.js:927
 msgid "Suspend, Restart and Shut Down"
 msgstr ""
 
-#: prefs.js:928
+#: prefs.js:934
 msgid "Compatibility"
 msgstr ""
 
-#: prefs.js:932
+#: prefs.js:938
 msgid "Apps That Use DBusMenu"
 msgstr ""
 
-#: prefs.js:933
+#: prefs.js:939
 msgid "Read menus from Qt, Electron and similar apps"
 msgstr ""
 
-#: prefs.js:934
+#: prefs.js:940
 msgid ""
 "Provides the com.canonical.AppMenu.Registrar service. Works with apps "
 "running through XWayland; apps that were already open need to be restarted."
 msgstr ""
 
-#: prefs.js:939
+#: prefs.js:945
 msgid "Troubleshooting"
 msgstr ""
 
-#: prefs.js:940
+#: prefs.js:946
 msgid "Debug mode"
 msgstr ""
 
-#: prefs.js:941
+#: prefs.js:947
 msgid "Writes details to the system journal (journalctl)"
 msgstr ""
 
-#: prefs.js:949
+#: prefs.js:955
 msgid "Ignored Apps"
 msgstr ""
 
-#: prefs.js:950
+#: prefs.js:956
 msgid ""
 "These apps always use the standard menus. Use the app ID (e.g. "
 "org.gnome.TextEditor) or the window class (WM_CLASS)."
 msgstr ""
 
-#: prefs.js:954
+#: prefs.js:960
 msgid "Add app"
 msgstr ""
 
-#: prefs.js:1003
+#: prefs.js:1009
 msgid ""
 "A glassy top bar for GNOME with global app menus, a clock panel, a tile-"
 "style control center and a clean tray."
 msgstr ""
 
-#: prefs.js:1011
+#: prefs.js:1017
 msgid "Web Developer · Author and maintainer"
 msgstr ""
 
-#: prefs.js:1012
+#: prefs.js:1018
 msgid ""
 "Global menu bar with the app’s own menus · Menu search in Help · System menu "
 "· Clock panel with calendar, weather, notifications, Shelf, focus timer and "
@@ -1866,7 +1851,7 @@ msgid ""
 "On-screen HUD · Monochrome tray icons · Floating glass bar"
 msgstr ""
 
-#: prefs.js:1013
+#: prefs.js:1019
 msgid "AeroTask is an independent, open-source project."
 msgstr ""
 

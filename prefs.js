@@ -547,7 +547,7 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
     _systemMonitorGroup() {
         const group = new Adw.PreferencesGroup({
             title: _('System Monitor'),
-            description: _('An icon in the bar with processor, memory, graphics, storage, network, battery, sensors and system details. It only reads anything while its menu is open'),
+            description: _('An icon in the bar with processor, memory, graphics, storage, network, battery, sensors and system details. Click a line in its menu to see more. It only reads anything while the menu is open'),
         });
         const enabled = this._switch('sysmon-enabled', _('Show the System Monitor'),
             _('Also in the menu of the logo in the bar'));
@@ -574,8 +574,14 @@ export default class AeroTaskPreferences extends ExtensionPreferences {
             ['sensors', _('Sensors')],
             ['system', _('System')],
         ];
+        // Estas não têm linha própria no pop-up compacto.
+        const inDetails = {
+            gpu: _('In the processor details when the card does not report its usage'),
+            sensors: _('In the processor details'),
+            system: _('In the processor details'),
+        };
         for (const [id, title] of names) {
-            const row = new Adw.SwitchRow({title});
+            const row = new Adw.SwitchRow({title, subtitle: inDetails[id] ?? ''});
             const sync = () => {
                 row.active = this._settings.get_strv('sysmon-sections').includes(id);
             };

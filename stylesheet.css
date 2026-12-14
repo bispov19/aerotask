@@ -1466,27 +1466,54 @@
 }
 
 .aerotask-sysmon {
-    width: 300px;
-    spacing: 14px;
-    padding: 4px 10px 4px 6px;
+    width: 290px;
+    spacing: 2px;
 }
 
-.aerotask-sysmon-section {
-    spacing: 4px;
+/* A linha inteira é o botão que abre os detalhes. */
+.aerotask-sysmon-header {
+    padding: 5px 8px 7px 8px;
+    border-radius: 8px;
+    color: inherit;
 }
 
-.aerotask-sysmon-title {
-    font-size: 0.78em;
-    font-weight: bold;
-    color: rgba(150, 150, 150, 1);
-    padding-bottom: 2px;
+.aerotask-sysmon-header:hover,
+.aerotask-sysmon-header:focus {
+    background-color: rgba(128, 128, 128, 0.2);
+}
+
+.aerotask-sysmon-header-content {
+    spacing: 5px;
 }
 
 .aerotask-sysmon-row {
-    spacing: 12px;
+    spacing: 8px;
+}
+
+.aerotask-sysmon-note {
+    font-size: 0.85em;
+    font-feature-settings: "tnum";
+    color: rgba(150, 150, 150, 1);
 }
 
 .aerotask-sysmon-value {
+    font-weight: bold;
+    font-feature-settings: "tnum";
+    text-align: right;
+}
+
+.aerotask-sysmon-arrow {
+    icon-size: 12px;
+    color: rgba(150, 150, 150, 1);
+}
+
+.aerotask-sysmon-details {
+    font-size: 0.9em;
+    spacing: 3px;
+    padding: 2px 28px 8px 18px;
+}
+
+.aerotask-sysmon-detail-value {
     font-feature-settings: "tnum";
     text-align: right;
 }
@@ -1495,7 +1522,6 @@
     height: 4px;
     border-radius: 99px;
     background-color: rgba(128, 128, 128, 0.22);
-    margin-bottom: 4px;
 }
 
 .aerotask-sysmon-fill {
@@ -1504,7 +1530,8 @@
 }
 
 /* Sobre o vidro do Aero Blur: o mesmo contraste dos outros pop-ups. */
-.aero-blur-glass .aerotask-sysmon-title {
+.aero-blur-glass .aerotask-sysmon-note,
+.aero-blur-glass .aerotask-sysmon-arrow {
     color: rgba(255, 255, 255, 0.62);
 }
 

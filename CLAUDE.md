@@ -666,6 +666,10 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   `aerotask-tray-programs`, some sem programas, seta com ponto = algum programa pede atenção). Extensões (OneShot, Wavebar) NÃO são
   programas: continuam na barra. Nome da linha: `friendlyName()` limpa ids ("discord_status_icon_1" → "Discord"). Teste:
   `sni-test.js` com `--no-menu` e `--attention`; `nested-test.sh` conta botões soltos + linhas.
+- **Monitor do Sistema COMPACTO (2026-12-14, pedido do usuário)**: uma linha por item (`_addBlock`: nome, complemento, valor, seta
+  e barrinha) — Processador, Memória, Armazenamento, Rede, Bateria; o resto são DETALHES (`_addDetail`) que abrem no clique, um item
+  por vez; o pop-up sempre abre compacto (290 px de lista; 219 px de altura aqui). GPU sem % de uso, sensores e sistema não têm linha
+  própria: ficam nos detalhes do processador e só são lidos com eles abertos (`_sectionsToRead`). GPU com uso (ex.: AMD) ganha linha.
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do
