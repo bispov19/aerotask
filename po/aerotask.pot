@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: AeroTask 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/bispov19/aerotask/issues\n"
-"POT-Creation-Date: 2026-12-11 20:21-0300\n"
+"POT-Creation-Date: 2026-12-14 10:32-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -95,11 +95,11 @@ msgstr ""
 msgid "Show All"
 msgstr ""
 
-#: lib/controlCenter/controlCenter.js:119
+#: lib/controlCenter/controlCenter.js:145
 msgid "Display"
 msgstr ""
 
-#: lib/controlCenter/controlCenter.js:120
+#: lib/controlCenter/controlCenter.js:146
 msgid "Sound"
 msgstr ""
 
@@ -905,22 +905,22 @@ msgstr ""
 msgid "Uptime"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:473
+#: lib/sysmon/monitorButton.js:474
 msgid "Off"
 msgstr ""
 
 #. Translators: free disk space, e.g. "474.6 GB free".
-#: lib/sysmon/monitorButton.js:487
+#: lib/sysmon/monitorButton.js:488
 #, javascript-format
 msgid "%s free"
 msgstr ""
 
-#: lib/sysmon/monitorButton.js:494
+#: lib/sysmon/monitorButton.js:495
 msgid "Not connected"
 msgstr ""
 
 #. Translators: fan speed, rotations per minute.
-#: lib/sysmon/monitorButton.js:509
+#: lib/sysmon/monitorButton.js:510
 #, javascript-format
 msgid "%d RPM"
 msgstr ""

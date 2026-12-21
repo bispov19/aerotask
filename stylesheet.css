@@ -1201,6 +1201,32 @@
     padding: 2px 6px 4px;
 }
 
+/* Seta no título do bloco Som: a mesma das linhas Wi-Fi e Bluetooth. */
+.aerotask-control-center .aerotask-cc-block-arrow {
+    padding: 4px;
+    border-radius: 99px;
+    color: inherit;
+}
+
+.aerotask-control-center .aerotask-cc-block-arrow:hover,
+.aerotask-control-center .aerotask-cc-block-arrow:focus {
+    background-color: rgba(128, 128, 128, 0.2);
+}
+
+.aerotask-control-center .aerotask-cc-block-arrow StIcon {
+    icon-size: 16px;
+}
+
+/* Bloco do sistema: botões redondos do tamanho dos ícones dos botões
+ * (16 px + 8 px de folga = 32 px). O fundo vai em linha, pelo JS. */
+.aerotask-control-center .aerotask-cc-system-button StIcon {
+    icon-size: 16px;
+}
+
+.aerotask-control-center .aerotask-cc-system .quick-toggle-subtitle {
+    color: rgba(150, 150, 150, 1);
+}
+
 /* Botões: o FUNDO (telha, linha da conectividade, seta, separador) vai em
  * estilo em linha, pelo JS (lib/controlCenter/controlCenter.js): cada tema
  * pinta o botão ligado com seletores fortes e só o estilo em linha vence

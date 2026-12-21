@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: AeroTask 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/bispov19/aerotask/issues\n"
-"POT-Creation-Date: 2026-12-11 20:21-0300\n"
+"POT-Creation-Date: 2026-12-14 10:32-0300\n"
 "PO-Revision-Date: 2026-11-10 15:56-0300\n"
 "Last-Translator: Vinicius Bispo\n"
 "Language-Team: none\n"
@@ -95,11 +95,11 @@ msgstr "Ocultar Outros"
 msgid "Show All"
 msgstr "Mostrar Tudo"
 
-#: lib/controlCenter/controlCenter.js:119
+#: lib/controlCenter/controlCenter.js:145
 msgid "Display"
 msgstr "Tela"
 
-#: lib/controlCenter/controlCenter.js:120
+#: lib/controlCenter/controlCenter.js:146
 msgid "Sound"
 msgstr "Som"
 
@@ -907,22 +907,22 @@ msgstr "Carga (1, 5, 15 min)"
 msgid "Uptime"
 msgstr "Tempo ligado"
 
-#: lib/sysmon/monitorButton.js:473
+#: lib/sysmon/monitorButton.js:474
 msgid "Off"
 msgstr "Desligada"
 
 #. Translators: free disk space, e.g. "474.6 GB free".
-#: lib/sysmon/monitorButton.js:487
+#: lib/sysmon/monitorButton.js:488
 #, javascript-format
 msgid "%s free"
 msgstr "%s livres"
 
-#: lib/sysmon/monitorButton.js:494
+#: lib/sysmon/monitorButton.js:495
 msgid "Not connected"
 msgstr "Sem conexão"
 
 #. Translators: fan speed, rotations per minute.
-#: lib/sysmon/monitorButton.js:509
+#: lib/sysmon/monitorButton.js:510
 #, javascript-format
 msgid "%d RPM"
 msgstr "%d RPM"
@@ -1546,8 +1546,8 @@ msgid ""
 "It only reads anything while the menu is open"
 msgstr ""
 "Um ícone na barra com detalhes do processador, memória, placa de vídeo, "
-"armazenamento, rede, bateria, sensores e sistema. Clique em uma linha do menu "
-"para ver mais. Ele só lê algo enquanto o menu está aberto"
+"armazenamento, rede, bateria, sensores e sistema. Clique em uma linha do "
+"menu para ver mais. Ele só lê algo enquanto o menu está aberto"
 
 #: prefs.js:552
 msgid "Show the System Monitor"

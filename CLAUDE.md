@@ -670,6 +670,11 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   e barrinha) — Processador, Memória, Armazenamento, Rede, Bateria; o resto são DETALHES (`_addDetail`) que abrem no clique, um item
   por vez; o pop-up sempre abre compacto (290 px de lista; 219 px de altura aqui). GPU sem % de uso, sensores e sistema não têm linha
   própria: ficam nos detalhes do processador e só são lidos com eles abertos (`_sectionsToRead`). GPU com uso (ex.: AMD) ganha linha.
+- **Centro de controle: Som e linha do sistema (2026-12-21, pedido do usuário)**: a seta da 1ª barra do Som (`_menuButton` do
+  QuickSlider, ligado a `menu-enabled`) fica ESCONDIDA e uma seta nossa no título do bloco ("Som ›", `title(…, withArrow)`) faz
+  `item.menu.open()` → a barra do Som tem a largura da barra da Tela. Barra do microfone: seta do GNOME sem o círculo do tema. A
+  linha do sistema (`SystemItem`, tem `powerToggle`) vira bloco (`_decorateSystem`, estilo em linha): fundo e raio 18 dos blocos,
+  bateria como botão (ícone no círculo), captura/configurações/bloquear/desligar em círculos de 32 px.
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do
