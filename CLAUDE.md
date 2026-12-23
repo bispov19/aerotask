@@ -675,6 +675,11 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   `item.menu.open()` → a barra do Som tem a largura da barra da Tela. Barra do microfone: seta do GNOME sem o círculo do tema. A
   linha do sistema (`SystemItem`, tem `powerToggle`) vira bloco (`_decorateSystem`, estilo em linha): fundo e raio 18 dos blocos,
   bateria como botão (ícone no círculo), captura/configurações/bloquear/desligar em círculos de 32 px.
+- **Destaque dos botões da barra (2026-12-23, pedido do usuário)**: o tema padrão desenha o hover/menu aberto como PÍLULA (borda
+  transparente 3 px + `border-radius: 999px`; a cor é `box-shadow: inset`, pintada DENTRO da borda). Regra única
+  `#panel.aerotask-panel-fg .panel-button` (vale para botões de outras extensões): bordas de cima/baixo 5 px (retângulo de 22 px
+  numa barra de 32; largura e altura dos botões não mudam) e raio 6 px. **St só aceita UM valor em `border-width`** (com "5px 3px"
+  a regra é ignorada): usar `border-top-width` etc.
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do

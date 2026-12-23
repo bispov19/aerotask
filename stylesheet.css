@@ -1331,6 +1331,32 @@
     color: rgba(150, 150, 150, 0.6);
 }
 
+/* ==================== Destaque dos botões da barra ====================
+ * O tema padrão do GNOME desenha o destaque (mouse em cima, menu aberto)
+ * como uma PÍLULA: borda transparente de 3 px e cantos de 999 px, ou seja,
+ * quase a altura toda da barra e as pontas redondas. No macOS o destaque é
+ * um retângulo baixo de cantos levemente arredondados.
+ *
+ * Como o destaque é uma sombra "inset" pintada DENTRO da borda, basta:
+ *   - borda de cima e de baixo maior (5 px): o retângulo fica mais baixo
+ *     (22 px numa barra de 32) sem mudar a altura da barra nem a largura
+ *     dos botões — a borda lateral continua 3 px, então nada anda de lugar;
+ *   - cantos de 6 px.
+ *
+ * Vale para TODOS os botões da barra, inclusive de outras extensões
+ * (#panel.aerotask-panel-fg só existe com o AeroTask ativo, em todos os
+ * estilos de barra). 1 id + 2 classes vence o "#panel .panel-button" do tema;
+ * as regras do tema para :hover/:checked só trocam a cor da sombra, e a
+ * forma continua a desta regra. */
+#panel.aerotask-panel-fg .panel-button {
+    /* Uma propriedade por lado: o St só aceita UM valor em "border-width". */
+    border-top-width: 5px;
+    border-bottom-width: 5px;
+    border-left-width: 3px;
+    border-right-width: 3px;
+    border-radius: 6px;
+}
+
 /* ======================= Estilo da barra (panelLook.js) =======================
  * Sombras próprias de cada estilo. A COR do texto fica no bloco de baixo. */
 
