@@ -272,7 +272,8 @@
 
 /* Mesmo peso dos títulos "Arquivo", "Editar"… (o tema põe negrito nos
  * botões do painel; no macOS o relógio tem peso normal). */
-#panel .panel-button.aerotask-farol-clock {
+#panel .panel-button.aerotask-farol-clock,
+#panel.aerotask-panel-fg .panel-button.aerotask-farol-clock {
     -natural-hpadding: 10px;
     -minimum-hpadding: 6px;
     font-weight: normal;
@@ -1355,6 +1356,31 @@
     border-left-width: 3px;
     border-right-width: 3px;
     border-radius: 6px;
+}
+
+/* ==================== Tamanho padrão dos ícones da barra ====================
+ * Todo ícone da barra (do GNOME, nosso ou de outra extensão, inclusive os que
+ * aparecerem depois) ocupa o MESMO espaço: 16 px de ícone + 4 px de cada lado
+ * + 2 px de folga do botão + 3 px de borda = 28 px de largura, e o destaque
+ * do mouse vira um quadrado de 22 × 22 px colado no ícone.
+ *
+ * O tema padrão dá 12 px de folga a cada botão e mais 6 px de padding a cada
+ * ícone sozinho: um ícone de outra extensão chegava a 60 px de largura.
+ * ".system-status-icon" é a classe que o GNOME e as extensões usam para os
+ * ícones da barra.
+ *
+ * Os títulos dos menus (Arquivo, Editar…) e o relógio têm folga própria: os
+ * títulos em estilo em linha (preferência "Espaçamento") e o relógio numa
+ * regra mais específica, mais abaixo. */
+#panel.aerotask-panel-fg .panel-button {
+    -natural-hpadding: 2px;
+    -minimum-hpadding: 2px;
+}
+
+#panel.aerotask-panel-fg .panel-button .system-status-icon {
+    icon-size: 16px;
+    padding: 0;
+    margin: 0 4px;
 }
 
 /* ======================= Estilo da barra (panelLook.js) =======================
