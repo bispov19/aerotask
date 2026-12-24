@@ -1344,7 +1344,8 @@
  *     dos botões — a borda lateral continua 3 px, então nada anda de lugar;
  *   - cantos de 8 px (retângulo de cantos bem arredondados);
  *   - botão de UM ícone (destaque quadrado de 22 × 22): CÍRCULO, que acompanha
- *     o desenho do ícone. Quem decide é lib/panelHighlight.js (o CSS não sabe a
+ *     o desenho do ícone; botão que desenha uma pílula própria (Wavebar): a
+ *     mesma pílula, no mesmo lugar. Quem decide é lib/panelHighlight.js (o CSS não sabe a
  *     largura do botão): ele põe a classe aerotask-panel-button-round. O St
  *     limita o raio à metade do lado, então 11 px num quadrado de 22 = círculo.
  *
@@ -1389,6 +1390,13 @@
     icon-size: 16px;
     padding: 0;
     margin: 0 4px;
+}
+
+/* Botão que já desenha uma pílula/círculo próprio (ex.: a pílula da Wavebar):
+ * destaque em pílula. lib/panelHighlight.js põe a classe e as bordas em linha
+ * que deixam o destaque exatamente sobre a forma do ícone. */
+#panel.aerotask-panel-fg .panel-button.aerotask-panel-button-pill {
+    border-radius: 999px;
 }
 
 /* ======================= Estilo da barra (panelLook.js) =======================

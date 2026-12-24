@@ -690,6 +690,11 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
   depois de `notify::allocation`/`mapped`/`style-changed` e, se ela é quadrada (±2 px), põe `aerotask-panel-button-round`
   (CSS `border-radius: 999px` → círculo; o St limita o raio à metade do lado). Os mais largos: raio 8 px. Medido: 1 ícone (28 px) e
   "en" (30 px) redondos; bateria, compartilhamento de tela, menus e relógio com retângulo.
+  **Forma própria (Wavebar)**: filho visível (até 3 níveis, altura ≥ 14 px) com fundo (`get_background_color().alpha > 0`) e
+  raio ≥ metade do lado menor → `aerotask-panel-button-pill` + bordas EM LINHA = distância da forma a cada lado do botão
+  (destaque exatamente sobre a pílula; Wavebar: 5/5/5/5 → 31×22). Funciona porque o `PanelMenu.ButtonBox` posiciona o filho só
+  pela `-natural-hpadding` e IGNORA a borda (borda não move nada). Só a nossa parte do `style` é trocada/tirada; a forma é vigiada
+  (`notify::allocation`). Pílula da Wavebar: botão → pilha (BinLayout) → `.wavebar-music-panel-pill` (22 px, margem 3 com anel).
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do
