@@ -42,6 +42,7 @@ import {StatusNotifierWatcher} from './lib/tray/watcher.js';
 import {OsdHud} from './lib/osdHud.js';
 import {PanelPopupMotion} from './lib/popupMotion.js';
 import {IndicatorSpacing} from './lib/indicatorSpacing.js';
+import {PanelHighlight} from './lib/panelHighlight.js';
 import {KeepAwake, KeepAwakeIndicator} from './lib/keepAwake.js';
 import {StatusBar} from './lib/statusBar/statusBar.js';
 import {QuickSettingsHud} from './lib/quickSettingsHud.js';
@@ -256,6 +257,9 @@ export default class AeroTaskExtension extends Extension {
         // Mesmo espaço entre todos os ícones das Configurações Rápidas na barra
         // (esconde ícones vazios de outras extensões, que viravam "buracos").
         this._indicatorSpacing = new IndicatorSpacing();
+        // Destaque redondo nos botões de um ícone e retângulo arredondado nos
+        // mais largos (lib/panelHighlight.js).
+        this._panelHighlight = new PanelHighlight();
         // Wi-Fi e Bluetooth com pop-ups próprios, botão do centro de controle
         // e volume fora da barra, como no macOS. Criado antes do relógio:
         // os botões ficam entre o menu de status e o relógio.
@@ -326,6 +330,8 @@ export default class AeroTaskExtension extends Extension {
         this._quickSettingsHud = null;
         this._statusBar?.destroy();
         this._statusBar = null;
+        this._panelHighlight?.destroy();
+        this._panelHighlight = null;
         this._indicatorSpacing?.destroy();
         this._indicatorSpacing = null;
         this._keepAwakeIndicator?.destroy();

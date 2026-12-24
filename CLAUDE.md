@@ -678,13 +678,18 @@ Ambiente conferido em 2026-11-10: Fedora 45, GNOME Shell 51.1, Mutter 51.1, GJS 
 - **Destaque dos botões da barra (2026-12-23, pedido do usuário)**: o tema padrão desenha o hover/menu aberto como PÍLULA (borda
   transparente 3 px + `border-radius: 999px`; a cor é `box-shadow: inset`, pintada DENTRO da borda). Regra única
   `#panel.aerotask-panel-fg .panel-button` (vale para botões de outras extensões): bordas de cima/baixo 5 px (retângulo de 22 px
-  numa barra de 32; largura e altura dos botões não mudam) e raio 6 px. **St só aceita UM valor em `border-width`** (com "5px 3px"
+  numa barra de 32; largura e altura dos botões não mudam) e raio 6 px (8 px desde 2026-12-24). **St só aceita UM valor em `border-width`** (com "5px 3px"
   a regra é ignorada): usar `border-top-width` etc.
 - **Tamanho padrão dos ícones da barra (2026-12-23, pedido do usuário)**: `#panel.aerotask-panel-fg .panel-button` com
   `-natural/-minimum-hpadding: 2px` e `.system-status-icon` com `icon-size: 16px; padding: 0; margin: 0 4px` → TODO botão de um
   ícone (GNOME, nosso ou de outra extensão) mede 28 px e o destaque é um quadrado de 22 × 22. Antes: Miragem 60 px, OneShot 40,
   "en" 50. Títulos dos menus têm hpadding EM LINHA (preferência "Espaçamento") e o relógio ganhou seletor com
   `.aerotask-panel-fg` (senão a regra geral venceria por vir depois). Medir: script que percorre `_leftBox/_centerBox/_rightBox`.
+- **Forma do destaque (2026-12-24, pedido do usuário)**: `lib/panelHighlight.js` (`PanelHighlight`) vigia todo `.panel-button` das
+  3 caixas da barra (até 4 níveis; `child-added`), mede a área do destaque (alocação − bordas do tema) num later BEFORE_REDRAW
+  depois de `notify::allocation`/`mapped`/`style-changed` e, se ela é quadrada (±2 px), põe `aerotask-panel-button-round`
+  (CSS `border-radius: 999px` → círculo; o St limita o raio à metade do lado). Os mais largos: raio 8 px. Medido: 1 ícone (28 px) e
+  "en" (30 px) redondos; bateria, compartilhamento de tela, menus e relógio com retângulo.
 - Maximizar uma janela NO MEIO da animação de abertura dela pode deixá-la com opacidade 0
   (visto no app de preferências na sessão aninhada) — esperar a janela assentar nos testes.
 - **ShaderEffect + desfoque estático do BMS**: o fundo do BMS no panelBox é o papel de parede do

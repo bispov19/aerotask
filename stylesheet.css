@@ -1342,7 +1342,11 @@
  *   - borda de cima e de baixo maior (5 px): o retângulo fica mais baixo
  *     (22 px numa barra de 32) sem mudar a altura da barra nem a largura
  *     dos botões — a borda lateral continua 3 px, então nada anda de lugar;
- *   - cantos de 6 px.
+ *   - cantos de 8 px (retângulo de cantos bem arredondados);
+ *   - botão de UM ícone (destaque quadrado de 22 × 22): CÍRCULO, que acompanha
+ *     o desenho do ícone. Quem decide é lib/panelHighlight.js (o CSS não sabe a
+ *     largura do botão): ele põe a classe aerotask-panel-button-round. O St
+ *     limita o raio à metade do lado, então 11 px num quadrado de 22 = círculo.
  *
  * Vale para TODOS os botões da barra, inclusive de outras extensões
  * (#panel.aerotask-panel-fg só existe com o AeroTask ativo, em todos os
@@ -1355,7 +1359,11 @@
     border-bottom-width: 5px;
     border-left-width: 3px;
     border-right-width: 3px;
-    border-radius: 6px;
+    border-radius: 8px;
+}
+
+#panel.aerotask-panel-fg .panel-button.aerotask-panel-button-round {
+    border-radius: 999px;
 }
 
 /* ==================== Tamanho padrão dos ícones da barra ====================
